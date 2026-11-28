@@ -67,6 +67,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
           Text(s.t('auth_${a.errorCode}') == 'auth_${a.errorCode}' ? s.t('auth_OTHER') : s.t('auth_${a.errorCode}'),
               key: const Key('authError'), style: TextStyle(color: Colors.red.shade800)),
         if (a.info != null) Text(s.t(a.info!), key: const Key('authInfo')),
+        const SizedBox(height: 16),
+        const ListTile(leading: Icon(Icons.code), title: Text('Developer · المطوّر'), subtitle: Text('احمد عصام محمد توفيق حسن')),
       ]),
     );
   }
