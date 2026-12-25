@@ -52,6 +52,12 @@ jobs:
             -e 's/^org.gradle.workers.max=.*/org.gradle.workers.max=2/' \
             source/android/gradle.properties
 
+      - name: Run widget and unit tests
+        working-directory: source
+        run: |
+          flutter pub get
+          flutter test
+
       - name: Build release APK
         # Firebase login needs a real web API key for project wasteapp-d683c.
         # Store it as the repo secret FIREBASE_API_KEY; without it the APK
