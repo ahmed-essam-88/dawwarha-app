@@ -19,7 +19,7 @@ subprojects {
     if (name != "app") {
         afterEvaluate {
             extensions.findByName("android")?.let {
-                (it as com.android.build.api.dsl.LibraryExtension).compileSdk = 36
+                (it as com.android.build.api.dsl.LibraryExtension).compileSdk = 37
             }
         }
     }
@@ -30,16 +30,7 @@ subprojects {
 subprojects {
     project.evaluationDependsOn(":app")
 }
-// flutter_local_notifications pulls androidx.core 1.19, whose AAR metadata
-// demands compileSdk 37. Every module here compiles against 36, so the version
-// is pinned for the plugins as well, not only for the app.
-subprojects {
-    configurations.all {
-        resolutionStrategy {
-            force("androidx.core:core:1.16.0", "androidx.core:core-ktx:1.16.0")
-        }
-    }
-}
+
 
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)

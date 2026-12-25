@@ -6,7 +6,9 @@ plugins {
 
 android {
     namespace = "com.envchallenges.environmental_challenges"
-    compileSdk = flutter.compileSdkVersion
+    // 37, not the Flutter default: flutter_local_notifications pulls androidx.core
+    // 1.19, whose AAR metadata refuses to build below 37.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
     packaging { jniLibs { excludes += setOf("lib/x86/**", "lib/x86_64/**") } }
 
@@ -55,14 +57,4 @@ flutter {
 
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
-}
-
-// flutter_local_notifications pulls androidx.core 1.19, which demands
-// compileSdk 37; this project compiles against 36. Pin androidx.core to the
-// version that matches the SDK this app builds with, instead of moving the
-// whole app to an SDK the Flutter toolchain here does not target yet.
-configurations.all {
-    resolutionStrategy {
-        force("androidx.core:core:1.16.0", "androidx.core:core-ktx:1.16.0")
-    }
 }
