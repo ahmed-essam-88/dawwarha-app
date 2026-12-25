@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../../core/l10n/app_strings.dart';
 import '../../providers/auth_provider.dart';
+import '../../providers/theme_provider.dart';
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});
@@ -67,6 +68,16 @@ class _ProfileScreenState extends State<ProfileScreen> {
           Text(s.t('auth_${a.errorCode}') == 'auth_${a.errorCode}' ? s.t('auth_OTHER') : s.t('auth_${a.errorCode}'),
               key: const Key('authError'), style: TextStyle(color: Colors.red.shade800)),
         if (a.info != null) Text(s.t(a.info!), key: const Key('authInfo')),
+        const SizedBox(height: 16),
+        Card(
+          child: SwitchListTile(
+            key: const Key('darkModeSwitch'),
+            secondary: const Icon(Icons.dark_mode_outlined),
+            title: Text(s.t('darkMode')),
+            value: context.watch<ThemeProvider>().isDark,
+            onChanged: (v) => context.read<ThemeProvider>().toggleDark(v),
+          ),
+        ),
         const SizedBox(height: 16),
         const ListTile(leading: Icon(Icons.code), title: Text('Developer · المطوّر'), subtitle: Text('احمد عصام محمد توفيق حسن')),
       ]),

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../providers/locale_provider.dart';
+import 'strings_v06.dart' as v06;
 
 /// Minimal Arabic/English string table. Keys are looked up per language.
 class S {
@@ -11,7 +12,8 @@ class S {
   static S of(BuildContext context) =>
       S(context.watch<LocaleProvider>().isArabic);
 
-  String t(String key) => (ar ? _ar : _en)[key] ?? key;
+  String t(String key) =>
+      (ar ? _ar : _en)[key] ?? (ar ? v06.ar : v06.en)[key] ?? key;
 
   static const _en = {
     'appName': 'دوّرها',

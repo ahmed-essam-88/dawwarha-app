@@ -5,6 +5,7 @@ import 'package:environmental_challenges/core/l10n/app_strings.dart';
 import 'package:environmental_challenges/features/profile/profile_screen.dart';
 import 'package:environmental_challenges/providers/auth_provider.dart';
 import 'package:environmental_challenges/providers/locale_provider.dart';
+import 'package:environmental_challenges/providers/theme_provider.dart';
 import 'package:environmental_challenges/services/firebase_auth_client.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -71,7 +72,11 @@ class Fake {
 }
 
 Widget wrap(AuthProvider a) => MultiProvider(
-    providers: [ChangeNotifierProvider(create: (_) => LocaleProvider()), ChangeNotifierProvider.value(value: a)],
+    providers: [
+      ChangeNotifierProvider(create: (_) => LocaleProvider()),
+      ChangeNotifierProvider(create: (_) => ThemeProvider()),
+      ChangeNotifierProvider.value(value: a),
+    ],
     child: const MaterialApp(home: ProfileScreen()));
 
 void main() {

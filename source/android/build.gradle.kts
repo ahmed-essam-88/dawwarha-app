@@ -19,7 +19,7 @@ subprojects {
     if (name != "app") {
         afterEvaluate {
             extensions.findByName("android")?.let {
-                (it as com.android.build.api.dsl.LibraryExtension).compileSdk = 36
+                (it as com.android.build.api.dsl.LibraryExtension).compileSdk = 37
             }
         }
     }
@@ -30,6 +30,7 @@ subprojects {
 subprojects {
     project.evaluationDependsOn(":app")
 }
+
 
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)

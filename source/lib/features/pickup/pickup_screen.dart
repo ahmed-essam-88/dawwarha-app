@@ -9,6 +9,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../services/lost_photo.dart';
 
 import '../../core/l10n/app_strings.dart';
+import '../../services/reminders.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/pickup_request.dart';
 import '../../providers/locale_provider.dart';
@@ -17,16 +18,19 @@ import '../../services/location_service.dart';
 const _mats = ['plastic', 'metal', 'glass', 'paper', 'organic'];
 
 class PickupScreen extends StatefulWidget {
+  /// Injected in tests so nothing has to touch the notification plugin.
+  final Reminders? reminders;
   final LocationService? location;
   final Future<bool> Function(Uri)? launcher;
   final Future<String?> Function(ImageSource)? pickImage; // returns a file path; injected in tests
   final Future<void> Function(String text, String? imagePath)? shareSheet;
-  const PickupScreen({super.key, this.location, this.launcher, this.pickImage, this.shareSheet});
+  const PickupScreen({super.key, this.location, this.launcher, this.pickImage, this.shareSheet, this.reminders});
   @override
   State<PickupScreen> createState() => _PickupScreenState();
 }
 
 class _PickupScreenState extends State<PickupScreen> {
+  DateTime? _reminderAt;
   final _items = TextEditingController();
   final _kg = TextEditingController();
   final _phone = TextEditingController();
@@ -132,6 +136,39 @@ class _PickupScreenState extends State<PickupScreen> {
     }
   }
 
+  /// Sets the pickup-day reminder for the morning of the chosen day. The
+  /// permission is asked here, when the user is setting the reminder, not at
+  /// launch where a refusal means nothing to them.
+  Future<void> _setReminder() async {
+    final s = S.of(context);
+    final base = _when ?? DateTime.now().add(const Duration(days: 1));
+    final day = await showDatePicker(
+      context: context,
+      initialDate: base.isAfter(DateTime.now()) ? base : DateTime.now().add(const Duration(days: 1)),
+      firstDate: DateTime.now(),
+      lastDate: DateTime.now().add(const Duration(days: 365)),
+    );
+    if (day == null || !mounted) return;
+    final at = reminderTimeFor(day, DateTime.now());
+    if (at == null) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(s.t('reminderPast'))));
+      return;
+    }
+    final r = widget.reminders ?? Reminders();
+    final allowed = await r.askPermission();
+    if (!mounted) return;
+    if (!allowed) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(s.t('reminderDenied'))));
+      return;
+    }
+    await r.schedulePickup(at: at, title: s.t('reminderTitle'), body: s.t('reminderBody'));
+    if (!mounted) return;
+    setState(() => _reminderAt = at);
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(s.t('reminderSet').replaceFirst('{date}', '${at.year}-${at.month.toString().padLeft(2, '0')}-${at.day.toString().padLeft(2, '0')}'))),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final s = S.of(context);
@@ -172,6 +209,7 @@ class _PickupScreenState extends State<PickupScreen> {
             onPressed: _pickTime,
             icon: const Icon(Icons.schedule),
             label: Text(_when == null ? s.t('prefTime') : '${_when!.year}-${_when!.month.toString().padLeft(2, '0')}-${_when!.day.toString().padLeft(2, '0')} ${_when!.hour.toString().padLeft(2, '0')}:${_when!.minute.toString().padLeft(2, '0')}')),
+        OutlinedButton.icon(key: const Key('setReminder'), onPressed: _setReminder, icon: const Icon(Icons.notifications_active), label: Text(_reminderAt == null ? s.t('remindPickupDay') : s.t('reminderSet').replaceFirst('{date}', '${_reminderAt!.year}-${_reminderAt!.month.toString().padLeft(2, '0')}-${_reminderAt!.day.toString().padLeft(2, '0')}'))),
         OutlinedButton.icon(key: const Key('useLoc'), onPressed: _useLocation, icon: const Icon(Icons.my_location), label: Text(_pos == null ? s.t('useLocation') : s.t('locationAdded'))),
         if (_pos != null)
           Padding(

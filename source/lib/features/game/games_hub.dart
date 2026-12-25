@@ -1,8 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+import '../../services/progress_store.dart';
 
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_theme.dart';
+import 'bale_game.dart';
 import 'catch_game.dart';
+import 'conveyor_game.dart';
 import 'edu_games.dart';
 import 'game_screen.dart';
 import 'memory_game.dart';
@@ -14,6 +19,12 @@ class GamesHub extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = S.of(context);
+    ProgressStore? store;
+    try {
+      store = context.read<ProgressStore>();
+    } catch (_) {
+      store = null; // a test can open the hub without the points store
+    }
     Widget card(String key, IconData icon, String title, String sub, Widget page) => Card(
           child: ListTile(
             key: Key(key),
@@ -38,6 +49,8 @@ class GamesHub extends StatelessWidget {
             s.ar ? '٨ بطاقات من نصايح الفرز وأخطاء التدوير' : '8 cards from sorting tips and common mistakes', const HabitGame()),
         card('g_steps', Icons.format_list_numbered, s.ar ? 'رتّب خطوات التدوير' : 'Put the steps in order',
             s.ar ? 'رتّب مراحل تدوير كل خامة' : 'Order the recycling process of each material', const StepsGame()),
+        card('g_conveyor', Icons.conveyor_belt, s.t('conveyor'), s.t('conveyorSub'), ConveyorGame(progress: store)),
+        card('g_bale', Icons.compress, s.t('bale'), s.t('baleSub'), BaleGame(progress: store)),
       ]),
     );
   }

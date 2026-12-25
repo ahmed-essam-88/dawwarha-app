@@ -18,6 +18,7 @@ import 'package:environmental_challenges/features/profile/profile_screen.dart';
 import 'package:environmental_challenges/models/recycling_center.dart';
 import 'package:environmental_challenges/providers/auth_provider.dart';
 import 'package:environmental_challenges/providers/locale_provider.dart';
+import 'package:environmental_challenges/providers/theme_provider.dart';
 import 'package:environmental_challenges/repositories/centers_repository.dart';
 import 'package:environmental_challenges/services/location_service.dart';
 import 'package:flutter/material.dart';
@@ -96,7 +97,10 @@ void main() {
         File('/tmp/$name.png').writeAsBytesSync((await img.toByteData(format: ui.ImageByteFormat.png))!.buffer.asUint8List());
       });
     }
-    await t.pumpWidget(RepaintBoundary(key: key, child: ChangeNotifierProvider(create: (_) => LocaleProvider(), child: const EnvChallengesApp())));
+    await t.pumpWidget(RepaintBoundary(key: key, child: MultiProvider(providers: [
+          ChangeNotifierProvider(create: (_) => LocaleProvider()),
+          ChangeNotifierProvider(create: (_) => ThemeProvider()),
+        ], child: const EnvChallengesApp())));
     await t.pumpAndSettle();
     await t.tap(find.text('English'));
     await snap('home_en');

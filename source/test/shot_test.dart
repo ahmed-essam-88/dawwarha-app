@@ -9,6 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:provider/provider.dart';
 import 'package:environmental_challenges/app.dart';
 import 'package:environmental_challenges/providers/locale_provider.dart';
+import 'package:environmental_challenges/providers/theme_provider.dart';
 
 Future<void> loadFont(String family, List<String> paths) async {
   final l = FontLoader(family);
@@ -29,8 +30,10 @@ void main() {
     t.view.physicalSize = const Size(1080, 2200);
     t.view.devicePixelRatio = 2.75;
     final key = GlobalKey();
-    await t.pumpWidget(RepaintBoundary(key: key, child: ChangeNotifierProvider(
-        create: (_) => LocaleProvider(), child: const EnvChallengesApp())));
+    await t.pumpWidget(RepaintBoundary(key: key, child: MultiProvider(providers: [
+          ChangeNotifierProvider(create: (_) => LocaleProvider()),
+          ChangeNotifierProvider(create: (_) => ThemeProvider()),
+        ], child: const EnvChallengesApp())));
     await t.pumpAndSettle();
     Future<void> shot(String n) async {
       await t.runAsync(() async {

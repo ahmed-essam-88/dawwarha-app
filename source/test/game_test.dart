@@ -1,6 +1,7 @@
 import 'package:environmental_challenges/app.dart';
 import 'package:environmental_challenges/features/game/game_data.dart';
 import 'package:environmental_challenges/providers/locale_provider.dart';
+import 'package:environmental_challenges/providers/theme_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
@@ -23,7 +24,10 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     t.view.physicalSize = const Size(1080, 2400);
     t.view.devicePixelRatio = 2.75;
-    await t.pumpWidget(ChangeNotifierProvider(create: (_) => LocaleProvider(), child: const EnvChallengesApp()));
+    await t.pumpWidget(MultiProvider(providers: [
+          ChangeNotifierProvider(create: (_) => LocaleProvider()),
+          ChangeNotifierProvider(create: (_) => ThemeProvider()),
+        ], child: const EnvChallengesApp()));
     await t.pumpAndSettle();
     await t.tap(find.text('لعبة التدوير'));
     await t.pumpAndSettle();

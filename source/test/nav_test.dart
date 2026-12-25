@@ -1,6 +1,8 @@
 import 'package:environmental_challenges/core/l10n/app_strings.dart';
 import 'package:environmental_challenges/features/shell/main_shell.dart';
 import 'package:environmental_challenges/providers/locale_provider.dart';
+import 'package:environmental_challenges/providers/theme_provider.dart';
+import 'package:environmental_challenges/services/progress_store.dart';
 import 'package:environmental_challenges/core/theme/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -15,8 +17,12 @@ Future<void> boot(WidgetTester t) async {
   t.view.physicalSize = const Size(393 * 2, 728 * 2);
   t.view.devicePixelRatio = 2;
   addTearDown(t.view.reset);
-  await t.pumpWidget(ChangeNotifierProvider(
-      create: (_) => LocaleProvider(),
+  await t.pumpWidget(MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => LocaleProvider()),
+        ChangeNotifierProvider(create: (_) => ThemeProvider()),
+        ChangeNotifierProvider(create: (_) => ProgressStore()),
+      ],
       child: MaterialApp(
           theme: AppTheme.light,
           locale: const Locale('ar'),
