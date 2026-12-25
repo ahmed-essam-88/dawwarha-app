@@ -57,6 +57,13 @@ const ar = <String, String>{
   'balePressed': 'بالات',
   'ruined': 'خربت',
   'nextBlock': 'القطعة الجاية',
+  'remindPickupDay': 'ذكّرني يوم الجمع',
+  'reminderTitle': 'النهارده يوم الجمع',
+  'reminderBody': 'لو عندك كيس جاهز، نزّله قبل ما العربية تعدي.',
+  'reminderSet': 'التنبيه متسجل ليوم {date} الصبح',
+  'reminderPast': 'اليوم ده عدى، اختار يوم جاي.',
+  'reminderDenied': 'الإشعارات مقفولة للتطبيق ده. افتح إعدادات الموبايل واسمح بالإشعارات، وبعدين جرّب تاني.',
+  'reminderOff': 'من غير تنبيه',
 };
 
 const en = <String, String>{
@@ -116,4 +123,11 @@ const en = <String, String>{
   'balePressed': 'Bales',
   'ruined': 'Ruined',
   'nextBlock': 'Next block',
+  'remindPickupDay': 'Remind me on pickup day',
+  'reminderTitle': 'Pickup day',
+  'reminderBody': 'If your bag is ready, put it out before the truck comes by.',
+  'reminderSet': 'Reminder set for the morning of {date}',
+  'reminderPast': 'That day has passed. Pick a coming day.',
+  'reminderDenied': 'Notifications are off for this app. Allow them in the phone settings, then try again.',
+  'reminderOff': 'No reminder',
 };
