@@ -6,8 +6,8 @@ class RecyclingCenter {
   final double lon;
   final List<String> materials;
   final String source, sourceAr;
-  final String? nameAr, noteEn, noteAr, sourceUrl, addressAr;
-  const RecyclingCenter({required this.id, required this.name, required this.lat, required this.lon, this.address, this.phone, this.hours, this.materials = const [], required this.source, String? sourceAr, this.nameAr, this.noteEn, this.noteAr, this.sourceUrl, this.addressAr}) : sourceAr = sourceAr ?? source;
+  final String? nameAr, noteEn, noteAr, sourceUrl, addressAr, governorate, category;
+  const RecyclingCenter({required this.id, required this.name, required this.lat, required this.lon, this.address, this.phone, this.hours, this.materials = const [], required this.source, String? sourceAr, this.nameAr, this.noteEn, this.noteAr, this.sourceUrl, this.addressAr, this.governorate, this.category}) : sourceAr = sourceAr ?? source;
 
   /// A center needs a name, valid coordinates and a source; a row without them is rejected.
   factory RecyclingCenter.fromJson(Map<String, dynamic> j, int index) {
@@ -32,6 +32,8 @@ class RecyclingCenter {
         nameAr: j['name_ar'] as String?,
         noteEn: j['note_en'] as String?,
         noteAr: j['note_ar'] as String?,
-        sourceUrl: j['source_url'] as String?);
+        sourceUrl: j['source_url'] as String?,
+        governorate: j['governorate'] as String?,
+        category: j['category'] as String?);
   }
 }

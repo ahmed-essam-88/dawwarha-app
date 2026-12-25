@@ -35,6 +35,8 @@ class _MapScreenState extends State<MapScreen> {
   UserPosition? _me;
   String? _locMsgKey;
   bool _loading = false;
+  String? _gov;
+  String _q = '';
 
   late final CentersRepository _repo = widget.repository ?? AssetCentersRepository();
   LocationService get _loc => widget.location ?? DeviceLocationService();
@@ -106,7 +108,9 @@ class _MapScreenState extends State<MapScreen> {
       ),
     );
     if (yes == true && mounted) {
-      final ok = await (widget.launcher ?? (u) => launchUrl(u, mode: LaunchMode.externalApplication))(googleMapsPlaceUri(c.lat, c.lon));
+      final place = c.sourceUrl;
+      final target = (place != null && place.startsWith('https://www.google.com/maps/place/')) ? Uri.parse(place) : googleMapsPlaceUri(c.lat, c.lon);
+      final ok = await (widget.launcher ?? (u) => launchUrl(u, mode: LaunchMode.externalApplication))(target);
       if (!ok && mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(s.t('navFailed'))));
     }
   }
@@ -122,7 +126,12 @@ class _MapScreenState extends State<MapScreen> {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final ar = context.read<LocaleProvider>().isArabic;
-    final centers = [...?_centers];
+    var centers = [...?_centers];
+    if (_gov != null) centers = centers.where((c) => c.governorate == _gov).toList();
+    final q = _q.trim().toLowerCase();
+    if (q.isNotEmpty) {
+      centers = centers.where((c) => c.name.toLowerCase().contains(q) || (c.nameAr ?? '').contains(q) || (c.address ?? '').toLowerCase().contains(q) || (c.addressAr ?? '').contains(q)).toList();
+    }
     if (_me != null) centers.sort((a, b) => _dist(a)!.compareTo(_dist(b)!));
     // Frame the user (when known) and every center in the same city (within 60 km of the user, or of the first center)
     // so all pins of that city are on screen at the start, not only the nearest one.
@@ -198,6 +207,7 @@ class _MapScreenState extends State<MapScreen> {
         ),
         if (_locMsgKey != null)
           Padding(padding: const EdgeInsets.all(8), child: Text(s.t(_locMsgKey!), key: const Key('loc_msg'))),
+        _filterBar(s, ar),
         Expanded(flex: 2, child: _list(s, centers)),
       ]),
     );
@@ -241,6 +251,33 @@ class _MapScreenState extends State<MapScreen> {
   String _shortName(RecyclingCenter c, bool ar) {
     final n = ar && c.nameAr != null ? c.nameAr! : c.name;
     return n.replaceAll(RegExp(r'\s*\(.*\)\s*$'), '').trim();
+  }
+
+  Widget _filterBar(S s, bool ar) {
+    final govs = <String>{for (final c in _centers ?? const <RecyclingCenter>[]) if (c.governorate != null) c.governorate!}.toList()..sort();
+    final all = ar ? 'كل المحافظات' : 'All governorates';
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(12, 6, 12, 0),
+      child: Row(children: [
+        Expanded(
+          child: TextField(
+            key: const Key('center_search'),
+            decoration: InputDecoration(isDense: true, hintText: ar ? 'دوّر على مركز بالاسم' : 'Search by name', border: const OutlineInputBorder()),
+            onChanged: (v) => setState(() => _q = v),
+          ),
+        ),
+        const SizedBox(width: 8),
+        DropdownButton<String>(
+          key: const Key('center_gov_filter'),
+          value: _gov,
+          hint: Text(all, style: const TextStyle(fontSize: 13)),
+          items: [
+            for (final g in govs) DropdownMenuItem<String>(value: g, child: Text(g, style: const TextStyle(fontSize: 13))),
+          ],
+          onChanged: (v) => setState(() => _gov = v),
+        ),
+      ]),
+    );
   }
 
   Widget _msg(String m) => Center(child: Padding(padding: const EdgeInsets.all(24), child: Text(m, textAlign: TextAlign.center)));
