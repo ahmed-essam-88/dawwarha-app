@@ -51,6 +51,9 @@ void main() {
   });
 
   testWidgets('sorted by distance, shows distance, markers and navigates', (t) async {
+    t.view.physicalSize = const Size(1080, 4200);
+    t.view.devicePixelRatio = 1.0;
+    addTearDown(t.view.reset);
     Uri? opened;
     await t.pumpWidget(wrap(MapScreen(
       repository: _Repo([far, near]),

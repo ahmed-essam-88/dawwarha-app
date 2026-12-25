@@ -37,6 +37,12 @@ class _MapScreenState extends State<MapScreen> {
   bool _loading = false;
   String? _gov;
   String _q = '';
+  String? _material;
+  bool _showMixed = false;
+  bool _nearestFirst = true;
+
+  /// The materials a place can be filtered by, in the order the chips appear.
+  static const _materials = ['plastic', 'paper', 'glass', 'metal', 'ewaste', 'textile'];
 
   late final CentersRepository _repo = widget.repository ?? AssetCentersRepository();
   LocationService get _loc => widget.location ?? DeviceLocationService();
@@ -126,13 +132,22 @@ class _MapScreenState extends State<MapScreen> {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final ar = context.read<LocaleProvider>().isArabic;
-    var centers = [...?_centers];
-    if (_gov != null) centers = centers.where((c) => c.governorate == _gov).toList();
+    var base = [...?_centers];
+    if (_gov != null) base = base.where((c) => c.governorate == _gov).toList();
     final q = _q.trim().toLowerCase();
     if (q.isNotEmpty) {
-      centers = centers.where((c) => c.name.toLowerCase().contains(q) || (c.nameAr ?? '').contains(q) || (c.address ?? '').toLowerCase().contains(q) || (c.addressAr ?? '').contains(q)).toList();
+      base = base.where((c) => c.name.toLowerCase().contains(q) || (c.nameAr ?? '').contains(q) || (c.address ?? '').toLowerCase().contains(q) || (c.addressAr ?? '').contains(q)).toList();
     }
-    if (_me != null) centers.sort((a, b) => _dist(a)!.compareTo(_dist(b)!));
+    // Three honest states per place: it states the material (confirmed), it is
+    // listed as mixed (unspecified, so never shown as accepting anything), or the
+    // data says nothing about it. The confirmed and mixed counts are never added
+    // together, here or on the chips.
+    final confirmed = _material == null ? base : base.where((c) => _matches(c, _material!)).toList();
+    final mixed = _material == null
+        ? const <RecyclingCenter>[]
+        : base.where((c) => !_matches(c, _material!) && c.materials.contains('mixed')).toList();
+    if (_me != null && _nearestFirst) confirmed.sort((a, b) => _dist(a)!.compareTo(_dist(b)!));
+    final centers = [...confirmed, if (_showMixed && _material != null) ...mixed];
     // Frame the user (when known) and every center in the same city (within 60 km of the user, or of the first center)
     // so all pins of that city are on screen at the start, not only the nearest one.
     var center = _me != null ? (_me!.lat, _me!.lon) : (centers.isNotEmpty ? (centers.first.lat, centers.first.lon) : (30.0444, 31.2357));
@@ -179,7 +194,12 @@ class _MapScreenState extends State<MapScreen> {
                     behavior: HitTestBehavior.opaque,
                     onTap: () => _askOpen(c),
                     child: Column(mainAxisSize: MainAxisSize.min, children: [
-                      Icon(Icons.location_on, color: Colors.red.shade700, size: 38, key: const Key('center_marker')),
+                      Icon(
+                        _isMixed(c) ? Icons.location_on_outlined : Icons.location_on,
+                        color: _isMixed(c) ? Colors.blueGrey.shade400 : Colors.red.shade700,
+                        size: 38,
+                        key: Key(_isMixed(c) ? 'center_marker_mixed' : 'center_marker'),
+                      ),
                       Container(
                         key: Key('center_label_${c.id}'),
                         padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 1),
@@ -208,15 +228,35 @@ class _MapScreenState extends State<MapScreen> {
         if (_locMsgKey != null)
           Padding(padding: const EdgeInsets.all(8), child: Text(s.t(_locMsgKey!), key: const Key('loc_msg'))),
         _filterBar(s, ar),
-        Expanded(flex: 2, child: _list(s, centers)),
+        _materialBar(s, ar, confirmed, mixed),
+        Expanded(flex: 2, child: _list(s, confirmed, mixed)),
       ]),
     );
   }
 
-  Widget _list(S s, List<RecyclingCenter> centers) {
+  bool _matches(RecyclingCenter c, String material) {
+    if (c.materials.contains(material)) return true;
+    // the data file uses one spelling for e-waste; the chip uses another
+    if (material == 'ewaste' && c.materials.contains('e-waste')) return true;
+    return false;
+  }
+
+  /// A place drawn hollow: only when a material filter is on and the place is
+  /// listed as mixed rather than stating that material.
+  bool _isMixed(RecyclingCenter c) => _material != null && !_matches(c, _material!) && c.materials.contains('mixed');
+
+  Widget _list(S s, List<RecyclingCenter> confirmed, List<RecyclingCenter> mixed) {
     final ar = context.read<LocaleProvider>().isArabic;
+    final centers = [...confirmed, if (_showMixed && _material != null) ...mixed];
     if (_centersError) return _msg(s.t('centersError'));
     if (_centers == null) return const Center(child: CircularProgressIndicator());
+    if (confirmed.isEmpty && _material != null) {
+      return ListView(children: [
+        Padding(padding: const EdgeInsets.all(16), child: Text(s.t('noConfirmed'), key: const Key('no_confirmed'), textAlign: TextAlign.center)),
+        if (_showMixed)
+          for (final c in mixed) _tile(c, s, ar),
+      ]);
+    }
     if (centers.isEmpty) {
       return ListView(children: [
         Padding(padding: const EdgeInsets.all(16), child: Text(s.t('centersEmpty'), textAlign: TextAlign.center)),
@@ -226,31 +266,98 @@ class _MapScreenState extends State<MapScreen> {
     }
     return ListView(children: [
       Padding(key: const Key('coverage_note'), padding: const EdgeInsets.fromLTRB(16, 8, 16, 4), child: Text(s.t('coverageNote'), style: const TextStyle(fontSize: 12, color: AppColors.textGray))),
-      for (final c in centers)
-        ListTile(
-          key: Key('center_${c.id}'),
-          title: Text(ar && c.nameAr != null ? c.nameAr! : c.name),
-          subtitle: Text([
-            if (_dist(c) != null) _fmt(_dist(c)!) else s.t('distUnknown'),
-            if (c.address != null) (ar && c.addressAr != null ? c.addressAr! : c.address!),
-            if (c.phone != null) '\u2066${c.phone}\u2069',
-            if (c.hours != null) c.hours!,
-            if ((ar ? c.noteAr : c.noteEn) != null) (ar ? c.noteAr! : c.noteEn!),
-            '${s.t('sourceLabel')}: ${ar ? c.sourceAr : c.source}',
-          ].join('\n')),
-          isThreeLine: true,
-          onLongPress: c.sourceUrl == null ? null : () => launchUrl(Uri.parse(c.sourceUrl!), mode: LaunchMode.externalApplication),
-          trailing: IconButton(key: Key('nav_${c.id}'), icon: const Icon(Icons.directions, color: AppColors.primary), onPressed: () => _navigate(c)),
+      if (_material != null)
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+          child: Text(s.t('confirmedCount').replaceFirst('{n}', '${confirmed.length}'), key: const Key('confirmed_count'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
         ),
+      for (final c in confirmed) _tile(c, s, ar),
+      if (_showMixed && _material != null && mixed.isNotEmpty) ...[
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+          child: Text(
+            s.t('mixedHeader').replaceFirst('{m}', s.t(_material == 'ewaste' ? 'ewaste' : _material!)),
+            key: const Key('mixed_header'),
+            style: const TextStyle(fontSize: 12, color: AppColors.textGray),
+          ),
+        ),
+        for (final c in mixed) _tile(c, s, ar),
+      ],
       CollectionDirectory(arabic: ar, load: widget.directoryLoad, launcher: widget.launcher),
       FacilitiesList(arabic: ar, load: widget.facilitiesLoad),
     ]);
   }
 
+  Widget _tile(RecyclingCenter c, S s, bool ar) => ListTile(
+        key: Key('center_${c.id}'),
+        leading: _isMixed(c) ? Icon(Icons.location_on_outlined, color: Colors.blueGrey.shade400) : null,
+        title: Text(ar && c.nameAr != null ? c.nameAr! : c.name),
+        subtitle: Text([
+          if (_dist(c) != null) _fmt(_dist(c)!) else s.t('distUnknown'),
+          if (c.address != null) (ar && c.addressAr != null ? c.addressAr! : c.address!),
+          if (c.phone != null) '\u2066${c.phone}\u2069',
+          if (c.hours != null) c.hours!,
+          if ((ar ? c.noteAr : c.noteEn) != null) (ar ? c.noteAr! : c.noteEn!),
+          '${s.t('sourceLabel')}: ${ar ? c.sourceAr : c.source}',
+        ].join('\n')),
+        isThreeLine: true,
+        onLongPress: c.sourceUrl == null ? null : () => launchUrl(Uri.parse(c.sourceUrl!), mode: LaunchMode.externalApplication),
+        trailing: IconButton(key: Key('nav_${c.id}'), icon: const Icon(Icons.directions, color: AppColors.primary), onPressed: () => _navigate(c)),
+      );
+
   /// Marker label: the place name without the trailing "(...)" qualifier.
   String _shortName(RecyclingCenter c, bool ar) {
     final n = ar && c.nameAr != null ? c.nameAr! : c.name;
     return n.replaceAll(RegExp(r'\s*\(.*\)\s*$'), '').trim();
+  }
+
+  Widget _materialBar(S s, bool ar, List<RecyclingCenter> confirmed, List<RecyclingCenter> mixed) {
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        padding: const EdgeInsets.symmetric(horizontal: 12),
+        child: Row(children: [
+          for (final m in [null, ..._materials])
+            Padding(
+              padding: const EdgeInsetsDirectional.only(end: 6),
+              child: ChoiceChip(
+                key: Key('mat_${m ?? 'all'}'),
+                label: Text(s.t(m ?? 'allMaterials'), style: const TextStyle(fontSize: 12)),
+                selected: _material == m,
+                onSelected: (_) => setState(() {
+                  _material = m;
+                  if (m == null) _showMixed = false;
+                }),
+              ),
+            ),
+        ]),
+      ),
+      Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 12),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              Expanded(
+                child: Text(
+                  mixed.isEmpty || _material == null ? '' : s.t('mixedCount').replaceFirst('{n}', '${mixed.length}'),
+                  key: const Key('mixed_count'),
+                  style: const TextStyle(fontSize: 11, color: AppColors.textGray),
+                ),
+              ),
+              if (_me != null)
+                TextButton(
+                  key: const Key('nearest_toggle'),
+                  onPressed: () => setState(() => _nearestFirst = !_nearestFirst),
+                  child: Text(_nearestFirst ? s.t('nearestFirst') : (ar ? 'بالاسم' : 'By name'), style: const TextStyle(fontSize: 11)),
+                ),
+            ]),
+            if (mixed.isNotEmpty)
+              Row(children: [
+                Expanded(child: Text(s.t('mixedToggle'), style: const TextStyle(fontSize: 11))),
+                Switch(key: const Key('mixed_switch'), value: _showMixed, onChanged: (v) => setState(() => _showMixed = v)),
+              ]),
+          ]),
+        ),
+    ]);
   }
 
   Widget _filterBar(S s, bool ar) {
