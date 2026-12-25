@@ -2,7 +2,7 @@ name: Build APK
 
 on:
   push:
-    branches: [main]
+    branches: [main, v2]
     paths-ignore:
       - 'docs/**'
       - '*.md'
@@ -70,6 +70,7 @@ jobs:
           if-no-files-found: error
 
       - name: Create GitHub Release with the APK
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v0.5.0-build${{ github.run_number }}
