@@ -21,5 +21,25 @@
   "source": "Banlastic Egypt website (contact page)",
   "source_ar": "موقع بانلاستيك مصر (صفحة التواصل)",
   "url": "https://banlasticegypt.com"
+ },
+ {
+  "name_en": "Bekia (household pickup)",
+  "name_ar": "بيكيا (استلام من البيت)",
+  "address_en": "Online service: free daily collection of sorted waste from homes",
+  "address_ar": "خدمة أونلاين: استلام مجاني يومي للمخلفات المفصولة من البيت",
+  "info_en": "Bekia says it collects all types of plastic, paper, cardboard, metal, used cooking oil and e-waste from homes, and does not take organic waste, glass, wood or clothes. Free. Check coverage for your area in their app before relying on it.",
+  "info_ar": "بيكيا بتقول إنها بتستلم كل أنواع البلاستيك والورق والكرتون والمعادن وزيت الطعام المستعمل والمخلفات الإلكترونية من البيت، ومش بتاخد مخلفات عضوية ولا زجاج ولا خشب ولا هدوم. الخدمة مجانية. اتأكد إن منطقتك داخل التغطية من التطبيق بتاعهم قبل ما تعتمد عليها.",
+  "source": "Bekia's own FAQ page, read 25 Dec 2026",
+  "source_url": "https://bekia-egypt.com/faq"
+ },
+ {
+  "name_en": "Plstka (household pickup, Tanta)",
+  "name_ar": "بلستكة (استلام من البيت، طنطا)",
+  "address_en": "Tanta: pickup from home, one fixed day a week per area",
+  "address_ar": "طنطا: استلام من البيت، يوم ثابت في الأسبوع لكل منطقة",
+  "info_en": "Plstka collects plastic, aluminium, electronics, copper, used cooking oil, scrap metal, cardboard and old clothes from homes in Tanta. The app is free, the collector weighs the waste at your door and points turn into gifts. Their site also lists pickup in other cities; check the site for your area.",
+  "info_ar": "بلستكة بتستلم بلاستيك وألومنيوم وإلكترونيات ونحاس وزيت مستعمل وخردة معادن وكرتون وهدوم قديمة من البيت في طنطا. التطبيق مجاني، والمحصّل بيوزن المخلفات عند باب البيت والنقط بتتحول لهدايا. الموقع بيذكر استلام في مدن تانية كمان، اتأكد من منطقتك على الموقع.",
+  "source": "Plstka's own Tanta page, read 25 Dec 2026",
+  "source_url": "https://plstka.com/en/recycling/tanta"
  }
 ]
