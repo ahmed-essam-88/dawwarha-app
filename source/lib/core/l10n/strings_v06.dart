@@ -47,6 +47,16 @@ const ar = <String, String>{
   'textile': 'منسوجات',
   'mixed': 'مختلط',
   'notMentioned': 'مش مذكور',
+  'conveyor': 'خط الفرز',
+  'conveyorSub': 'القطع بتيجي على السير: اضغط على الحاوية الصح قبل ما تقع',
+  'bale': 'اكبس البالة',
+  'baleSub': '٣ قطع من نفس الخامة في نفس الخانة بيكبسوا بالة',
+  'convIntro': 'لو الحاجة علبة أو برطمان أو كرتونة، عدّيها على محطة الغسيل الأول.',
+  'washIt': 'اغسلها الأول',
+  'baleIntro': 'نزّل كل قطعة في خانة. تلاتة من نفس الخامة بيكبسوا بالة، وتلاتة مختلفين في نفس الخانة بيخربوها.',
+  'balePressed': 'بالات',
+  'ruined': 'خربت',
+  'nextBlock': 'القطعة الجاية',
 };
 
 const en = <String, String>{
@@ -96,4 +106,14 @@ const en = <String, String>{
   'textile': 'Textiles',
   'mixed': 'Mixed',
   'notMentioned': 'Not mentioned',
+  'conveyor': 'Sorting line',
+  'conveyorSub': 'Items ride the belt: hit the right bin before the item falls',
+  'bale': 'Press the bale',
+  'baleSub': 'Three of the same material in one bay press into a bale',
+  'convIntro': 'A container, a jar or a box has to go through the wash station first.',
+  'washIt': 'Wash it first',
+  'baleIntro': 'Drop each block into a bay. Three of the same material press into a bale; three different ones ruin the bay.',
+  'balePressed': 'Bales',
+  'ruined': 'Ruined',
+  'nextBlock': 'Next block',
 };
