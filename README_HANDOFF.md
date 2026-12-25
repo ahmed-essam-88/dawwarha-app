@@ -24,15 +24,16 @@ Alexandria only") is replaced with the real coverage and its read date. "AI" is 
 Bekia and Plstka added to the reference facilities list, each with its own source page. CI now runs the app's test suite
 before building (61 tests pass) and builds the `v2` branch for compile checks without releasing.
 
-Docs, 0.6.0:
-- `docs/dawwarha-usage-guide-0.6.0.pdf` - 49 pages, Arabic then English, every screen and every message, with a screenshot of each screen.
-- `docs/dawwarha-idea-summary-0.6.0.pdf` - 10 pages.
-- `docs/dawwarha-feasibility-0.6.0.pdf` - 10 pages.
-- `docs/shots/` - the 44 screenshots from the guide as separate images (720 px wide, named by their page in the guide).
+Docs, 0.6.0, Arabic only (he asked for no English half):
+- `docs/dawwarha-usage-guide-0.6.0.pdf` - 26 pages, every screen and every message, with a real screenshot of each screen.
+- `docs/dawwarha-project-0.6.0.pdf` - 7 pages: the project document (title, field, summary, problem, solution, users, competitors, data sources, limits, build cost).
+- `docs/dawwarha-feasibility-0.6.0.pdf` - 6 pages: cost, risks, plan, success measures.
+- `docs/shots/` - the 44 screenshots as separate images, 720 px wide.
 - `docs/CENTRES.md` - where the centre data comes from and the Google-terms caveat.
 - `docs/ideas-0.7.md` - what three models suggested for the next version, and which said what.
+- `docs/ar/` - the HTML and CSS that produce the three documents, so they can be regenerated.
 
-The unversioned names (`docs/dawwarha-usage-guide.pdf`, `docs/dawwarha-summary.pdf`, `docs/dawwarha-feasibility.pdf`) hold the same 0.6.0 files, kept so links already sent keep working.
+The unversioned names (`docs/dawwarha-usage-guide.pdf`, `docs/dawwarha-project.pdf`, `docs/dawwarha-feasibility.pdf`) hold the same files, kept so links already sent keep working.
 
 Known limits: the points, streak and badges are stored on the phone only, so a new phone starts again (no account, no
 server, and nothing is uploaded). The reminder is a local notification, so a phone whose maker kills background work can
