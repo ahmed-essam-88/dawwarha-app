@@ -23,6 +23,9 @@ class PickupHistoryScreen extends StatelessWidget {
     final ar = context.watch<LocaleProvider>().isArabic;
     final h = history ?? context.watch<PickupHistory>();
     final p = progress ?? context.watch<ProgressStore>();
+    return ListenableBuilder(
+      listenable: h,
+      builder: (context, _) {
     final tickets = h.tickets;
     return Scaffold(
       appBar: AppBar(title: Text(s.t('historyTitle'))),
@@ -54,6 +57,8 @@ class PickupHistoryScreen extends StatelessWidget {
                 ),
               Padding(padding: const EdgeInsets.all(12), child: Text(s.t('historyNote'), style: const TextStyle(fontSize: 11, color: AppColors.textGray), textAlign: TextAlign.center)),
             ]),
+    );
+      },
     );
   }
 }

@@ -48,6 +48,9 @@ class _BagScreenState extends State<BagScreen> {
     final s = S.of(context);
     final ar = context.watch<LocaleProvider>().isArabic;
     final store = widget.store ?? context.watch<BagStore>();
+    return ListenableBuilder(
+      listenable: store,
+      builder: (context, _) {
     final bag = store.bag;
     return Scaffold(
       appBar: AppBar(title: Text(s.t('bagTitle'))),
@@ -129,6 +132,8 @@ class _BagScreenState extends State<BagScreen> {
         Text(s.t('bagLocal'), style: const TextStyle(fontSize: 12, color: AppColors.textGray)),
         if (ar) const SizedBox.shrink(),
       ]),
+    );
+      },
     );
   }
 }
