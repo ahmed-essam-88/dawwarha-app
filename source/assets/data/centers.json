@@ -1,206 +1,2419 @@
 [
-  {
-    "name": "Orange Nasr City Shop",
-    "name_ar": "فرع أورنج مدينة نصر",
-    "address": "80 Abbas El Akkad St., Nasr City, Cairo",
-    "address_ar": "80 شارع عباس العقاد، مدينة نصر، القاهرة",
-    "lat": 30.0575668,
-    "lon": 31.3382167,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "Listed by the One Circle collection locator as an e-waste drop-off point (read 25 Nov 2026). Hours and current acceptance are not confirmed. Check before you go.",
-    "note_ar": "مذكور في دليل نقاط التجميع بتاع One Circle كنقطة استلام مخلفات إلكترونية (اتقرا 25 نوفمبر 2026). المواعيد وهل لسه بيستلم مش مؤكدين. اتأكد قبل ما تروح.",
-    "source": "Place identity and address: One Circle locator and Orange Egypt shop page. Coordinate: OpenStreetMap node 3665822422 (shop=mobile_phone, Orange, 80 Abbas El Akkad) (ODbL), matched to the same street address",
-    "source_ar": "اسم المكان والعنوان: دليل One Circle وصفحة فرع أورنج. الإحداثية: OpenStreetMap node 3665822422 (shop=mobile_phone, Orange, 80 Abbas El Akkad) (ODbL) بنفس عنوان الشارع",
-    "source_url": "https://www.openstreetmap.org/node/3665822422"
-  },
-  {
-    "name": "Big Scrappers Nasr City warehouse",
-    "name_ar": "مخزن بيج سكرابرز مدينة نصر",
-    "address": "1 Hamada Abou Al Nagar St, Nasr City, Cairo 18711",
-    "address_ar": "1 شارع حمادة أبو النجار، مدينة نصر، القاهرة",
-    "lat": 30.06478564515043,
-    "lon": 31.38575077056885,
-    "materials": [],
-    "note_en": "Listed by Big Scrappers as one of its collection centers where you can drop off materials (page read 25 Nov 2026). The page does not say which materials this branch takes or its opening hours. Call or check the app first. Big Scrappers hotline: 01099006066.",
-    "note_ar": "مذكور عند بيج سكرابرز كأحد مراكز التجميع اللي تقدر تسلّم فيها المواد (الصفحة اتقرت 25 نوفمبر 2026). الصفحة مش بتقول الفرع ده بيستلم إيه ولا مواعيده. اتصل أو اتأكد قبل ما تروح. خط بيج سكرابرز: 01099006066.",
-    "source": "Identity, address and map point published by the owner, Big Scrappers collection centers page (coordinate is the owner's own map link)",
-    "source_ar": "الاسم والعنوان والموقع منشورين من المالك، صفحة مراكز التجميع عند بيج سكرابرز (الإحداثية من رابط الخريطة بتاع الشركة نفسها)",
-    "source_url": "https://bigscrappers.com/stores"
-  },
-  {
-    "name": "Big Scrappers New Cairo hub",
-    "name_ar": "مركز بيج سكرابرز القاهرة الجديدة",
-    "address": "Second Sector, Yasmeen Districts, Cairo 11865",
-    "address_ar": "القطاع الثاني، حي الياسمين، القاهرة",
-    "lat": 30.028083050581905,
-    "lon": 31.455745697021488,
-    "materials": [],
-    "note_en": "Listed by Big Scrappers as one of its collection centers where you can drop off materials (page read 25 Nov 2026). The page does not say which materials this branch takes or its opening hours. Call or check the app first. Big Scrappers hotline: 01099006066.",
-    "note_ar": "مذكور عند بيج سكرابرز كأحد مراكز التجميع اللي تقدر تسلّم فيها المواد (الصفحة اتقرت 25 نوفمبر 2026). الصفحة مش بتقول الفرع ده بيستلم إيه ولا مواعيده. اتصل أو اتأكد قبل ما تروح. خط بيج سكرابرز: 01099006066.",
-    "source": "Identity, address and map point published by the owner, Big Scrappers collection centers page (coordinate is the owner's own map link)",
-    "source_ar": "الاسم والعنوان والموقع منشورين من المالك، صفحة مراكز التجميع عند بيج سكرابرز (الإحداثية من رابط الخريطة بتاع الشركة نفسها)",
-    "source_url": "https://bigscrappers.com/stores"
-  },
-  {
-    "name": "Ismailia Square Orange Shop",
-    "name_ar": "فرع أورنج ميدان الإسماعيلية",
-    "address": "2 El Ismailia Square, Heliopolis, Cairo",
-    "address_ar": "2 ميدان الإسماعيلية، مصر الجديدة، القاهرة",
-    "lat": 30.0959,
-    "lon": 31.3345,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "E-waste drop-off per One Circle (read 25 Nov 2026). Pin is at the square (64 m from its centre). Hours and acceptance not confirmed.",
-    "note_ar": "نقطة استلام مخلفات إلكترونية حسب One Circle (اتقرا 25 نوفمبر 2026). الدبوس عند الميدان (64 م من منتصفه). المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "One Circle list (identity, e-waste); Orange store page (address, coordinate)",
-    "source_ar": "قايمة One Circle (الاسم وإنه بيستلم)؛ صفحة الفرع عند أورنج (العنوان والإحداثية)",
-    "source_url": "https://store.orange.eg/en/orange-ismailia-square-shop.html"
-  },
-  {
-    "name": "Orange Zamalek Shop",
-    "name_ar": "فرع أورنج الزمالك",
-    "address": "6B Brazil St., Zamalek, Cairo",
-    "address_ar": "6ب شارع البرازيل، الزمالك، القاهرة",
-    "lat": 30.0608,
-    "lon": 31.2225,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "E-waste drop-off per One Circle (read 25 Nov 2026). Building-level pin (25 m from building 6 in OpenStreetMap). Hours and acceptance not confirmed.",
-    "note_ar": "نقطة استلام مخلفات إلكترونية حسب One Circle (اتقرا 25 نوفمبر 2026). الدبوس على مستوى المبنى (25 م من مبنى 6 في OpenStreetMap). المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "One Circle list (identity, e-waste); Orange store page (address, coordinate)",
-    "source_ar": "قايمة One Circle (الاسم وإنه بيستلم)؛ صفحة الفرع عند أورنج (العنوان والإحداثية)",
-    "source_url": "https://store.orange.eg/ar/orange-zamalak-shop.html"
-  },
-  {
-    "name": "Uptown Cairo Shop (Orange)",
-    "name_ar": "فرع أورنج أبتاون كايرو",
-    "address": "Orange Mokattam, Uptown Cairo Compound plaza, behind Carrefour Market, Cairo",
-    "address_ar": "أبتاون كايرو، القاهرة",
-    "lat": 30.025199,
-    "lon": 31.29174,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "E-waste drop-off per One Circle (read 25 Nov 2026). Pin is in the Uptown Cairo compound plaza. Hours and acceptance not confirmed.",
-    "note_ar": "نقطة استلام مخلفات إلكترونية حسب One Circle (اتقرا 25 نوفمبر 2026). الدبوس في بلازا كمبوند أبتاون كايرو. المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "One Circle list (identity, e-waste); Orange store page (address, coordinate)",
-    "source_ar": "قايمة One Circle (الاسم وإنه بيستلم)؛ صفحة الفرع عند أورنج (العنوان والإحداثية)",
-    "source_url": "https://store.orange.eg/en/orange-one-up-town-cairo.html"
-  },
-  {
-    "name": "Katameya Downtown Mall Orange Shop",
-    "name_ar": "فرع أورنج كاتيميا داون تاون مول",
-    "address": "90 St., S1 building, 1st floor, shop 1, Katameya Downtown Mall, Cairo",
-    "address_ar": "كاتيميا داون تاون مول، القاهرة",
-    "lat": 30.0173394,
-    "lon": 31.4124637,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "E-waste drop-off per One Circle (read 25 Nov 2026). Pin is the mall's OpenStreetMap point (floor 1, shop 1 inside), not the shop door. Hours and acceptance not confirmed.",
-    "note_ar": "نقطة استلام مخلفات إلكترونية حسب One Circle (اتقرا 25 نوفمبر 2026). الدبوس على نقطة المول في OpenStreetMap (الدور الأول، محل 1 جواه) مش باب المحل. المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "One Circle list (identity, e-waste); Orange store page (address); OpenStreetMap mall point (coordinate)",
-    "source_ar": "قايمة One Circle (الاسم وإنه بيستلم)؛ صفحة الفرع عند أورنج (العنوان)؛ نقطة المول في OpenStreetMap (الإحداثية)",
-    "source_url": "https://store.orange.eg/en/orange-new-cairo-kattamia-shop.html"
-  },
-  {
-    "name": "Roushdy Orange Shop",
-    "name_ar": "فرع أورنج رشدي",
-    "address": "7 Syria St., Roushdy, Alexandria",
-    "address_ar": "7 شارع سوريا - رشدي، الإسكندرية",
-    "lat": 31.2332,
-    "lon": 29.9468,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "E-waste drop-off per One Circle (read 25 Nov 2026). Street-level pin (74 m from Syria St in OpenStreetMap). Hours and acceptance not confirmed.",
-    "note_ar": "نقطة استلام مخلفات إلكترونية حسب One Circle (اتقرا 25 نوفمبر 2026). الدبوس على مستوى الشارع (74 م من شارع سوريا في OpenStreetMap). المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "One Circle list (identity, e-waste); Orange store page (address, coordinate)",
-    "source_ar": "قايمة One Circle (الاسم وإنه بيستلم)؛ صفحة الفرع عند أورنج (العنوان والإحداثية)",
-    "source_url": "https://store.orange.eg/en/orange-roshdy-shop.html"
-  },
-  {
-    "name": "Saint Stefano Orange Shop",
-    "name_ar": "فرع أورنج سان ستيفانو",
-    "address": "San Stefano Mall, first floor, shop 107, Alexandria",
-    "address_ar": "سان ستيفانو مول، الدور الأول، محل 107، الإسكندرية",
-    "lat": 31.245003,
-    "lon": 29.966956,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "E-waste drop-off per One Circle (read 25 Nov 2026). Pin is at the mall (floor 1, shop 107). Orange's locator has one San Stefano shop. Hours and acceptance not confirmed.",
-    "note_ar": "نقطة استلام مخلفات إلكترونية حسب One Circle (اتقرا 25 نوفمبر 2026). الدبوس عند المول (الدور الأول، محل 107). مفيش عند أورنج غير فرع سان ستيفانو واحد. المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "One Circle list (identity, e-waste); Orange store page (address, coordinate)",
-    "source_ar": "قايمة One Circle (الاسم وإنه بيستلم)؛ صفحة الفرع عند أورنج (العنوان والإحداثية)",
-    "source_url": "https://store.orange.eg/en/orange-san-stefano-shop.html"
-  },
-  {
-    "name": "Alex City Light (Orange, City Light Mall)",
-    "name_ar": "أليكس سيتي لايت (أورنج، سيتي لايت مول)",
-    "address": "65 Mostafa Kamel St., El Seyouf, City Light Mall, Alexandria",
-    "address_ar": "65 شارع مصطفى كامل، السيوف، سيتي لايت مول، الإسكندرية",
-    "lat": 31.2452263,
-    "lon": 29.9910141,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "E-waste drop-off per One Circle (read 25 Nov 2026). Pin is at the mall. Orange is the only source for this point. Hours and acceptance not confirmed.",
-    "note_ar": "نقطة استلام مخلفات إلكترونية حسب One Circle (اتقرا 25 نوفمبر 2026). الدبوس عند المول. أورنج هي المصدر الوحيد للنقطة دي. المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "One Circle list (identity, e-waste); Orange store page (address, coordinate)",
-    "source_ar": "قايمة One Circle (الاسم وإنه بيستلم)؛ صفحة الفرع عند أورنج (العنوان والإحداثية)",
-    "source_url": "https://store.orange.eg/en/orange-alex-city-light-shop.html"
-  },
-  {
-    "name": "Toby City Stars Mall",
-    "name_ar": "توبي سيتي ستارز مول",
-    "address": "City Stars Mall, phase 1, floor 1, shop 128, gate 5, Nasr City, Cairo",
-    "address_ar": "سيتي ستارز مول، المرحلة الأولى، الدور الأول، محل 128، بوابة 5، مدينة نصر، القاهرة",
-    "lat": 30.074112,
-    "lon": 31.346315,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "Takes routers, landline phones, laptops, mobiles and tablets per Toby (read 25 Nov 2026). The pin is the mall, not the shop. Hours and acceptance not confirmed.",
-    "note_ar": "بيستلم راوتر وتليفون أرضي ولابتوب وموبايل وتابلت حسب توبي (اتقرا 25 نوفمبر 2026). الدبوس على المول مش على المحل. المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "Toby branch list (branch, address, devices); Toby store locator (coordinate)",
-    "source_ar": "قايمة فروع توبي (الفرع والعنوان والأجهزة)؛ محدد فروع توبي (الإحداثية)",
-    "source_url": "https://2b.com.eg/en/mw-store-locator"
-  },
-  {
-    "name": "Toby Roxy",
-    "name_ar": "توبي روكسي",
-    "address": "13 El Khalifa El Maamoun St., Roxy, Heliopolis, Cairo",
-    "address_ar": "13 شارع الخليفة المأمون، روكسي، مصر الجديدة، القاهرة",
-    "lat": 30.087011,
-    "lon": 31.309216,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "Takes routers, landline phones, laptops, mobiles and tablets per Toby (read 25 Nov 2026). Toby's point is at building 13 on the street (OpenStreetMap agrees). Hours and acceptance not confirmed.",
-    "note_ar": "بيستلم راوتر وتليفون أرضي ولابتوب وموبايل وتابلت حسب توبي (اتقرا 25 نوفمبر 2026). نقطة توبي عند مبنى 13 في الشارع (OpenStreetMap متفق). المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "Toby branch list (branch, address, devices); Toby store locator (coordinate)",
-    "source_ar": "قايمة فروع توبي (الفرع والعنوان والأجهزة)؛ محدد فروع توبي (الإحداثية)",
-    "source_url": "https://2b.com.eg/en/mw-store-locator"
-  },
-  {
-    "name": "Toby Al Bustan Mall",
-    "name_ar": "توبي مول البستان",
-    "address": "Al Boustan Shopping Center, 1st floor, Bab El Louq, Cairo",
-    "address_ar": "مركز البستان التجاري، الدور الأول، باب اللوق، القاهرة",
-    "lat": 30.045484,
-    "lon": 31.23873,
-    "materials": [
-      "e-waste"
-    ],
-    "note_en": "Takes routers, landline phones, laptops, mobiles and tablets per Toby (read 25 Nov 2026). Pin is in the shopping center, floor 1 (OpenStreetMap agrees). Hours and acceptance not confirmed.",
-    "note_ar": "بيستلم راوتر وتليفون أرضي ولابتوب وموبايل وتابلت حسب توبي (اتقرا 25 نوفمبر 2026). الدبوس داخل المركز التجاري، الدور الأول (OpenStreetMap متفق). المواعيد وهل لسه بيستلم مش مؤكدين.",
-    "source": "Toby branch list (branch, address, devices); Toby store locator (coordinate)",
-    "source_ar": "قايمة فروع توبي (الفرع والعنوان والأجهزة)؛ محدد فروع توبي (الإحداثية)",
-    "source_url": "https://2b.com.eg/en/mw-store-locator"
-  }
+ {
+  "name": "مركز اعادة تدوير بلاستك",
+  "name_ar": "مركز اعادة تدوير بلاستك",
+  "address": "2WXM+CH4، ثان اسوان، البحر الأحمر 1244033، مصر",
+  "address_ar": "2WXM+CH4، ثان اسوان، البحر الأحمر 1244033، مصر",
+  "lat": 24.0490071,
+  "lon": 32.9343486,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "أسوان",
+  "category": "مركز تدوير الزجاجات والعُلَّب الفارغة",
+  "note_en": "Google Maps category: مركز تدوير الزجاجات والعُلَّب الفارغة. Listed on Google Maps under أسوان. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز تدوير الزجاجات والعُلَّب الفارغة. المكان مدرج على خرائط جوجل في أسوان، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%83%E2%80%AD/@24.0490071,32.9343486,17z/data=!3m1!4b1!4m6!3m5!1s0x14367d003e44c79b:0x595df4884aaf1144!8m2!3d24.0490071!4d32.9343486!16s%2Fg%2F11xzxz586v"
+ },
+ {
+  "name": "كسارات مختار عدنان",
+  "name_ar": "كسارات مختار عدنان",
+  "address": "29RR+PJV ابوزيد",
+  "address_ar": "29RR+PJV ابوزيد",
+  "lat": 27.0418552,
+  "lon": 31.3915346,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "أسيوط",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "category": "مركز تدوير الزجاجات والعُلَّب الفارغة",
+  "note_en": "Google Maps category: مركز تدوير الزجاجات والعُلَّب الفارغة. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Listed on Google Maps under أسيوط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز تدوير الزجاجات والعُلَّب الفارغة. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. المكان مدرج على خرائط جوجل في أسيوط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%83%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA+%D9%85%D8%AE%D8%AA%D8%A7%D8%B1+%D8%B9%D8%AF%D9%86%D8%A7%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14459dd984a5c179:0x7ebf4ff291e860a6!8m2!3d27.0418552!4d31.3915346!16s%2Fg%2F11rq0w7nnl!19sChIJecGlhNmdRRQRpmDokfJPv34"
+ },
+ {
+  "name": "مؤسسة العزومي لتدوير البلاستك",
+  "name_ar": "مؤسسة العزومي لتدوير البلاستك",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.1577339,
+  "lon": 29.9973851,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "أسيوط",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "phone": "+20 12 82348323",
+  "category": "مؤسسة العزومي لتدوير البلاستك",
+  "note_en": "Google Maps category: مؤسسة العزومي لتدوير البلاستك. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Phone: +20 12 82348323. Listed on Google Maps under أسيوط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مؤسسة العزومي لتدوير البلاستك. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. تليفون: +20 12 82348323. المكان مدرج على خرائط جوجل في أسيوط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%A4%D8%B3%D8%B3%D8%A9+%D8%A7%D9%84%D8%B9%D8%B2%D9%88%D9%85%D9%8A+%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f5ddc2053cb99d:0x77f5a01d2cc77801!8m2!3d31.1577339!4d29.9973851!16s%2Fg%2F11ygg946wm!19sChIJnbk8BcLd9RQRAXjHLB2g9Xc"
+ },
+ {
+  "name": "مصنع تدوير المخلفات الصلبة بمركز الغنايم في محافظة أسيوط",
+  "name_ar": "مصنع تدوير المخلفات الصلبة بمركز الغنايم في محافظة أسيوط",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 26.876278,
+  "lon": 31.2492347,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "أسيوط",
+  "category": "مصنع تدوير المخلفات الصلبة بمركز الغنايم في محافظة أسيوط",
+  "note_en": "Google Maps category: مصنع تدوير المخلفات الصلبة بمركز الغنايم في محافظة أسيوط. Listed on Google Maps under أسيوط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير المخلفات الصلبة بمركز الغنايم في محافظة أسيوط. المكان مدرج على خرائط جوجل في أسيوط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%B5%D9%84%D8%A8%D8%A9+%D8%A8%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D9%8A%D9%85+%D9%81%D9%8A+%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9+%D8%A3%D8%B3%D9%8A%D9%88%D8%B7%E2%80%AD/data=!4m7!3m6!1s0x1445bdb775d74d29:0x61b2ba5ee5e86ee3!8m2!3d26.876278!4d31.2492347!16s%2Fg%2F11ry_kvhww!19sChIJKU3Xdbe9RRQR427o5V66smE"
+ },
+ {
+  "name": "Farmer ( المزارع )",
+  "name_ar": "Farmer ( المزارع )",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 25.5350803,
+  "lon": 32.4517186,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الأقصر",
+  "hours": "مغلق · يفتح يوم الأحد عند الساعة 8:30 ص",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم الأحد عند الساعة 8:30 ص. Listed on Google Maps under الأقصر. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم الأحد عند الساعة 8:30 ص. المكان مدرج على خرائط جوجل في الأقصر، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Farmer+%28+%D8%A7%D9%84%D9%85%D8%B2%D8%A7%D8%B1%D8%B9+%29%E2%80%AD/data=!4m7!3m6!1s0x144905c561e799fb:0x369ba86e3764585a!8m2!3d25.5350803!4d32.4517186!16s%2Fg%2F11l363fcvh!19sChIJ-5nnYcUFSRQRWlhkN26omzY"
+ },
+ {
+  "name": "Wasla Recycling",
+  "address": "شارع التليفزيون، جزيرة العوامية، الأقصر، محافظة الأقصر 1362243، مصر",
+  "address_ar": "شارع التليفزيون، جزيرة العوامية، الأقصر، محافظة الأقصر 1362243، مصر",
+  "lat": 25.6872448,
+  "lon": 32.6395854,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الأقصر",
+  "phone": "+20 10 93811528",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 93811528. Listed on Google Maps under الأقصر. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 93811528. المكان مدرج على خرائط جوجل في الأقصر، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Wasla+Recycling/@25.6872448,32.6395854,17z/data=!3m1!4b1!4m6!3m5!1s0x1449154150b4f3c3:0x2cab3220fef88ac3!8m2!3d25.6872448!4d32.6395854!16s%2Fg%2F11zz3vlr6c"
+ },
+ {
+  "name": "إعادة تدوير الومنيوم",
+  "name_ar": "إعادة تدوير الومنيوم",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 26.0451551,
+  "lon": 32.2427609,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الأقصر",
+  "category": "إعادة تدوير الومنيوم",
+  "note_en": "Google Maps category: إعادة تدوير الومنيوم. Listed on Google Maps under الأقصر. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: إعادة تدوير الومنيوم. المكان مدرج على خرائط جوجل في الأقصر، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85%E2%80%AD/data=!4m7!3m6!1s0x1448d14f390ad145:0x4f38be1d5b350adb!8m2!3d26.0451551!4d32.2427609!16s%2Fg%2F11vf5h_bbm!19sChIJRdEKOU_RSBQR2wo1Wx2-OE8"
+ },
+ {
+  "name": "مصنع تدوير ومعالجة المخلفات البلدية الصلبة",
+  "name_ar": "مصنع تدوير ومعالجة المخلفات البلدية الصلبة",
+  "address": "82GX+27R, Unnamed Road",
+  "lat": 26.3251094,
+  "lon": 32.0481303,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الأقصر",
+  "category": "مصنع تدوير ومعالجة المخلفات البلدية الصلبة",
+  "note_en": "Google Maps category: مصنع تدوير ومعالجة المخلفات البلدية الصلبة. Listed on Google Maps under الأقصر. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير ومعالجة المخلفات البلدية الصلبة. المكان مدرج على خرائط جوجل في الأقصر، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%88%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9+%D8%A7%D9%84%D8%B5%D9%84%D8%A8%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x144f3736fa9b0227:0x8e030429d3db2ee5!8m2!3d26.3251094!4d32.0481303!16s%2Fg%2F11lp_gv5v8!19sChIJJwKb-jY3TxQR5S7b0ykEA44"
+ },
+ {
+  "name": "Re-bekia store",
+  "address": "الاتجاهات",
+  "address_ar": "الاتجاهات",
+  "lat": 31.1405294,
+  "lon": 30.0233171,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسكندرية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 3:00 م",
+  "phone": "+20 11 14989811",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 3:00 م. Phone: +20 11 14989811. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 3:00 م. تليفون: +20 11 14989811. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Re-bekia+store/data=!4m7!3m6!1s0x14f5db8b219e4153:0xd07e196987b8c57e!8m2!3d31.1405294!4d30.0233171!16s%2Fg%2F11h1z20kvf!19sChIJU0GeIYvb9RQRfsW4h2kZftA"
+ },
+ {
+  "name": "Recycling",
+  "address": "62HV+PWP",
+  "lat": 31.2292336,
+  "lon": 30.0449446,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسكندرية",
+  "category": "Recycling",
+  "note_en": "Google Maps category: Recycling. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: Recycling. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Recycling/data=!4m7!3m6!1s0x14f5db002fbb72a7:0xccb625e72fe50295!8m2!3d31.2292336!4d30.0449446!16s%2Fg%2F11xzh1dbh5!19sChIJp3K7LwDb9RQRlQLlL-cltsw"
+ },
+ {
+  "name": "Scraplots",
+  "address": "12 الاخلاص",
+  "address_ar": "12 الاخلاص",
+  "lat": 31.2320334,
+  "lon": 29.9768846,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الإسكندرية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Scraplots/data=!4m7!3m6!1s0x14f5db0e850c17fb:0x91803775ebb0678b!8m2!3d31.2320334!4d29.9768846!16s%2Fg%2F11pdrsstww!19sChIJ-xcMhQ7b9RQRi2ew63U3gJE"
+ },
+ {
+  "name": "Tilestic",
+  "address": "538 Malk, Hafny st",
+  "lat": 31.1731369,
+  "lon": 30.0062702,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسكندرية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 10 09147988",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 10 09147988. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 10 09147988. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Tilestic/data=!4m7!3m6!1s0x14f5c5b161f1ae4d:0xd918c2031d3848c6!8m2!3d31.1731369!4d30.0062702!16s%2Fg%2F11v5tj5tqp!19sChIJTa7xYbHF9RQRxkg4HQPCGNk"
+ },
+ {
+  "name": "YASH Recycling - Free Zone",
+  "address": "St. 13, Alexandria General Free Zone",
+  "lat": 31.0315238,
+  "lon": 29.7641247,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسكندرية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 3 4500698",
+  "category": "YASH Recycling - Free Zone",
+  "note_en": "Google Maps category: YASH Recycling - Free Zone. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 3 4500698. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: YASH Recycling - Free Zone. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 3 4500698. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/YASH+Recycling+-+Free+Zone/data=!4m7!3m6!1s0x14f592e738e33c23:0xbb199438cea7a673!8m2!3d31.0315238!4d29.7641247!16s%2Fg%2F11c6vsdfpt!19sChIJIzzjOOeS9RQRc6anzjiUGbs"
+ },
+ {
+  "name": "الفتح لتجارة المعادن والخردة",
+  "name_ar": "الفتح لتجارة المعادن والخردة",
+  "address": "72F8+J93، المهداوي",
+  "address_ar": "72F8+J93، المهداوي",
+  "lat": 31.274023,
+  "lon": 30.0159151,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الإسكندرية",
+  "hours": "مفتوح · يغلق عند الساعة 10:00 م",
+  "phone": "+20 12 28834640",
+  "category": "الفتح لتجارة المعادن والخردة",
+  "note_en": "Google Maps category: الفتح لتجارة المعادن والخردة. Hours as listed: مفتوح · يغلق عند الساعة 10:00 م. Phone: +20 12 28834640. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: الفتح لتجارة المعادن والخردة. المواعيد كما هي مكتوبة: مفتوح · يغلق عند الساعة 10:00 م. تليفون: +20 12 28834640. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%81%D8%AA%D8%AD+%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86+%D9%88%D8%A7%D9%84%D8%AE%D8%B1%D8%AF%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f5d07c95260471:0x7ebc777630635ec4!8m2!3d31.274023!4d30.0159151!16s%2Fg%2F11h3bgvmvl!19sChIJcQQmlXzQ9RQRxF5jMHZ3vH4"
+ },
+ {
+  "name": "عاطف أبو مايكل لتجارة الخردة",
+  "name_ar": "عاطف أبو مايكل لتجارة الخردة",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.2629899,
+  "lon": 30.0139094,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الإسكندرية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 10 05358148",
+  "category": "عاطف أبو مايكل لتجارة الخردة",
+  "note_en": "Google Maps category: عاطف أبو مايكل لتجارة الخردة. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 10 05358148. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: عاطف أبو مايكل لتجارة الخردة. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 10 05358148. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B9%D8%A7%D8%B7%D9%81+%D8%A3%D8%A8%D9%88+%D9%85%D8%A7%D9%8A%D9%83%D9%84+%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9+%D8%A7%D9%84%D8%AE%D8%B1%D8%AF%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f5da822d335107:0xe9621f2f1be64a77!8m2!3d31.2629899!4d30.0139094!16s%2Fg%2F11h3g83dg0!19sChIJB1EzLYLa9RQRd0rmGy8fYuk"
+ },
+ {
+  "name": "عواد لإعاده تدوير الأفمشه وبيع الأقمشه",
+  "name_ar": "عواد لإعاده تدوير الأفمشه وبيع الأقمشه",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.1320485,
+  "lon": 30.1202146,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسكندرية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 12 24788023",
+  "category": "عواد لإعاده تدوير الأفمشه وبيع الأقمشه",
+  "note_en": "Google Maps category: عواد لإعاده تدوير الأفمشه وبيع الأقمشه. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 12 24788023. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: عواد لإعاده تدوير الأفمشه وبيع الأقمشه. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 12 24788023. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B9%D9%88%D8%A7%D8%AF+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A3%D9%81%D9%85%D8%B4%D9%87+%D9%88%D8%A8%D9%8A%D8%B9+%D8%A7%D9%84%D8%A3%D9%82%D9%85%D8%B4%D9%87%E2%80%AD/data=!4m7!3m6!1s0x14f5df001257c76b:0x9a36d5ad655c4b5!8m2!3d31.1320485!4d30.1202146!16s%2Fg%2F11nvh9449z!19sChIJa8dXEgDf9RQRtcRV1lptowk"
+ },
+ {
+  "name": "مصنع السواحلي لعوادم المنسوجات",
+  "name_ar": "مصنع السواحلي لعوادم المنسوجات",
+  "address": "52W8+GG9 Shark",
+  "lat": 31.196287,
+  "lon": 30.016364,
+  "materials": [
+   "textile"
+  ],
+  "governorate": "الإسكندرية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under الإسكندرية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في الإسكندرية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AD%D9%84%D9%8A+%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%85+%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%88%D8%AC%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f5db0005288895:0xde683e0f6e2bc11f!8m2!3d31.196287!4d30.016364!16s%2Fg%2F11y3hsczk2!19sChIJlYgoBQDb9RQRH8Erbg8-aN4"
+ },
+ {
+  "name": "Zizo for maintenance",
+  "address": "الاتجاهات",
+  "address_ar": "الاتجاهات",
+  "lat": 30.5113655,
+  "lon": 32.2942617,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسماعيلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 10:00 ص",
+  "phone": "+20 10 05446904",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 10:00 ص. Phone: +20 10 05446904. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 10:00 ص. تليفون: +20 10 05446904. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Zizo+for+maintenance/data=!4m7!3m6!1s0x14f85f9cd8c26469:0xd62e1e2fa514b767!8m2!3d30.5113655!4d32.2942617!16s%2Fg%2F11m2749lmh!19sChIJaWTC2Jxf-BQRZ7cUpS8eLtY"
+ },
+ {
+  "name": "اسفايف للفرامل والدبرياج",
+  "name_ar": "اسفايف للفرامل والدبرياج",
+  "address": "تاني بر الترعه",
+  "address_ar": "تاني بر الترعه",
+  "lat": 30.562613,
+  "lon": 31.936362,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسماعيلية",
+  "phone": "+20 10 99039938",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 99039938. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 99039938. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D8%B3%D9%81%D8%A7%D9%8A%D9%81+%D9%84%D9%84%D9%81%D8%B1%D8%A7%D9%85%D9%84+%D9%88%D8%A7%D9%84%D8%AF%D8%A8%D8%B1%D9%8A%D8%A7%D8%AC%E2%80%AD/data=!4m7!3m6!1s0x14f85eec942bcc17:0x48e6a47b1bb424c1!8m2!3d30.562613!4d31.936362!16s%2Fg%2F11g6htttv7!19sChIJF8wrlOxe-BQRwSS0G3uk5kg"
+ },
+ {
+  "name": "شركة عز العرب للخدمات البترولية",
+  "name_ar": "شركة عز العرب للخدمات البترولية",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.6425243,
+  "lon": 31.9348647,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسماعيلية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D8%B9%D8%B2+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84%D9%8A%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f83f97a55addb5:0x1c570ad526c4eb8e!8m2!3d30.6425243!4d31.9348647!16s%2Fg%2F11j5d5xj2w!19sChIJtd1apZc_-BQRjuvEJtUKVxw"
+ },
+ {
+  "name": "مساهم في بيئتنا",
+  "name_ar": "مساهم في بيئتنا",
+  "address": "H7P6+XHV، القاهرة",
+  "address_ar": "H7P6+XHV، القاهرة",
+  "lat": 30.587496,
+  "lon": 32.261422,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسماعيلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B3%D8%A7%D9%87%D9%85+%D9%81%D9%8A+%D8%A8%D9%8A%D8%A6%D8%AA%D9%86%D8%A7%E2%80%AD/data=!4m7!3m6!1s0x14f85b6e2f9176e1:0x1ec51466c9de64ac!8m2!3d30.587496!4d32.261422!16s%2Fg%2F11rfp4bmy1!19sChIJ4XaRL25b-BQRrGTeyWYUxR4"
+ },
+ {
+  "name": "مصنع ابو مقار لتصنيع الحزام البلاستيكي",
+  "name_ar": "مصنع ابو مقار لتصنيع الحزام البلاستيكي",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.5790615,
+  "lon": 32.2153298,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الإسماعيلية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D8%A8%D9%88+%D9%85%D9%82%D8%A7%D8%B1+%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D8%B9+%D8%A7%D9%84%D8%AD%D8%B2%D8%A7%D9%85+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x14f85d001e839341:0xb7d287557a7a6f29!8m2!3d30.5790615!4d32.2153298!16s%2Fg%2F11ld9b_cwq!19sChIJQZODHgBd-BQRKW96elWH0rc"
+ },
+ {
+  "name": "مصنع الماهر لإعادة التدوير",
+  "name_ar": "مصنع الماهر لإعادة التدوير",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.5796003,
+  "lon": 32.213087,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسماعيلية",
+  "category": "مصنع الماهر لإعادة التدوير",
+  "note_en": "Google Maps category: مصنع الماهر لإعادة التدوير. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع الماهر لإعادة التدوير. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D9%85%D8%A7%D9%87%D8%B1+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14f85d007b75b5d7:0x59695845bb36cb4b!8m2!3d30.5796003!4d32.213087!16s%2Fg%2F11nr2vx79y!19sChIJ17V1ewBd-BQRS8s2u0VYaVk"
+ },
+ {
+  "name": "مصنع تدوير المخلفات السكنية - محافظة الاسماعيلية",
+  "name_ar": "مصنع تدوير المخلفات السكنية - محافظة الاسماعيلية",
+  "address": "G65W+J3G, Unnamed Road",
+  "lat": 30.5090721,
+  "lon": 32.2451879,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الإسماعيلية",
+  "category": "مصنع تدوير المخلفات السكنية - محافظة الاسماعيلية",
+  "note_en": "Google Maps category: مصنع تدوير المخلفات السكنية - محافظة الاسماعيلية. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير المخلفات السكنية - محافظة الاسماعيلية. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%B3%D9%83%D9%86%D9%8A%D8%A9+-+%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9+%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f85df4fe785fb1:0x197052343002ed06!8m2!3d30.5090721!4d32.2451879!16s%2Fg%2F11c55why1f!19sChIJsV94_vRd-BQRBu0CMDRScBk"
+ },
+ {
+  "name": "مصنع لإعادة تدوير البلاستك",
+  "name_ar": "مصنع لإعادة تدوير البلاستك",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.6906605,
+  "lon": 31.9932896,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الإسماعيلية",
+  "category": "مصنع لإعادة تدوير البلاستك",
+  "note_en": "Google Maps category: مصنع لإعادة تدوير البلاستك. Listed on Google Maps under الإسماعيلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع لإعادة تدوير البلاستك. المكان مدرج على خرائط جوجل في الإسماعيلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f8473ded679bc3:0x99d9d1c75ace9e8a!8m2!3d30.6906605!4d31.9932896!16s%2Fg%2F11sdbb2ww6!19sChIJw5tn7T1H-BQRip7OWsfR2Zk"
+ },
+ {
+  "name": "HEPCA Recycling Plant",
+  "address": "6QQ9+8G4, Eshpetco Field Rd, قسم أول الغردقة، محافظة البحر الأحمر 1951240، مصر",
+  "address_ar": "6QQ9+8G4, Eshpetco Field Rd, قسم أول الغردقة، محافظة البحر الأحمر 1951240، مصر",
+  "lat": 27.2382616,
+  "lon": 33.7688184,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "البحر الأحمر",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under البحر الأحمر. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في البحر الأحمر، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/HEPCA+Recycling+Plant/@27.2382616,33.7688184,17z/data=!3m1!4b1!4m6!3m5!1s0x14527d0a2b6ea20f:0xf27960ca7099cb40!8m2!3d27.2382616!4d33.7688184!16s%2Fg%2F11b7dzgsdl"
+ },
+ {
+  "name": "محطة تدوير مخلفات إدكو",
+  "name_ar": "محطة تدوير مخلفات إدكو",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.3067503,
+  "lon": 30.3327794,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "البحيرة",
+  "category": "محطة تدوير مخلفات إدكو",
+  "note_en": "Google Maps category: محطة تدوير مخلفات إدكو. Listed on Google Maps under البحيرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: محطة تدوير مخلفات إدكو. المكان مدرج على خرائط جوجل في البحيرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%AD%D8%B7%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A5%D8%AF%D9%83%D9%88%E2%80%AD/data=!4m7!3m6!1s0x14f67dba50a13d8d:0xea7bf150f5005402!8m2!3d31.3067503!4d30.3327794!16s%2Fg%2F11s4jw3hcc!19sChIJjT2hULp99hQRAlQA9VDxe-o"
+ },
+ {
+  "name": "مصنع تدوير القمامة بادكو",
+  "name_ar": "مصنع تدوير القمامة بادكو",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 31.3077748,
+  "lon": 30.3350014,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "البحيرة",
+  "category": "مصنع تدوير القمامة بادكو",
+  "note_en": "Google Maps category: مصنع تدوير القمامة بادكو. Listed on Google Maps under البحيرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير القمامة بادكو. المكان مدرج على خرائط جوجل في البحيرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%82%D9%85%D8%A7%D9%85%D8%A9+%D8%A8%D8%A7%D8%AF%D9%83%D9%88%E2%80%AD/data=!4m7!3m6!1s0x14f67d3eee616b8f:0xf353c62c3b5d9929!8m2!3d31.3077748!4d30.3350014!16s%2Fg%2F11py1zfqy2!19sChIJj2th7j599hQRKZldOyzGU_M"
+ },
+ {
+  "name": "اعاده تدوير المعادن",
+  "name_ar": "اعاده تدوير المعادن",
+  "address": "2632+H3P، خاتم المرسلين",
+  "address_ar": "2632+H3P، خاتم المرسلين",
+  "lat": 30.0039534,
+  "lon": 31.2002179,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الجيزة",
+  "phone": "+20 11 52623385",
+  "category": "اعاده تدوير المعادن",
+  "note_en": "Google Maps category: اعاده تدوير المعادن. Phone: +20 11 52623385. Listed on Google Maps under الجيزة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: اعاده تدوير المعادن. تليفون: +20 11 52623385. المكان مدرج على خرائط جوجل في الجيزة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145847b084e4a205:0xc1501fdf11f0d6fc!8m2!3d30.0039534!4d31.2002179!16s%2Fg%2F11kh_r7b7p!19sChIJBaLkhLBHWBQR_NbwEd8fUME"
+ },
+ {
+  "name": "المصرية لتدوير المخلفات الالكترونية",
+  "name_ar": "المصرية لتدوير المخلفات الالكترونية",
+  "address": "787",
+  "lat": 29.9224617,
+  "lon": 30.8838375,
+  "materials": [
+   "e-waste"
+  ],
+  "governorate": "الجيزة",
+  "hours": "مغلق · يفتح يوم الأحد عند الساعة 9:00 ص",
+  "phone": "+20 11 55600035",
+  "category": "المصرية لتدوير المخلفات الالكترونية",
+  "note_en": "Google Maps category: المصرية لتدوير المخلفات الالكترونية. Hours as listed: مغلق · يفتح يوم الأحد عند الساعة 9:00 ص. Phone: +20 11 55600035. Listed on Google Maps under الجيزة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: المصرية لتدوير المخلفات الالكترونية. المواعيد كما هي مكتوبة: مغلق · يفتح يوم الأحد عند الساعة 9:00 ص. تليفون: +20 11 55600035. المكان مدرج على خرائط جوجل في الجيزة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9+%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x1458ffa332687d3b:0xb8d467a60dde52cd!8m2!3d29.9224617!4d30.8838375!16s%2Fg%2F11g9q98q25!19sChIJO31oMqP_WBQRzVLeDaZn1Lg"
+ },
+ {
+  "name": "بليه ابوسيف",
+  "name_ar": "بليه ابوسيف",
+  "address": "الشافعي",
+  "address_ar": "الشافعي",
+  "lat": 30.027427,
+  "lon": 31.1745744,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الجيزة",
+  "hours": "مفتوح على مدار الساعة",
+  "phone": "+20 11 21945830",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مفتوح على مدار الساعة. Phone: +20 11 21945830. Listed on Google Maps under الجيزة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. تليفون: +20 11 21945830. المكان مدرج على خرائط جوجل في الجيزة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A8%D9%84%D9%8A%D9%87+%D8%A7%D8%A8%D9%88%D8%B3%D9%8A%D9%81%E2%80%AD/data=!4m7!3m6!1s0x1458470182c83457:0xdddf28b67ace22b2!8m2!3d30.027427!4d31.1745744!16s%2Fg%2F11qlc5kn90!19sChIJVzTIggFHWBQRsiLOerYo390"
+ },
+ {
+  "name": "Egyptian Company for Solid Waste Recycling",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.0024308,
+  "lon": 31.400925,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الدقهلية",
+  "category": "Egyptian Company for Solid Waste Recycling",
+  "note_en": "Google Maps category: Egyptian Company for Solid Waste Recycling. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: Egyptian Company for Solid Waste Recycling. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Egyptian+Company+for+Solid+Waste+Recycling/data=!4m7!3m6!1s0x14f79dbf29c47f3d:0x2050c1f27ce73ffb!8m2!3d31.0024308!4d31.400925!16s%2Fg%2F11pwwxs2vm!19sChIJPX_EKb-d9xQR-z_nfPLBUCA"
+ },
+ {
+  "name": "أشغال يدوية وورشة تعليم",
+  "name_ar": "أشغال يدوية وورشة تعليم",
+  "address": "شارع الديابة بجوار مضيفة الديابة",
+  "address_ar": "شارع الديابة بجوار مضيفة الديابة",
+  "lat": 31.2164376,
+  "lon": 31.3604533,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الدقهلية",
+  "phone": "+20 10 68113983",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 68113983. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 68113983. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A3%D8%B4%D8%BA%D8%A7%D9%84+%D9%8A%D8%AF%D9%88%D9%8A%D8%A9+%D9%88%D9%88%D8%B1%D8%B4%D8%A9+%D8%AA%D8%B9%D9%84%D9%8A%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14f77156139134e5:0x8b7eeb5b188ea0ae!8m2!3d31.2164376!4d31.3604533!16s%2Fg%2F11qq_vpzdx!19sChIJ5TSRE1Zx9xQRrqCOGFvrfos"
+ },
+ {
+  "name": "المتحده لاعاده تدوير البلاستيك تخريز عمر جلال",
+  "name_ar": "المتحده لاعاده تدوير البلاستيك تخريز عمر جلال",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 31.2283749,
+  "lon": 31.3116069,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الدقهلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 12 89009998",
+  "category": "المتحده لاعاده تدوير البلاستيك تخريز عمر جلال",
+  "note_en": "Google Maps category: المتحده لاعاده تدوير البلاستيك تخريز عمر جلال. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 12 89009998. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: المتحده لاعاده تدوير البلاستيك تخريز عمر جلال. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 12 89009998. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D9%87+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83+%D8%AA%D8%AE%D8%B1%D9%8A%D8%B2+%D8%B9%D9%85%D8%B1+%D8%AC%D9%84%D8%A7%D9%84%E2%80%AD/data=!4m7!3m6!1s0x14f7736de6972161:0xf09dafb7112ce1aa!8m2!3d31.2283749!4d31.3116069!16s%2Fg%2F11qs_xcl4h!19sChIJYSGX5m1z9xQRquEsEbevnfA"
+ },
+ {
+  "name": "تدوير قمامة",
+  "name_ar": "تدوير قمامة",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.9835846,
+  "lon": 31.438107,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الدقهلية",
+  "category": "تدوير قمامة",
+  "note_en": "Google Maps category: تدوير قمامة. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: تدوير قمامة. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%82%D9%85%D8%A7%D9%85%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f79d3661685657:0x248b95206dfbfd67!8m2!3d30.9835846!4d31.438107!16s%2Fg%2F11s7ztbsl3!19sChIJV1ZoYTad9xQRZ_37bSCViyQ"
+ },
+ {
+  "name": "شركة بوتو للخدمات البيئيه وإعادة التدوير",
+  "name_ar": "شركة بوتو للخدمات البيئيه وإعادة التدوير",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.2148781,
+  "lon": 31.0505538,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الدقهلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 10 30535070",
+  "category": "شركة بوتو للخدمات البيئيه وإعادة التدوير",
+  "note_en": "Google Maps category: شركة بوتو للخدمات البيئيه وإعادة التدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 10 30535070. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: شركة بوتو للخدمات البيئيه وإعادة التدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 10 30535070. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D8%A8%D9%88%D8%AA%D9%88+%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A%D9%87+%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14f7070db90cf8c5:0x44c46b74907ed8ce!8m2!3d31.2148781!4d31.0505538!16s%2Fg%2F11zwqp1wfc!19sChIJxfgMuQ0H9xQRzth-kHRrxEQ"
+ },
+ {
+  "name": "عاطف البندارى لاعادة تدوير الخيش",
+  "name_ar": "عاطف البندارى لاعادة تدوير الخيش",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.0842299,
+  "lon": 31.3998092,
+  "materials": [
+   "textile"
+  ],
+  "governorate": "الدقهلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 7:00 ص",
+  "phone": "+20 10 10015006",
+  "category": "عاطف البندارى لاعادة تدوير الخيش",
+  "note_en": "Google Maps category: عاطف البندارى لاعادة تدوير الخيش. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 7:00 ص. Phone: +20 10 10015006. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: عاطف البندارى لاعادة تدوير الخيش. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 7:00 ص. تليفون: +20 10 10015006. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B9%D8%A7%D8%B7%D9%81+%D8%A7%D9%84%D8%A8%D9%86%D8%AF%D8%A7%D8%B1%D9%89+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%AE%D9%8A%D8%B4%E2%80%AD/data=!4m7!3m6!1s0x21ffbf8bb509b481:0xfb0e46849e17c8!8m2!3d31.0842299!4d31.3998092!16s%2Fg%2F11pclkb45c!19sChIJgbQJtYu__yERyBeehEYO-wA"
+ },
+ {
+  "name": "كسارة بلاستيك الهمشري",
+  "name_ar": "كسارة بلاستيك الهمشري",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.2142601,
+  "lon": 31.6761315,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الدقهلية",
+  "hours": "مفتوح على مدار الساعة",
+  "phone": "+20 10 32648108",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مفتوح على مدار الساعة. Phone: +20 10 32648108. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. تليفون: +20 10 32648108. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%83%D8%B3%D8%A7%D8%B1%D8%A9+%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83+%D8%A7%D9%84%D9%87%D9%85%D8%B4%D8%B1%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x14f9d9ad43ca104b:0xd02cbd88dd725c60!8m2!3d31.2142601!4d31.6761315!16s%2Fg%2F11wmq1swny!19sChIJSxDKQ63Z-RQRYFxy3Yi9LNA"
+ },
+ {
+  "name": "مخزن شركة بلستكة",
+  "name_ar": "مخزن شركة بلستكة",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.9529033,
+  "lon": 31.173937,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الدقهلية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%AE%D8%B2%D9%86+%D8%B4%D8%B1%D9%83%D8%A9+%D8%A8%D9%84%D8%B3%D8%AA%D9%83%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f7bd002d08d56d:0x2dfd058c9b3eb1e2!8m2!3d30.9529033!4d31.173937!16s%2Fg%2F11ygjfcsr4!19sChIJbdUILQC99xQR4rE-m4wF_S0"
+ },
+ {
+  "name": "مصنع الوصيف لاعادة وتخريز وتدوير البلاستيك",
+  "name_ar": "مصنع الوصيف لاعادة وتخريز وتدوير البلاستيك",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 31.0256779,
+  "lon": 31.4451679,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الدقهلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 7:00 ص",
+  "phone": "+20 10 13129093",
+  "category": "مصنع الوصيف لاعادة وتخريز وتدوير البلاستيك",
+  "note_en": "Google Maps category: مصنع الوصيف لاعادة وتخريز وتدوير البلاستيك. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 7:00 ص. Phone: +20 10 13129093. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع الوصيف لاعادة وتخريز وتدوير البلاستيك. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 7:00 ص. تليفون: +20 10 13129093. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D9%88%D8%B5%D9%8A%D9%81+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D9%88%D8%AA%D8%AE%D8%B1%D9%8A%D8%B2+%D9%88%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f79d222d8ad263:0x1cef929358b2fa56!8m2!3d31.0256779!4d31.4451679!16s%2Fg%2F11swpzcnk5!19sChIJY9KKLSKd9xQRVvqyWJOS7xw"
+ },
+ {
+  "name": "مصنع تدوير القمامة بسندوب",
+  "name_ar": "مصنع تدوير القمامة بسندوب",
+  "address": "",
+  "lat": 31.0126403,
+  "lon": 31.3995025,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الدقهلية",
+  "category": "مصنع تدوير القمامة بسندوب",
+  "note_en": "Google Maps category: مصنع تدوير القمامة بسندوب. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير القمامة بسندوب. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%82%D9%85%D8%A7%D9%85%D8%A9+%D8%A8%D8%B3%D9%86%D8%AF%D9%88%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x14f79c5f336aae29:0x2824f27b65b361b3!8m2!3d31.0126403!4d31.3995025!16s%2Fg%2F11c6rwcwzf!19sChIJKa5qM1-c9xQRs2GzZXvyJCg"
+ },
+ {
+  "name": "مصنع خالد بشار لإعادة تدوير البلاستيك",
+  "name_ar": "مصنع خالد بشار لإعادة تدوير البلاستيك",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 31.0055065,
+  "lon": 31.3123321,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الدقهلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "phone": "+20 10 99357256",
+  "category": "مصنع خالد بشار لإعادة تدوير البلاستيك",
+  "note_en": "Google Maps category: مصنع خالد بشار لإعادة تدوير البلاستيك. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Phone: +20 10 99357256. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع خالد بشار لإعادة تدوير البلاستيك. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. تليفون: +20 10 99357256. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AE%D8%A7%D9%84%D8%AF+%D8%A8%D8%B4%D8%A7%D8%B1+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f79900e2dffda5:0x37ac629c64cac40e!8m2!3d31.0055065!4d31.3123321!16s%2Fg%2F11sswhwkd5!19sChIJpf3f4gCZ9xQRDsTKZJxirDc"
+ },
+ {
+  "name": "مصنع نبيل مصطفى عمران لإعادة تدوير البلاستيك",
+  "name_ar": "مصنع نبيل مصطفى عمران لإعادة تدوير البلاستيك",
+  "address": "X765+H3P، Unnamed Road, منية سمنود، أجا،",
+  "address_ar": "X765+H3P، Unnamed Road, منية سمنود، أجا،",
+  "lat": 30.961294,
+  "lon": 31.2577446,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الدقهلية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 10 00966846",
+  "category": "مصنع نبيل مصطفى عمران لإعادة تدوير البلاستيك",
+  "note_en": "Google Maps category: مصنع نبيل مصطفى عمران لإعادة تدوير البلاستيك. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 10 00966846. Listed on Google Maps under الدقهلية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع نبيل مصطفى عمران لإعادة تدوير البلاستيك. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 10 00966846. المكان مدرج على خرائط جوجل في الدقهلية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D9%86%D8%A8%D9%8A%D9%84+%D9%85%D8%B5%D8%B7%D9%81%D9%89+%D8%B9%D9%85%D8%B1%D8%A7%D9%86+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f7a37c96a43c4f:0xba6516f4abdde96b!8m2!3d30.961294!4d31.2577446!16s%2Fg%2F11h42562qg!19sChIJTzyklnyj9xQRa-ndq_QWZbo"
+ },
+ {
+  "name": "Diamond Group industry & trade",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.9079738,
+  "lon": 32.4441088,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "السويس",
+  "phone": "+20 11 51673673",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 11 51673673. Listed on Google Maps under السويس. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 11 51673673. المكان مدرج على خرائط جوجل في السويس، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Diamond+Group+industry+%26+trade/data=!4m7!3m6!1s0x1456334c7d19f85f:0x6b71ff04ee463dc1!8m2!3d29.9079738!4d32.4441088!16s%2Fg%2F11sn3ythv0!19sChIJX_gZfUwzVhQRwT1G7gT_cWs"
+ },
+ {
+  "name": "حسانكو جروب لإعادة التدوير",
+  "name_ar": "حسانكو جروب لإعادة التدوير",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 29.9161222,
+  "lon": 32.4430883,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "السويس",
+  "category": "حسانكو جروب لإعادة التدوير",
+  "note_en": "Google Maps category: حسانكو جروب لإعادة التدوير. Listed on Google Maps under السويس. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: حسانكو جروب لإعادة التدوير. المكان مدرج على خرائط جوجل في السويس، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AD%D8%B3%D8%A7%D9%86%D9%83%D9%88+%D8%AC%D8%B1%D9%88%D8%A8+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x145633005ac9cd85:0x2e0a0a573cb09190!8m2!3d29.9161222!4d32.4430883!16s%2Fg%2F11msdt9w8b!19sChIJhc3JWgAzVhQRkJGwPFcKCi4"
+ },
+ {
+  "name": "ريلوبز للحلول البيئية ش.م.م",
+  "name_ar": "ريلوبز للحلول البيئية ش.م.م",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.9217048,
+  "lon": 32.4554201,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "السويس",
+  "phone": "+20 10 00257108",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 00257108. Listed on Google Maps under السويس. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 00257108. المكان مدرج على خرائط جوجل في السويس، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B1%D9%8A%D9%84%D9%88%D8%A8%D8%B2+%D9%84%D9%84%D8%AD%D9%84%D9%88%D9%84+%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9+%D8%B4.%D9%85.%D9%85%E2%80%AD/data=!4m7!3m6!1s0x1456338f4514f48f:0x9b9c5744c86c772b!8m2!3d29.9217048!4d32.4554201!16s%2Fg%2F11s8_f9y76!19sChIJj_QURY8zVhQRK3dsyERXnJs"
+ },
+ {
+  "name": "مصنع حسانكو لاعادة تدوير خزانات",
+  "name_ar": "مصنع حسانكو لاعادة تدوير خزانات",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.9667136,
+  "lon": 32.549825,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "السويس",
+  "phone": "+20 10 04051006",
+  "category": "مصنع حسانكو لاعادة تدوير خزانات",
+  "note_en": "Google Maps category: مصنع حسانكو لاعادة تدوير خزانات. Phone: +20 10 04051006. Listed on Google Maps under السويس. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع حسانكو لاعادة تدوير خزانات. تليفون: +20 10 04051006. المكان مدرج على خرائط جوجل في السويس، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AD%D8%B3%D8%A7%D9%86%D9%83%D9%88+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%AE%D8%B2%D8%A7%D9%86%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x1456251655140335:0xb9603130a9f9a756!8m2!3d29.9667136!4d32.549825!16s%2Fg%2F11ym0c099w!19sChIJNQMUVRYlVhQRVqf5qTAxYLk"
+ },
+ {
+  "name": "منصور اللول",
+  "name_ar": "منصور اللول",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.9687193,
+  "lon": 32.5005951,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "السويس",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Listed on Google Maps under السويس. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. المكان مدرج على خرائط جوجل في السويس، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D9%86%D8%B5%D9%88%D8%B1+%D8%A7%D9%84%D9%84%D9%88%D9%84%E2%80%AD/data=!4m7!3m6!1s0x14562f006962033b:0xf4ed931e7a1ccd78!8m2!3d29.9687193!4d32.5005951!16s%2Fg%2F11wx1z2xw3!19sChIJOwNiaQAvVhQReM0ceh6T7fQ"
+ },
+ {
+  "name": "MAK Industrial Service",
+  "address": "9JPF+3JH, Unnamed Road",
+  "lat": 30.3851995,
+  "lon": 31.6240939,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الشرقية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/MAK+Industrial+Service/data=!4m7!3m6!1s0x14f7ff16476d935d:0xbf68a839f90a723b!8m2!3d30.3851995!4d31.6240939!16s%2Fg%2F11fp1t62j7!19sChIJXZNtRxb_9xQRO3IK-TmoaL8"
+ },
+ {
+  "name": "Waste for solid waste management",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.5193159,
+  "lon": 31.3535795,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الشرقية",
+  "phone": "+20 15 55329913",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 15 55329913. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 15 55329913. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Waste+for+solid+waste+management/data=!4m7!3m6!1s0x14f7e793b82f5b5d:0x19e43fb3fa2c5fc0!8m2!3d30.5193159!4d31.3535795!16s%2Fg%2F11j0snmxt7!19sChIJXVsvuJPn9xQRwF8s-rM_5Bk"
+ },
+ {
+  "name": "maher recycle - ماهر لإعادة التدوير",
+  "name_ar": "maher recycle - ماهر لإعادة التدوير",
+  "address": "الاتجاهات",
+  "address_ar": "الاتجاهات",
+  "lat": 30.8018883,
+  "lon": 31.6737169,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الشرقية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "phone": "+20 10 93814406",
+  "category": "maher recycle - ماهر لإعادة التدوير",
+  "note_en": "Google Maps category: maher recycle - ماهر لإعادة التدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Phone: +20 10 93814406. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: maher recycle - ماهر لإعادة التدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. تليفون: +20 10 93814406. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/maher+recycle+-+%D9%85%D8%A7%D9%87%D8%B1+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14f82703e1152b09:0xf1b2f28b5857eed0!8m2!3d30.8018883!4d31.6737169!16s%2Fg%2F11yk4tdl45!19sChIJCSsV4QMn-BQR0O5XWIvysvE"
+ },
+ {
+  "name": "بورصة الإخلاص",
+  "name_ar": "بورصة الإخلاص",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.6164574,
+  "lon": 31.510364,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الشرقية",
+  "hours": "مفتوح · يغلق عند الساعة 11:00 م",
+  "phone": "+20 12 08300526",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Hours as listed: مفتوح · يغلق عند الساعة 11:00 م. Phone: +20 12 08300526. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. المواعيد كما هي مكتوبة: مفتوح · يغلق عند الساعة 11:00 م. تليفون: +20 12 08300526. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9+%D8%A7%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%B5%E2%80%AD/data=!4m7!3m6!1s0x14f7f1c42ac12ff7:0x3c3f592356d78dde!8m2!3d30.6164574!4d31.510364!16s%2Fg%2F11s9__nyfk!19sChIJ9y_BKsTx9xQR3o3XViNZPzw"
+ },
+ {
+  "name": "شركة تدوير لإعادة تدوير المعادن والإلكترونيات",
+  "name_ar": "شركة تدوير لإعادة تدوير المعادن والإلكترونيات",
+  "address": "بجوار مدرسة منشأة رضوان، الثانوية",
+  "address_ar": "بجوار مدرسة منشأة رضوان، الثانوية",
+  "lat": 30.787431,
+  "lon": 31.6910813,
+  "materials": [
+   "metal",
+   "e-waste"
+  ],
+  "governorate": "الشرقية",
+  "hours": "مفتوح على مدار الساعة",
+  "category": "شركة تدوير لإعادة تدوير المعادن والإلكترونيات",
+  "note_en": "Google Maps category: شركة تدوير لإعادة تدوير المعادن والإلكترونيات. Hours as listed: مفتوح على مدار الساعة. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: شركة تدوير لإعادة تدوير المعادن والإلكترونيات. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86+%D9%88%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f827e3db4a6ecb:0x88d45c0f9c272aaf!8m2!3d30.787431!4d31.6910813!16s%2Fg%2F11kk706sl4!19sChIJy25K2-Mn-BQRryonnA9c1Ig"
+ },
+ {
+  "name": "شركة عماد فؤاد للكبس واعادة التدوير ٢",
+  "name_ar": "شركة عماد فؤاد للكبس واعادة التدوير ٢",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.5742528,
+  "lon": 31.5212001,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الشرقية",
+  "category": "شركة عماد فؤاد للكبس واعادة التدوير ٢",
+  "note_en": "Google Maps category: شركة عماد فؤاد للكبس واعادة التدوير ٢. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: شركة عماد فؤاد للكبس واعادة التدوير ٢. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D8%B9%D9%85%D8%A7%D8%AF+%D9%81%D8%A4%D8%A7%D8%AF+%D9%84%D9%84%D9%83%D8%A8%D8%B3+%D9%88%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%A2%E2%80%AD/data=!4m7!3m6!1s0x14f7f1006f05fb03:0xf33df9fc3112f64f!8m2!3d30.5742528!4d31.5212001!16s%2Fg%2F11z_lmw54c!19sChIJA_sFbwDx9xQRT_YSMfz5PfM"
+ },
+ {
+  "name": "شركة عماد فؤاد ‏الكبس و إعادة التدوير",
+  "name_ar": "شركة عماد فؤاد ‏الكبس و إعادة التدوير",
+  "address": "شارع ترعة الشيخ منصور",
+  "address_ar": "شارع ترعة الشيخ منصور",
+  "lat": 30.5751688,
+  "lon": 31.5193103,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الشرقية",
+  "category": "شركة عماد فؤاد ‏الكبس و إعادة التدوير",
+  "note_en": "Google Maps category: شركة عماد فؤاد ‏الكبس و إعادة التدوير. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: شركة عماد فؤاد ‏الكبس و إعادة التدوير. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D8%B9%D9%85%D8%A7%D8%AF+%D9%81%D8%A4%D8%A7%D8%AF+%E2%80%8F%D8%A7%D9%84%D9%83%D8%A8%D8%B3+%D9%88+%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14f7f100124552af:0xbab594e5586372c6!8m2!3d30.5751688!4d31.5193103!16s%2Fg%2F11wwt70m7j!19sChIJr1JFEgDx9xQRxnJjWOWUtbo"
+ },
+ {
+  "name": "شركة نقل مخلفات طبية ومخلفات صناعية خطرة وغير خطرة صلبة وسائلة - انفورميشن بيلدرز",
+  "name_ar": "شركة نقل مخلفات طبية ومخلفات صناعية خطرة وغير خطرة صلبة وسائلة - انفورميشن بيلدرز",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.5888082,
+  "lon": 31.4998249,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الشرقية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:30 ص",
+  "phone": "+20 10 32800888",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:30 ص. Phone: +20 10 32800888. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:30 ص. تليفون: +20 10 32800888. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D9%86%D9%82%D9%84+%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%B7%D8%A8%D9%8A%D8%A9+%D9%88%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9+%D8%AE%D8%B7%D8%B1%D8%A9+%D9%88%D8%BA%D9%8A%D8%B1+%D8%AE%D8%B7%D8%B1%D8%A9+%D8%B5%D9%84%D8%A8%D8%A9+%D9%88%D8%B3%D8%A7%D8%A6%D9%84%D8%A9+-+%D8%A7%D9%86%D9%81%D9%88%D8%B1%D9%85%D9%8A%D8%B4%D9%86+%D8%A8%D9%8A%D9%84%D8%AF%D8%B1%D8%B2%E2%80%AD/data=!4m7!3m6!1s0x14f7f1538093d777:0x706ed1bc0ab8d157!8m2!3d30.5888082!4d31.4998249!16s%2Fg%2F11fl40wst3!19sChIJd9eTgFPx9xQRV9G4CrzRbnA"
+ },
+ {
+  "name": "مصنع بلاستيك اعاده تدوير",
+  "name_ar": "مصنع بلاستيك اعاده تدوير",
+  "address": "أولا أبو إسماعيل",
+  "address_ar": "أولا أبو إسماعيل",
+  "lat": 30.7619414,
+  "lon": 31.750213,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "الشرقية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 10 97769624",
+  "category": "مصنع بلاستيك اعاده تدوير",
+  "note_en": "Google Maps category: مصنع بلاستيك اعاده تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 10 97769624. Listed on Google Maps under الشرقية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع بلاستيك اعاده تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 10 97769624. المكان مدرج على خرائط جوجل في الشرقية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83+%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x14f825cb35e3e17f:0xcbdb532a5ab0bcd3!8m2!3d30.7619414!4d31.750213!16s%2Fg%2F11tc1krx8k!19sChIJf-HjNcsl-BQR07ywWipT28s"
+ },
+ {
+  "name": "Re-Tec",
+  "address": "El moderya",
+  "lat": 30.7843242,
+  "lon": 30.9962344,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الغربية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 10 30938328",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 10 30938328. Listed on Google Maps under الغربية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 10 30938328. المكان مدرج على خرائط جوجل في الغربية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Re-Tec/data=!4m7!3m6!1s0x14f7c95aeb3df6db:0x147ff6a66bf2f50c!8m2!3d30.7843242!4d30.9962344!16s%2Fg%2F11vpzklk_4!19sChIJ2_Y961rJ9xQRDPXya6b2fxQ"
+ },
+ {
+  "name": "فوكس إعادة تدوير خردة المعادن",
+  "name_ar": "فوكس إعادة تدوير خردة المعادن",
+  "address": "",
+  "lat": 30.7073754,
+  "lon": 31.2696067,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الغربية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 10 04826229",
+  "category": "فوكس إعادة تدوير خردة المعادن",
+  "note_en": "Google Maps category: فوكس إعادة تدوير خردة المعادن. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 10 04826229. Listed on Google Maps under الغربية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: فوكس إعادة تدوير خردة المعادن. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 10 04826229. المكان مدرج على خرائط جوجل في الغربية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%81%D9%88%D9%83%D8%B3+%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%AE%D8%B1%D8%AF%D8%A9+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14f7eb7cbc74ff25:0xb4bcfa728a03ce0f!8m2!3d30.7073754!4d31.2696067!16s%2Fg%2F11y09msk5c!19sChIJJf90vHzr9xQRD84DinL6vLQ"
+ },
+ {
+  "name": "مركز ابراهيم الزيات",
+  "name_ar": "مركز ابراهيم الزيات",
+  "address": "طنطا - الأسكندرية، طنطا (قسم 2)، طنطا، الغربية،",
+  "address_ar": "طنطا - الأسكندرية، طنطا (قسم 2)، طنطا، الغربية،",
+  "lat": 30.7971809,
+  "lon": 30.9861453,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الغربية",
+  "hours": "مفتوح · يغلق عند الساعة 10:00 م",
+  "phone": "+20 12 85931622",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مفتوح · يغلق عند الساعة 10:00 م. Phone: +20 12 85931622. Listed on Google Maps under الغربية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مفتوح · يغلق عند الساعة 10:00 م. تليفون: +20 12 85931622. المكان مدرج على خرائط جوجل في الغربية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85+%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f7cba64e12187f:0x5849e6b0a4967a2a!8m2!3d30.7971809!4d30.9861453!16s%2Fg%2F11j8kj2hg6!19sChIJfxgSTqbL9xQRKnqWpLDmSVg"
+ },
+ {
+  "name": "مركز العماد للالكترونيات",
+  "name_ar": "مركز العماد للالكترونيات",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.8068929,
+  "lon": 31.2027322,
+  "materials": [
+   "e-waste"
+  ],
+  "governorate": "الغربية",
+  "phone": "+20 12 83859092",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 12 83859092. Listed on Google Maps under الغربية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 12 83859092. المكان مدرج على خرائط جوجل في الغربية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%AF+%D9%84%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f7bf6dab994eff:0x159bea72987600c3!8m2!3d30.8068929!4d31.2027322!16s%2Fg%2F11c6_djxff!19sChIJ_06Zq22_9xQRwwB2mHLqmxU"
+ },
+ {
+  "name": "مركز المحلاوي لسن صواني الخشب والألمونيوم",
+  "name_ar": "مركز المحلاوي لسن صواني الخشب والألمونيوم",
+  "address": "شارع مسجد القصار",
+  "address_ar": "شارع مسجد القصار",
+  "lat": 30.6956332,
+  "lon": 31.1008536,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الغربية",
+  "hours": "مفتوح · يغلق عند الساعة 9:00 م",
+  "phone": "+20 10 00056152",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مفتوح · يغلق عند الساعة 9:00 م. Phone: +20 10 00056152. Listed on Google Maps under الغربية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مفتوح · يغلق عند الساعة 9:00 م. تليفون: +20 10 00056152. المكان مدرج على خرائط جوجل في الغربية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A7%D9%88%D9%8A+%D9%84%D8%B3%D9%86+%D8%B5%D9%88%D8%A7%D9%86%D9%8A+%D8%A7%D9%84%D8%AE%D8%B4%D8%A8+%D9%88%D8%A7%D9%84%D8%A3%D9%84%D9%85%D9%88%D9%86%D9%8A%D9%88%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14f7c5bfcbf543a5:0x31be31a61ca1a0be!8m2!3d30.6956332!4d31.1008536!16s%2Fg%2F11qbh6b7zw!19sChIJpUP1y7_F9xQRvqChHKYxvjE"
+ },
+ {
+  "name": "مصنع تدوير المخلفات",
+  "name_ar": "مصنع تدوير المخلفات",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.7077917,
+  "lon": 31.2360853,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الغربية",
+  "category": "مصنع تدوير المخلفات",
+  "note_en": "Google Maps category: مصنع تدوير المخلفات. Listed on Google Maps under الغربية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير المخلفات. المكان مدرج على خرائط جوجل في الغربية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14f7c16a73e28a75:0xf55dbbe057d58f26!8m2!3d30.7077917!4d31.2360853!16s%2Fg%2F11sf0lg5p6!19sChIJdYric2rB9xQRJo_VV-C7XfU"
+ },
+ {
+  "name": "مؤسسة العدل جروب لتجارة وتجميع الخردة",
+  "name_ar": "مؤسسة العدل جروب لتجارة وتجميع الخردة",
+  "address": "الاتجاهات",
+  "address_ar": "الاتجاهات",
+  "lat": 29.268715,
+  "lon": 30.6310015,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "الفيوم",
+  "hours": "مفتوح على مدار الساعة",
+  "phone": "+20 11 55917573",
+  "category": "مؤسسة العدل جروب لتجارة وتجميع الخردة",
+  "note_en": "Google Maps category: مؤسسة العدل جروب لتجارة وتجميع الخردة. Hours as listed: مفتوح على مدار الساعة. Phone: +20 11 55917573. Listed on Google Maps under الفيوم. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مؤسسة العدل جروب لتجارة وتجميع الخردة. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. تليفون: +20 11 55917573. المكان مدرج على خرائط جوجل في الفيوم، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%A4%D8%B3%D8%B3%D8%A9+%D8%A7%D9%84%D8%B9%D8%AF%D9%84+%D8%AC%D8%B1%D9%88%D8%A8+%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9+%D9%88%D8%AA%D8%AC%D9%85%D9%8A%D8%B9+%D8%A7%D9%84%D8%AE%D8%B1%D8%AF%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x145bd9ca828cba0f:0x9d405712fcf6af91!8m2!3d29.268715!4d30.6310015!16s%2Fg%2F11lf8clfbp!19sChIJD7qMgsrZWxQRka_2_BJXQJ0"
+ },
+ {
+  "name": "محطة اعادة تدوير مياة الصرف",
+  "name_ar": "محطة اعادة تدوير مياة الصرف",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.4570929,
+  "lon": 30.9805119,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الفيوم",
+  "category": "محطة اعادة تدوير مياة الصرف",
+  "note_en": "Google Maps category: محطة اعادة تدوير مياة الصرف. Listed on Google Maps under الفيوم. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: محطة اعادة تدوير مياة الصرف. المكان مدرج على خرائط جوجل في الفيوم، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%AD%D8%B7%D8%A9+%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%85%D9%8A%D8%A7%D8%A9+%D8%A7%D9%84%D8%B5%D8%B1%D9%81%E2%80%AD/data=!4m7!3m6!1s0x14599f32980048c9:0xd6961a21f2542989!8m2!3d29.4570929!4d30.9805119!16s%2Fg%2F11h802szj5!19sChIJyUgAmDKfWRQRiSlU8iEaltY"
+ },
+ {
+  "name": "مصنع MNY لإعادة تدوير الورق",
+  "name_ar": "مصنع MNY لإعادة تدوير الورق",
+  "address": "مكتب الشركات",
+  "address_ar": "مكتب الشركات",
+  "lat": 29.5215878,
+  "lon": 30.8849442,
+  "materials": [
+   "paper"
+  ],
+  "governorate": "الفيوم",
+  "hours": "مفتوح على مدار الساعة",
+  "phone": "+20 10 32333336",
+  "category": "مصنع MNY لإعادة تدوير الورق",
+  "note_en": "Google Maps category: مصنع MNY لإعادة تدوير الورق. Hours as listed: مفتوح على مدار الساعة. Phone: +20 10 32333336. Listed on Google Maps under الفيوم. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع MNY لإعادة تدوير الورق. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. تليفون: +20 10 32333336. المكان مدرج على خرائط جوجل في الفيوم، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+MNY+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%88%D8%B1%D9%82%E2%80%AD/data=!4m7!3m6!1s0x1459757964b01983:0x1cf089f80e2419ef!8m2!3d29.5215878!4d30.8849442!16s%2Fg%2F11fs2_gdcw!19sChIJgxmwZHl1WRQR7xkkDviJ8Bw"
+ },
+ {
+  "name": "مصنع العالميه لإعادة تدوير الورق",
+  "name_ar": "مصنع العالميه لإعادة تدوير الورق",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.5253335,
+  "lon": 30.8722671,
+  "materials": [
+   "paper"
+  ],
+  "governorate": "الفيوم",
+  "category": "مصنع العالميه لإعادة تدوير الورق",
+  "note_en": "Google Maps category: مصنع العالميه لإعادة تدوير الورق. Listed on Google Maps under الفيوم. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع العالميه لإعادة تدوير الورق. المكان مدرج على خرائط جوجل في الفيوم، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D9%87+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%88%D8%B1%D9%82%E2%80%AD/data=!4m7!3m6!1s0x1459750011434759:0xfe1ea14bf5a5b1d8!8m2!3d29.5253335!4d30.8722671!16s%2Fg%2F11z_8f3g_l!19sChIJWUdDEQB1WRQR2LGl9UuhHv4"
+ },
+ {
+  "name": "مصنع العدوة لتدوير المخلفات",
+  "name_ar": "مصنع العدوة لتدوير المخلفات",
+  "address": "مكتب حكومي",
+  "address_ar": "مكتب حكومي",
+  "lat": 29.338674,
+  "lon": 30.940005,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الفيوم",
+  "category": "مصنع العدوة لتدوير المخلفات",
+  "note_en": "Google Maps category: مصنع العدوة لتدوير المخلفات. Listed on Google Maps under الفيوم. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع العدوة لتدوير المخلفات. المكان مدرج على خرائط جوجل في الفيوم، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D8%A9+%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14598390bb3243dd:0x7127d521e2f9b876!8m2!3d29.338674!4d30.940005!16s%2Fg%2F11ss4vbqpw!19sChIJ3UMyu5CDWRQRdrj54iHVJ3E"
+ },
+ {
+  "name": "مصنع الفرسان لتصنيع ورق الكرتون",
+  "name_ar": "مصنع الفرسان لتصنيع ورق الكرتون",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.5234896,
+  "lon": 30.8698121,
+  "materials": [
+   "paper"
+  ],
+  "governorate": "الفيوم",
+  "phone": "+20 10 00356362",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 00356362. Listed on Google Maps under الفيوم. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 00356362. المكان مدرج على خرائط جوجل في الفيوم، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D9%81%D8%B1%D8%B3%D8%A7%D9%86+%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D8%B9+%D9%88%D8%B1%D9%82+%D8%A7%D9%84%D9%83%D8%B1%D8%AA%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x145975655f2413d7:0x5fcfa3387a026544!8m2!3d29.5234896!4d30.8698121!16s%2Fg%2F11p33cmjsf!19sChIJ1xMkX2V1WRQRRGUCejijz18"
+ },
+ {
+  "name": "موقع إعادة تدوير القمامة بقارون",
+  "name_ar": "موقع إعادة تدوير القمامة بقارون",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.3817085,
+  "lon": 30.4821337,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الفيوم",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under الفيوم. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في الفيوم، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D9%88%D9%82%D8%B9+%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%82%D9%85%D8%A7%D9%85%D8%A9+%D8%A8%D9%82%D8%A7%D8%B1%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14595f62f46e5ba1:0x85bf02fdb8cdd14c!8m2!3d29.3817085!4d30.4821337!16s%2Fg%2F11q4hd4ysz!19sChIJoVtu9GJfWRQRTNHNuP0Cv4U"
+ },
+ {
+  "name": "( تريبل ري ) لإعادة تدوير المخلفات الالكترونية Triple re E- waste recycling",
+  "name_ar": "( تريبل ري ) لإعادة تدوير المخلفات الالكترونية Triple re E- waste recycling",
+  "address": "6 فوة /الشهيد يحى عبد العزيز الصاوي",
+  "address_ar": "6 فوة /الشهيد يحى عبد العزيز الصاوي",
+  "lat": 30.0519915,
+  "lon": 31.2099088,
+  "materials": [
+   "e-waste"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 10:00 ص",
+  "phone": "+20 10 00691011",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 10:00 ص. Phone: +20 10 00691011. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 10:00 ص. تليفون: +20 10 00691011. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%28+%D8%AA%D8%B1%D9%8A%D8%A8%D9%84+%D8%B1%D9%8A+%29+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9+Triple+re+E-+waste+recycling%E2%80%AD/data=!4m7!3m6!1s0x145841b46db5ab77:0xe46ba8526df3e83c!8m2!3d30.0519915!4d31.2099088!16s%2Fg%2F11qyd7ng_9!19sChIJd6u1bbRBWBQRPOjzbVKoa-Q"
+ },
+ {
+  "name": "Bekia-بيكيا",
+  "name_ar": "Bekia-بيكيا",
+  "address": "42 المدينة المنورة",
+  "address_ar": "42 المدينة المنورة",
+  "lat": 30.045604,
+  "lon": 31.196584,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 11 25428292",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 11 25428292. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 11 25428292. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Bekia-%D8%A8%D9%8A%D9%83%D9%8A%D8%A7%E2%80%AD/data=!4m7!3m6!1s0x1458478dfcf485a5:0x89530e4c89a8f1c5!8m2!3d30.045604!4d31.196584!16s%2Fg%2F11fk4d_9tz!19sChIJpYX0_I1HWBQRxfGoiUwOU4k"
+ },
+ {
+  "name": "Greest Egypt",
+  "address": "3B Greest Building, 273",
+  "lat": 29.9787385,
+  "lon": 31.277792,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم الأحد عند الساعة 9:00 ص",
+  "phone": "+20 2 25201754",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم الأحد عند الساعة 9:00 ص. Phone: +20 2 25201754. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم الأحد عند الساعة 9:00 ص. تليفون: +20 2 25201754. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Greest+Egypt/data=!4m7!3m6!1s0x14583909a88eeee5:0x1a49e22138228c3b!8m2!3d29.9787385!4d31.277792!16s%2Fg%2F11shrt3nsj!19sChIJ5e6OqAk5WBQRO4wiOCHiSRo"
+ },
+ {
+  "name": "ITAD Egypt",
+  "address": "El-Obour Buildings، صلاح سالم",
+  "address_ar": "El-Obour Buildings، صلاح سالم",
+  "lat": 30.0761891,
+  "lon": 31.3074847,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "phone": "+20 2 24010640",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 2 24010640. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 2 24010640. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/ITAD+Egypt/data=!4m7!3m6!1s0x14583f59cdff3429:0xcad560838c42a7d5!8m2!3d30.0761891!4d31.3074847!16s%2Fg%2F11z7gc6686!19sChIJKTT_zVk_WBQR1adCjINg1co"
+ },
+ {
+  "name": "Outgreens Egypt",
+  "address": "",
+  "lat": 29.9649478,
+  "lon": 31.2496461,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 12 00560000",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 12 00560000. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 12 00560000. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Outgreens+Egypt/data=!4m7!3m6!1s0x1458414a9f40094b:0x661a54ac2c38984e!8m2!3d29.9649478!4d31.2496461!16s%2Fg%2F11g6nkfsqx!19sChIJSwlAn0pBWBQRTpg4LKxUGmY"
+ },
+ {
+  "name": "The Zabbaleen 'The Garbage People of Cairo'",
+  "address": "",
+  "lat": 30.0343397,
+  "lon": 31.2763113,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/The+Zabbaleen+%27The+Garbage+People+of+Cairo%27/data=!4m7!3m6!1s0x14583f39b645cf7d:0xa998a1dffd253c97!8m2!3d30.0343397!4d31.2763113!16s%2Fg%2F11j9dqgt0c!19sChIJfc9Ftjk_WBQRlzwl_d-hmKk"
+ },
+ {
+  "name": "Triple Re",
+  "address": "El Shabab Stores, Plot 95, 6th",
+  "lat": 29.9115567,
+  "lon": 30.8712302,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "phone": "+20 10 00691011",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 00691011. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 00691011. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Triple+Re/data=!4m7!3m6!1s0x1458ffb850afebaf:0x57cc601c95ba135d!8m2!3d29.9115567!4d30.8712302!16s%2Fg%2F11fn51ftgh!19sChIJr-uvULj_WBQRXRO6lRxgzFc"
+ },
+ {
+  "name": "ارتقاء الخدمات المتكاملة و تدوير المخلفات",
+  "name_ar": "ارتقاء الخدمات المتكاملة و تدوير المخلفات",
+  "address": "",
+  "lat": 29.9481206,
+  "lon": 30.9877643,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم الأحد عند الساعة 8:00 ص",
+  "phone": "+20 12 73758800",
+  "category": "ارتقاء الخدمات المتكاملة و تدوير المخلفات",
+  "note_en": "Google Maps category: ارتقاء الخدمات المتكاملة و تدوير المخلفات. Hours as listed: مغلق · يفتح يوم الأحد عند الساعة 8:00 ص. Phone: +20 12 73758800. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ارتقاء الخدمات المتكاملة و تدوير المخلفات. المواعيد كما هي مكتوبة: مغلق · يفتح يوم الأحد عند الساعة 8:00 ص. تليفون: +20 12 73758800. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1+%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9+%D9%88+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x14585164bbac7ad3:0x6c5d5af5049b2c76!8m2!3d29.9481206!4d30.9877643!16s%2Fg%2F11hz_8k7rn!19sChIJ03qsu2RRWBQRdiybBPVaXWw"
+ },
+ {
+  "name": "الشركة المصرية لتدوير المخلفات الصلبة",
+  "name_ar": "الشركة المصرية لتدوير المخلفات الصلبة",
+  "address": "شركة",
+  "address_ar": "شركة",
+  "lat": 30.196938,
+  "lon": 31.446481,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم الأحد عند الساعة 8:00 ص",
+  "phone": "+20 2 44891061",
+  "category": "الشركة المصرية لتدوير المخلفات الصلبة",
+  "note_en": "Google Maps category: الشركة المصرية لتدوير المخلفات الصلبة. Hours as listed: مغلق · يفتح يوم الأحد عند الساعة 8:00 ص. Phone: +20 2 44891061. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: الشركة المصرية لتدوير المخلفات الصلبة. المواعيد كما هي مكتوبة: مغلق · يفتح يوم الأحد عند الساعة 8:00 ص. تليفون: +20 2 44891061. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9+%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%B5%D9%84%D8%A8%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14581a9d42f74f53:0x2fc2e1863c7d0257!8m2!3d30.196938!4d31.446481!16s%2Fg%2F1tggqtpw!19sChIJU0_3Qp0aWBQRVwJ9PIbhwi8"
+ },
+ {
+  "name": "الشركه المصريه لتدوير المخلفات ( ايكم)",
+  "name_ar": "الشركه المصريه لتدوير المخلفات ( ايكم)",
+  "address": "5CX6+HVQ",
+  "lat": 30.1989513,
+  "lon": 31.4122407,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "phone": "+20 11 48288805",
+  "category": "الشركه المصريه لتدوير المخلفات ( ايكم)",
+  "note_en": "Google Maps category: الشركه المصريه لتدوير المخلفات ( ايكم). Phone: +20 11 48288805. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: الشركه المصريه لتدوير المخلفات ( ايكم). تليفون: +20 11 48288805. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D9%87+%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%87+%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%28+%D8%A7%D9%8A%D9%83%D9%85%29%E2%80%AD/data=!4m7!3m6!1s0x145811aecc6a9bcf:0x3e942baec6f7c59a!8m2!3d30.1989513!4d31.4122407!16s%2Fg%2F11q1r5wphg!19sChIJz5tqzK4RWBQRmsX3xq4rlD4"
+ },
+ {
+  "name": "شركة إكستريم ابراهيم ابو سليمان لتدوير المخلفات الإلكترونية والكهربائية",
+  "name_ar": "شركة إكستريم ابراهيم ابو سليمان لتدوير المخلفات الإلكترونية والكهربائية",
+  "address": "Mit Nama, El Tareeq El Batee, Factory Road",
+  "lat": 30.14449,
+  "lon": 31.2295844,
+  "materials": [
+   "e-waste"
+  ],
+  "governorate": "القاهرة",
+  "phone": "+20 10 61220002",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 61220002. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 61220002. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D8%A5%D9%83%D8%B3%D8%AA%D8%B1%D9%8A%D9%85+%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85+%D8%A7%D8%A8%D9%88+%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86+%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9+%D9%88%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14586b2426faf621:0xfe5aedcaf53de273!8m2!3d30.14449!4d31.2295844!16s%2Fg%2F11zh8lyfzd!19sChIJIfb6JiRrWBQRc-I99crtWv4"
+ },
+ {
+  "name": "شركة يونيتد جروب لاعادة تدوير المخلفات الدور الارضي",
+  "name_ar": "شركة يونيتد جروب لاعادة تدوير المخلفات الدور الارضي",
+  "address": "الموقع الإلكتروني",
+  "address_ar": "الموقع الإلكتروني",
+  "lat": 29.966114,
+  "lon": 31.2808053,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم الأحد عند الساعة 8:00 ص",
+  "phone": "+20 10 26763158",
+  "category": "شركة يونيتد جروب لاعادة تدوير المخلفات الدور الارضي",
+  "note_en": "Google Maps category: شركة يونيتد جروب لاعادة تدوير المخلفات الدور الارضي. Hours as listed: مغلق · يفتح يوم الأحد عند الساعة 8:00 ص. Phone: +20 10 26763158. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: شركة يونيتد جروب لاعادة تدوير المخلفات الدور الارضي. المواعيد كما هي مكتوبة: مغلق · يفتح يوم الأحد عند الساعة 8:00 ص. تليفون: +20 10 26763158. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D9%8A%D9%88%D9%86%D9%8A%D8%AA%D8%AF+%D8%AC%D8%B1%D9%88%D8%A8+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D8%AF%D9%88%D8%B1+%D8%A7%D9%84%D8%A7%D8%B1%D8%B6%D9%8A%E2%80%AD/data=!4m7!3m6!1s0x145838693b6de9a1:0xf945ad57a4152f31!8m2!3d29.966114!4d31.2808053!16s%2Fg%2F11dx8l62xb!19sChIJoeltO2k4WBQRMS8VpFetRfk"
+ },
+ {
+  "name": "مصنع العوف لاعاده تدوير البلاستيك",
+  "name_ar": "مصنع العوف لاعاده تدوير البلاستيك",
+  "address": "",
+  "lat": 29.9392337,
+  "lon": 31.2158458,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "القاهرة",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "phone": "+20 11 15458104",
+  "category": "مصنع العوف لاعاده تدوير البلاستيك",
+  "note_en": "Google Maps category: مصنع العوف لاعاده تدوير البلاستيك. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Phone: +20 11 15458104. Listed on Google Maps under القاهرة. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع العوف لاعاده تدوير البلاستيك. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. تليفون: +20 11 15458104. المكان مدرج على خرائط جوجل في القاهرة، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D8%B9%D9%88%D9%81+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x145849fa74d030f7:0x8f82f575d9348f23!8m2!3d29.9392337!4d31.2158458!16s%2Fg%2F11pv5nyrx9!19sChIJ9zDQdPpJWBQRI4802XX1go8"
+ },
+ {
+  "name": "New Era Metals",
+  "address": "14E El Safa Area",
+  "lat": 30.2839667,
+  "lon": 31.3665892,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "القليوبية",
+  "hours": "مفتوح · يغلق عند الساعة 9:00 م",
+  "phone": "+20 10 66922256",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مفتوح · يغلق عند الساعة 9:00 م. Phone: +20 10 66922256. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مفتوح · يغلق عند الساعة 9:00 م. تليفون: +20 10 66922256. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/New+Era+Metals/data=!4m7!3m6!1s0x14580fa9f1fd4045:0xdf11d8f6a98ee2e3!8m2!3d30.2839667!4d31.3665892!16s%2Fg%2F11stf__hbx!19sChIJRUD98akPWBQR4-KOqfbYEd8"
+ },
+ {
+  "name": "الصالح للكرتون المضلع",
+  "name_ar": "الصالح للكرتون المضلع",
+  "address": "C5XW+X3X، طريق مصر الاسكندرية الزراعي",
+  "address_ar": "C5XW+X3X، طريق مصر الاسكندرية الزراعي",
+  "lat": 30.4499946,
+  "lon": 31.195219,
+  "materials": [
+   "paper"
+  ],
+  "governorate": "القليوبية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD+%D9%84%D9%84%D9%83%D8%B1%D8%AA%D9%88%D9%86+%D8%A7%D9%84%D9%85%D8%B6%D9%84%D8%B9%E2%80%AD/data=!4m7!3m6!1s0x14587560b0e4ec7f:0xcf363fec96d8e22a!8m2!3d30.4499946!4d31.195219!16s%2Fg%2F11j3pt6yb9!19sChIJf-zksGB1WBQRKuLYluw_Ns8"
+ },
+ {
+  "name": "القاسم لإعادة تدوير البلاستيك-البروبلين-",
+  "name_ar": "القاسم لإعادة تدوير البلاستيك-البروبلين-",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.2786848,
+  "lon": 31.382588,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "القليوبية",
+  "category": "القاسم لإعادة تدوير البلاستيك-البروبلين-",
+  "note_en": "Google Maps category: القاسم لإعادة تدوير البلاستيك-البروبلين-. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: القاسم لإعادة تدوير البلاستيك-البروبلين-. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%A8%D9%84%D9%8A%D9%86-%E2%80%AD/data=!4m7!3m6!1s0x14580e5c75aa6af3:0x45fdab223b1c87e8!8m2!3d30.2786848!4d31.382588!16s%2Fg%2F11_1n5ht60!19sChIJ82qqdVwOWBQR6IccOyKr_UU"
+ },
+ {
+  "name": "المصريه لاعاده تدوير البلاستيك",
+  "name_ar": "المصريه لاعاده تدوير البلاستيك",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.2657458,
+  "lon": 31.3952248,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "القليوبية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "phone": "+20 10 63467208",
+  "category": "المصريه لاعاده تدوير البلاستيك",
+  "note_en": "Google Maps category: المصريه لاعاده تدوير البلاستيك. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Phone: +20 10 63467208. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: المصريه لاعاده تدوير البلاستيك. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. تليفون: +20 10 63467208. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%87+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14580faf510fcb25:0x4f13b3137b89791!8m2!3d30.2657458!4d31.3952248!16s%2Fg%2F11y6p1vbj6!19sChIJJcsPUa8PWBQRkZe4NzE78QQ"
+ },
+ {
+  "name": "تجاره",
+  "name_ar": "تجاره",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.3143132,
+  "lon": 31.163642,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القليوبية",
+  "phone": "+20 12 26157240",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 12 26157240. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 12 26157240. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AA%D8%AC%D8%A7%D8%B1%D9%87%E2%80%AD/data=!4m7!3m6!1s0x145871f0e8a3d3e9:0x881bfe98b40cf99e!8m2!3d30.3143132!4d31.163642!16s%2Fg%2F12ml2lhkf!19sChIJ6dOj6PBxWBQRnvkMtJj-G4g"
+ },
+ {
+  "name": "خط انتاج عبوات تغليفRoka",
+  "name_ar": "خط انتاج عبوات تغليفRoka",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.3982904,
+  "lon": 31.2064025,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "القليوبية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 10 20953937",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 10 20953937. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 10 20953937. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AE%D8%B7+%D8%A7%D9%86%D8%AA%D8%A7%D8%AC+%D8%B9%D8%A8%D9%88%D8%A7%D8%AA+%D8%AA%D8%BA%D9%84%D9%8A%D9%81Roka%E2%80%AD/data=!4m7!3m6!1s0x14587516c7afca95:0x2088a9046cff7e57!8m2!3d30.3982904!4d31.2064025!16s%2Fg%2F11vcm_h5rd!19sChIJlcqvxxZ1WBQRV37_bASpiCA"
+ },
+ {
+  "name": "شركة الراعي للبلاستيك، أبوزعبل البلد",
+  "name_ar": "شركة الراعي للبلاستيك، أبوزعبل البلد",
+  "address": "Unnamed Road",
+  "lat": 30.2387207,
+  "lon": 31.3663471,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "القليوبية",
+  "phone": "+20 10 62030804",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 62030804. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 62030804. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B4%D8%B1%D9%83%D8%A9+%D8%A7%D9%84%D8%B1%D8%A7%D8%B9%D9%8A+%D9%84%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%D8%8C+%D8%A3%D8%A8%D9%88%D8%B2%D8%B9%D8%A8%D9%84+%D8%A7%D9%84%D8%A8%D9%84%D8%AF%E2%80%AD/data=!4m7!3m6!1s0x145811104493f761:0x38fca8e1f82136ae!8m2!3d30.2387207!4d31.3663471!16s%2Fg%2F11kmv_r9hh!19sChIJYfeTRBARWBQRrjYh-OGo_Dg"
+ },
+ {
+  "name": "مصنع عمرو يوسف إعادة تدوير بلاستيك",
+  "name_ar": "مصنع عمرو يوسف إعادة تدوير بلاستيك",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.2660166,
+  "lon": 31.3896056,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "القليوبية",
+  "category": "مصنع عمرو يوسف إعادة تدوير بلاستيك",
+  "note_en": "Google Maps category: مصنع عمرو يوسف إعادة تدوير بلاستيك. Listed on Google Maps under القليوبية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع عمرو يوسف إعادة تدوير بلاستيك. المكان مدرج على خرائط جوجل في القليوبية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%B9%D9%85%D8%B1%D9%88+%D9%8A%D9%88%D8%B3%D9%81+%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14580f005176df31:0xd0cce7e79b1eaf1f!8m2!3d30.2660166!4d31.3896056!16s%2Fg%2F11z8tlf0py!19sChIJMd92UQAPWBQRH68em-fnzNA"
+ },
+ {
+  "name": "Green Minds",
+  "address": "H52F+9H5",
+  "lat": 30.5508827,
+  "lon": 31.1739977,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "المنوفية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under المنوفية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في المنوفية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Green+Minds/data=!4m7!3m6!1s0x14f7dc0101bfdd43:0xb251a6091d64ae05!8m2!3d30.5508827!4d31.1739977!16s%2Fg%2F11f40sz8br!19sChIJQ92_AQHc9xQRBa5kHQmmUbI"
+ },
+ {
+  "name": "Replay for Plastic Recycling",
+  "address": "CJFH+F34",
+  "lat": 30.4236255,
+  "lon": 30.6281434,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "المنوفية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "phone": "+20 10 96495155",
+  "category": "Replay for Plastic Recycling",
+  "note_en": "Google Maps category: Replay for Plastic Recycling. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Phone: +20 10 96495155. Listed on Google Maps under المنوفية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: Replay for Plastic Recycling. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. تليفون: +20 10 96495155. المكان مدرج على خرائط جوجل في المنوفية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Replay+for+Plastic+Recycling/data=!4m7!3m6!1s0x145891a325a8eed3:0xaf6b99a475a082f2!8m2!3d30.4236255!4d30.6281434!16s%2Fg%2F11zypnsrqf!19sChIJ0-6oJaORWBQR8oKgdaSZa68"
+ },
+ {
+  "name": "البدر لرفع مخلفات المصانع",
+  "name_ar": "البدر لرفع مخلفات المصانع",
+  "address": "التوفيقيه",
+  "address_ar": "التوفيقيه",
+  "lat": 30.4306211,
+  "lon": 30.8311619,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "المنوفية",
+  "hours": "مفتوح على مدار الساعة",
+  "phone": "+20 12 03730999",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Hours as listed: مفتوح على مدار الساعة. Phone: +20 12 03730999. Listed on Google Maps under المنوفية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. تليفون: +20 12 03730999. المكان مدرج على خرائط جوجل في المنوفية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D8%A8%D8%AF%D8%B1+%D9%84%D8%B1%D9%81%D8%B9+%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%86%D8%B9%E2%80%AD/data=!4m7!3m6!1s0x145887a67378f4bf:0x32b6ffa199960f95!8m2!3d30.4306211!4d30.8311619!16s%2Fg%2F11m5ll_vqv!19sChIJv_R4c6aHWBQRlQ-WmaH_tjI"
+ },
+ {
+  "name": "الكينج لصيانه الاجهزه الالكترونيه",
+  "name_ar": "الكينج لصيانه الاجهزه الالكترونيه",
+  "address": "كفر شنوان، شبين الكوم، محافظة المنوفية 6121152، مصر",
+  "address_ar": "كفر شنوان، شبين الكوم، محافظة المنوفية 6121152، مصر",
+  "lat": 30.5001798,
+  "lon": 31.0090857,
+  "materials": [
+   "e-waste"
+  ],
+  "governorate": "المنوفية",
+  "hours": "مغلق",
+  "phone": "+20 10 92375924",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق. Phone: +20 10 92375924. Listed on Google Maps under المنوفية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق. تليفون: +20 10 92375924. المكان مدرج على خرائط جوجل في المنوفية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%AC+%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D9%87+%D8%A7%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D9%87+%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%87%E2%80%AD/@30.5001798,31.0090857,17z/data=!3m1!4b1!4m6!3m5!1s0x1458794467b57c7f:0xdbce1af04c6e9c4b!8m2!3d30.5001798!4d31.0090857!16s%2Fg%2F11np3_s89v"
+ },
+ {
+  "name": "على فتيس",
+  "name_ar": "على فتيس",
+  "address": "G565+4J2",
+  "lat": 30.5102532,
+  "lon": 31.1590082,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "المنوفية",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 12 22999345",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 12 22999345. Listed on Google Maps under المنوفية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 12 22999345. المكان مدرج على خرائط جوجل في المنوفية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%B9%D9%84%D9%89+%D9%81%D8%AA%D9%8A%D8%B3%E2%80%AD/data=!4m7!3m6!1s0x14f7d900eac4693f:0xb7419226db518f96!8m2!3d30.5102532!4d31.1590082!16s%2Fg%2F11kv7s36vf!19sChIJP2nE6gDZ9xQRlo9R2yaSQbc"
+ },
+ {
+  "name": "مصنع بلستكة",
+  "name_ar": "مصنع بلستكة",
+  "address": "P24F+JWP",
+  "lat": 30.7067259,
+  "lon": 31.0251033,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "المنوفية",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under المنوفية. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في المنوفية، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A8%D9%84%D8%B3%D8%AA%D9%83%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f7cf005921a9d3:0xfdf15e75b80b8859!8m2!3d30.7067259!4d31.0251033!16s%2Fg%2F11mf4rggfc!19sChIJ06khWQDP9xQRWYgLuHVe8f0"
+ },
+ {
+  "name": "EDWA Recycling Plant (Tadweer El-EDWA)",
+  "address": "مقلب قمامة",
+  "address_ar": "مقلب قمامة",
+  "lat": 28.7553206,
+  "lon": 30.718619,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "المنيا",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 12 71996643",
+  "category": "EDWA Recycling Plant (Tadweer El-EDWA)",
+  "note_en": "Google Maps category: EDWA Recycling Plant (Tadweer El-EDWA). Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 12 71996643. Listed on Google Maps under المنيا. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: EDWA Recycling Plant (Tadweer El-EDWA). المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 12 71996643. المكان مدرج على خرائط جوجل في المنيا، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/EDWA+Recycling+Plant+%28Tadweer+El-EDWA%29/data=!4m7!3m6!1s0x145bb00f38533179:0x54719472bbf11ad3!8m2!3d28.7553206!4d30.718619!16s%2Fg%2F11h9x2lxvf!19sChIJeTFTOA-wWxQR0xrxu3KUcVQ"
+ },
+ {
+  "name": "Vermi Valley",
+  "address": "الدائري الشرقي، طريق",
+  "address_ar": "الدائري الشرقي، طريق",
+  "lat": 25.413464,
+  "lon": 30.5765671,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "الوادي الجديد",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Listed on Google Maps under الوادي الجديد. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. المكان مدرج على خرائط جوجل في الوادي الجديد، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Vermi+Valley/data=!4m7!3m6!1s0x144761c5d3ccb5fb:0x687d4b26195cd38e!8m2!3d25.413464!4d30.5765671!16s%2Fg%2F11tn07dh_8!19sChIJ-7XM08VhRxQRjtNcGSZLfWg"
+ },
+ {
+  "name": "...",
+  "address": "مغلق نهائيًا",
+  "address_ar": "مغلق نهائيًا",
+  "lat": 29.050892,
+  "lon": 31.1019844,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "بني سويف",
+  "phone": "+20 10 68358285",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Phone: +20 10 68358285. Listed on Google Maps under بني سويف. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. تليفون: +20 10 68358285. المكان مدرج على خرائط جوجل في بني سويف، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/.../data=!4m7!3m6!1s0x145a27fb09eea3f1:0xa4fe414049ae0e1!8m2!3d29.050892!4d31.1019844!16s%2Fg%2F11r_mjjw68!19sChIJ8aPuCfsnWhQR4eCaBBTkTwo"
+ },
+ {
+  "name": "تجميع الخردة",
+  "name_ar": "تجميع الخردة",
+  "address": "4X2F+M6P",
+  "lat": 29.1017074,
+  "lon": 30.9730703,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "بني سويف",
+  "category": "تجميع الخردة",
+  "note_en": "Google Maps category: تجميع الخردة. Listed on Google Maps under بني سويف. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: تجميع الخردة. المكان مدرج على خرائط جوجل في بني سويف، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AA%D8%AC%D9%85%D9%8A%D8%B9+%D8%A7%D9%84%D8%AE%D8%B1%D8%AF%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x145a2b631d198a9d:0x60aa62ff9f7b08f6!8m2!3d29.1017074!4d30.9730703!16s%2Fg%2F11rv5gjgqh!19sChIJnYoZHWMrWhQR9gh7n_9iqmA"
+ },
+ {
+  "name": "خرازه بلاستك",
+  "name_ar": "خرازه بلاستك",
+  "address": "قريه",
+  "address_ar": "قريه",
+  "lat": 29.1102346,
+  "lon": 30.9685627,
+  "materials": [
+   "plastic",
+   "metal"
+  ],
+  "governorate": "بني سويف",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Listed on Google Maps under بني سويف. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. المكان مدرج على خرائط جوجل في بني سويف، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AE%D8%B1%D8%A7%D8%B2%D9%87+%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%83%E2%80%AD/data=!4m7!3m6!1s0x145a2b1d762a8a77:0x70965206b1108077!8m2!3d29.1102346!4d30.9685627!16s%2Fg%2F11khn0dy4g!19sChIJd4oqdh0rWhQRd4AQsQZSlnA"
+ },
+ {
+  "name": "كبس استيل",
+  "name_ar": "كبس استيل",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.2946013,
+  "lon": 30.8629406,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "بني سويف",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under بني سويف. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في بني سويف، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%83%D8%A8%D8%B3+%D8%A7%D8%B3%D8%AA%D9%8A%D9%84%E2%80%AD/data=!4m7!3m6!1s0x14597f005d1d131b:0xb82f6fe6e7931fb0!8m2!3d29.2946013!4d30.8629406!16s%2Fg%2F11nvgdws8p!19sChIJGxMdXQB_WRQRsB-T5-ZvL7g"
+ },
+ {
+  "name": "كسارة المهندس احمد لأعاده تدوير المواد البلاستيكيه",
+  "name_ar": "كسارة المهندس احمد لأعاده تدوير المواد البلاستيكيه",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 29.222357,
+  "lon": 31.109139,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "بني سويف",
+  "phone": "+20 11 17220067",
+  "category": "كسارة المهندس احمد لأعاده تدوير المواد البلاستيكيه",
+  "note_en": "Google Maps category: كسارة المهندس احمد لأعاده تدوير المواد البلاستيكيه. Phone: +20 11 17220067. Listed on Google Maps under بني سويف. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: كسارة المهندس احمد لأعاده تدوير المواد البلاستيكيه. تليفون: +20 11 17220067. المكان مدرج على خرائط جوجل في بني سويف، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%83%D8%B3%D8%A7%D8%B1%D8%A9+%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3+%D8%A7%D8%AD%D9%85%D8%AF+%D9%84%D8%A3%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%D9%8A%D9%87%E2%80%AD/data=!4m7!3m6!1s0x145989ec097ecd1b:0xf9d615f4d0bffefc!8m2!3d29.222357!4d31.109139!16s%2Fg%2F11vsbqqsn2!19sChIJG81-CeyJWRQR_P6_0PQV1vk"
+ },
+ {
+  "name": "كمبوست الشروق",
+  "name_ar": "كمبوست الشروق",
+  "address": "الموقع الإلكتروني",
+  "address_ar": "الموقع الإلكتروني",
+  "lat": 29.2546019,
+  "lon": 31.0757476,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "بني سويف",
+  "hours": "مفتوح على مدار الساعة",
+  "phone": "+20 12 22379912",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مفتوح على مدار الساعة. Phone: +20 12 22379912. Listed on Google Maps under بني سويف. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. تليفون: +20 12 22379912. المكان مدرج على خرائط جوجل في بني سويف، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%83%D9%85%D8%A8%D9%88%D8%B3%D8%AA+%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%E2%80%AD/data=!4m7!3m6!1s0x145985e3ca1bfc0f:0xd4f3ee42c3cc0704!8m2!3d29.2546019!4d31.0757476!16s%2Fg%2F11jzh3xkmp!19sChIJD_wbyuOFWRQRBAfMw0Lu89Q"
+ },
+ {
+  "name": "مدشة الاخوة لتجارة الاعلاف( العمده احمد )",
+  "name_ar": "مدشة الاخوة لتجارة الاعلاف( العمده احمد )",
+  "address": "مدخل ابو دفيه، منشأة رمزي، أطسا،",
+  "address_ar": "مدخل ابو دفيه، منشأة رمزي، أطسا،",
+  "lat": 29.204019,
+  "lon": 30.8323495,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "بني سويف",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under بني سويف. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في بني سويف، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%AF%D8%B4%D8%A9+%D8%A7%D9%84%D8%A7%D8%AE%D9%88%D8%A9+%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9+%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D8%A7%D9%81%28+%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D9%87+%D8%A7%D8%AD%D9%85%D8%AF+%29%E2%80%AD/data=!4m7!3m6!1s0x145bd5f88752b25f:0xa188722b56d006e9!8m2!3d29.204019!4d30.8323495!16s%2Fg%2F11fj74969z!19sChIJX7JSh_jVWxQR6QbQVityiKE"
+ },
+ {
+  "name": "اعاده تدوير البلاستيك",
+  "name_ar": "اعاده تدوير البلاستيك",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.2208566,
+  "lon": 32.2805967,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "بورسعيد",
+  "category": "اعاده تدوير البلاستيك",
+  "note_en": "Google Maps category: اعاده تدوير البلاستيك. Listed on Google Maps under بورسعيد. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: اعاده تدوير البلاستيك. المكان مدرج على خرائط جوجل في بورسعيد، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f99f004d0a41a5:0xbb8869431a333e8b!8m2!3d31.2208566!4d32.2805967!16s%2Fg%2F11y_j_jcjj!19sChIJpUEKTQCf-RQRiz4zGkNpiLs"
+ },
+ {
+  "name": "مصنع بيور للبلاستيك",
+  "name_ar": "مصنع بيور للبلاستيك",
+  "address": "بورسعيد - بورفؤاد",
+  "address_ar": "بورسعيد - بورفؤاد",
+  "lat": 31.2299274,
+  "lon": 32.2883483,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "بورسعيد",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 12 28030434",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 12 28030434. Listed on Google Maps under بورسعيد. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 12 28030434. المكان مدرج على خرائط جوجل في بورسعيد، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A8%D9%8A%D9%88%D8%B1+%D9%84%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f99ff9435e4c15:0x2ed3681c27f785c3!8m2!3d31.2299274!4d32.2883483!16s%2Fg%2F11gw3b0wrg!19sChIJFUxeQ_mf-RQRw4X3Jxxo0y4"
+ },
+ {
+  "name": "ابراهيم علي سعيد احمد",
+  "name_ar": "ابراهيم علي سعيد احمد",
+  "address": "W72C+94C، ثان شرم الشيخ، محافظة جنوب سيناء 8760001، مصر",
+  "address_ar": "W72C+94C، ثان شرم الشيخ، محافظة جنوب سيناء 8760001، مصر",
+  "lat": 27.900928,
+  "lon": 34.2702513,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "جنوب سيناء",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Listed on Google Maps under جنوب سيناء. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. المكان مدرج على خرائط جوجل في جنوب سيناء، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85+%D8%B9%D9%84%D9%8A+%D8%B3%D8%B9%D9%8A%D8%AF+%D8%A7%D8%AD%D9%85%D8%AF%E2%80%AD/@27.900928,34.2702513,17z/data=!3m1!4b1!4m6!3m5!1s0x14533910c3414e61:0xb2d4784a7b17b908!8m2!3d27.900928!4d34.2702513!16s%2Fg%2F11sm7561d5"
+ },
+ {
+  "name": "Egypt Wood Pellets Co.",
+  "address": "",
+  "lat": 31.4226063,
+  "lon": 31.7048507,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "دمياط",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 57 2424201",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 57 2424201. Listed on Google Maps under دمياط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 57 2424201. المكان مدرج على خرائط جوجل في دمياط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Egypt+Wood+Pellets+Co./data=!4m7!3m6!1s0x14f9e3910f1e3165:0x23f5f5b1189d986b!8m2!3d31.4226063!4d31.7048507!16s%2Fg%2F11b5pjxml8!19sChIJZTEeD5Hj-RQRa5idGLH19SM"
+ },
+ {
+  "name": "إل لنجه لتجارت الكرتون و الخرده",
+  "name_ar": "إل لنجه لتجارت الكرتون و الخرده",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.2908816,
+  "lon": 31.5045171,
+  "materials": [
+   "paper"
+  ],
+  "governorate": "دمياط",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 8:00 ص",
+  "phone": "+20 10 12971719",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. Phone: +20 10 12971719. Listed on Google Maps under دمياط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 8:00 ص. تليفون: +20 10 12971719. المكان مدرج على خرائط جوجل في دمياط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A5%D9%84+%D9%84%D9%86%D8%AC%D9%87+%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA+%D8%A7%D9%84%D9%83%D8%B1%D8%AA%D9%88%D9%86+%D9%88+%D8%A7%D9%84%D8%AE%D8%B1%D8%AF%D9%87%E2%80%AD/data=!4m7!3m6!1s0x14f7676871164da9:0x7fce90ec835f3e56!8m2!3d31.2908816!4d31.5045171!16s%2Fg%2F11tp23n0wz!19sChIJqU0WcWhn9xQRVj5fg-yQzn8"
+ },
+ {
+  "name": "مركز حتاتة لأنتاج خلايا انتاج الوقود من الماء",
+  "name_ar": "مركز حتاتة لأنتاج خلايا انتاج الوقود من الماء",
+  "address": "5WGV+MJQ، المرور",
+  "address_ar": "5WGV+MJQ، المرور",
+  "lat": 31.1767188,
+  "lon": 31.944106,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "دمياط",
+  "phone": "+20 10 02778948",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Phone: +20 10 02778948. Listed on Google Maps under دمياط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. تليفون: +20 10 02778948. المكان مدرج على خرائط جوجل في دمياط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B1%D9%83%D8%B2+%D8%AD%D8%AA%D8%A7%D8%AA%D8%A9+%D9%84%D8%A3%D9%86%D8%AA%D8%A7%D8%AC+%D8%AE%D9%84%D8%A7%D9%8A%D8%A7+%D8%A7%D9%86%D8%AA%D8%A7%D8%AC+%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%A7%D8%A1%E2%80%AD/data=!4m7!3m6!1s0x14f9c1e763e151ff:0xb48db8b4b7a93c33!8m2!3d31.1767188!4d31.944106!16s%2Fg%2F11qpnr4v2_!19sChIJ_1HhY-fB-RQRMzypt7S4jbQ"
+ },
+ {
+  "name": "مصنع",
+  "name_ar": "مصنع",
+  "address": "5X9Q+2VX، المنزله - المطريه",
+  "address_ar": "5X9Q+2VX، المنزله - المطريه",
+  "lat": 31.1676109,
+  "lon": 31.9897353,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "دمياط",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under دمياط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في دمياط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9%E2%80%AD/data=!4m7!3m6!1s0x14f9c14aa89d1893:0x6a42f62e354e55a5!8m2!3d31.1676109!4d31.9897353!16s%2Fg%2F11mr2w6fzm!19sChIJkxidqErB-RQRpVVONS72Qmo"
+ },
+ {
+  "name": "ورشة تصنيع السفن",
+  "name_ar": "ورشة تصنيع السفن",
+  "address": "GR2M+8MQ",
+  "lat": 31.5008429,
+  "lon": 31.8342468,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "دمياط",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under دمياط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في دمياط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%88%D8%B1%D8%B4%D8%A9+%D8%AA%D8%B5%D9%86%D9%8A%D8%B9+%D8%A7%D9%84%D8%B3%D9%81%D9%86%E2%80%AD/data=!4m7!3m6!1s0x14f9f0ead7417249:0xdf420919e07088a5!8m2!3d31.5008429!4d31.8342468!16s%2Fg%2F11c542_r0_!19sChIJSXJB1-rw-RQRpYhw4BkJQt8"
+ },
+ {
+  "name": "ورشة تصنيع سفن الصيد",
+  "name_ar": "ورشة تصنيع سفن الصيد",
+  "address": "FRXM+RCX، مدينة عزبة البرج، الظهير الصحراوى لمحافظة دمياط، محافظة دمياط 8066081، مصر",
+  "address_ar": "FRXM+RCX، مدينة عزبة البرج، الظهير الصحراوى لمحافظة دمياط، محافظة دمياط 8066081، مصر",
+  "lat": 31.4996154,
+  "lon": 31.8336205,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "دمياط",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Listed on Google Maps under دمياط. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المكان مدرج على خرائط جوجل في دمياط، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%88%D8%B1%D8%B4%D8%A9+%D8%AA%D8%B5%D9%86%D9%8A%D8%B9+%D8%B3%D9%81%D9%86+%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%E2%80%AD/@31.4996154,31.8336205,17z/data=!3m1!4b1!4m6!3m5!1s0x14f9f0eb348dd319:0x804d0e61c90c20aa!8m2!3d31.4996154!4d31.8336205!16s%2Fg%2F11c52b802z"
+ },
+ {
+  "name": "Demn",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 26.5234264,
+  "lon": 31.6810647,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "سوهاج",
+  "category": "مركز تدوير الزجاجات والعُلَّب الفارغة",
+  "note_en": "Google Maps category: مركز تدوير الزجاجات والعُلَّب الفارغة. Listed on Google Maps under سوهاج. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز تدوير الزجاجات والعُلَّب الفارغة. المكان مدرج على خرائط جوجل في سوهاج، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/Demn/data=!4m7!3m6!1s0x144f59000d952043:0x9e8585a55a7a53b4!8m2!3d26.5234264!4d31.6810647!16s%2Fg%2F11wqcfwvgx!19sChIJQyCVDQBZTxQRtFN6WqWFhZ4"
+ },
+ {
+  "name": "اعاده تدوير اطارات السيارات",
+  "name_ar": "اعاده تدوير اطارات السيارات",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 26.5590737,
+  "lon": 31.6956705,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "سوهاج",
+  "category": "اعاده تدوير اطارات السيارات",
+  "note_en": "Google Maps category: اعاده تدوير اطارات السيارات. Listed on Google Maps under سوهاج. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: اعاده تدوير اطارات السيارات. المكان مدرج على خرائط جوجل في سوهاج، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%E2%80%AD/data=!4m7!3m6!1s0x144f59002dbf7247:0x32dccb1accc582b4!8m2!3d26.5590737!4d31.6956705!16s%2Fg%2F11vr57fyq2!19sChIJR3K_LQBZTxQRtILFzBrL3DI"
+ },
+ {
+  "name": "بابيرس ايجيبت لتصنيع ألياف الموز Papyrus Egypt",
+  "name_ar": "بابيرس ايجيبت لتصنيع ألياف الموز Papyrus Egypt",
+  "address": "الموقع الإلكتروني",
+  "address_ar": "الموقع الإلكتروني",
+  "lat": 26.6159212,
+  "lon": 31.7989435,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "سوهاج",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 10 07066906",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 10 07066906. Listed on Google Maps under سوهاج. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 10 07066906. المكان مدرج على خرائط جوجل في سوهاج، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A8%D8%A7%D8%A8%D9%8A%D8%B1%D8%B3+%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA+%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D8%B9+%D8%A3%D9%84%D9%8A%D8%A7%D9%81+%D8%A7%D9%84%D9%85%D9%88%D8%B2+Papyrus+Egypt%E2%80%AD/data=!4m7!3m6!1s0x144f5d16fcf6e013:0x9f466dae1a65df24!8m2!3d26.6159212!4d31.7989435!16s%2Fg%2F11srd274nd!19sChIJE-D2_BZdTxQRJN9lGq5tRp8"
+ },
+ {
+  "name": "مصنع الحاج احمد حسين",
+  "name_ar": "مصنع الحاج احمد حسين",
+  "address": "9232+VVQ",
+  "lat": 26.3546875,
+  "lon": 32.0021875,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "سوهاج",
+  "hours": "مفتوح · يغلق عند الساعة 10:00 م",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مفتوح · يغلق عند الساعة 10:00 م. Listed on Google Maps under سوهاج. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مفتوح · يغلق عند الساعة 10:00 م. المكان مدرج على خرائط جوجل في سوهاج، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D9%84%D8%AD%D8%A7%D8%AC+%D8%A7%D8%AD%D9%85%D8%AF+%D8%AD%D8%B3%D9%8A%D9%86%E2%80%AD/data=!4m7!3m6!1s0x144f375d32152525:0xa6f20423b21c5db1!8m2!3d26.3546875!4d32.0021875!16s%2Fg%2F11xfqgph33!19sChIJJSUVMl03TxQRsV0csiME8qY"
+ },
+ {
+  "name": "اعادة تدوير",
+  "name_ar": "اعادة تدوير",
+  "address": "كوبري المعنا",
+  "address_ar": "كوبري المعنا",
+  "lat": 26.1691305,
+  "lon": 32.7122203,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "قنا",
+  "phone": "+20 10 09397807",
+  "category": "اعادة تدوير",
+  "note_en": "Google Maps category: اعادة تدوير. Phone: +20 10 09397807. Listed on Google Maps under قنا. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: اعادة تدوير. تليفون: +20 10 09397807. المكان مدرج على خرائط جوجل في قنا، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1%E2%80%AD/data=!4m7!3m6!1s0x144ec9f3fd166ccb:0x46618e5f778dc601!8m2!3d26.1691305!4d32.7122203!16s%2Fg%2F11lk2ns_vr!19sChIJy2wW_fPJThQRAcaNd1-OYUY"
+ },
+ {
+  "name": "جنوب لإعادة التدوير و الصناعات التحويلية",
+  "name_ar": "جنوب لإعادة التدوير و الصناعات التحويلية",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 25.9072612,
+  "lon": 32.3312365,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "قنا",
+  "hours": "مفتوح على مدار الساعة",
+  "phone": "+20 10 02310534",
+  "category": "جنوب لإعادة التدوير و الصناعات التحويلية",
+  "note_en": "Google Maps category: جنوب لإعادة التدوير و الصناعات التحويلية. Hours as listed: مفتوح على مدار الساعة. Phone: +20 10 02310534. Listed on Google Maps under قنا. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: جنوب لإعادة التدوير و الصناعات التحويلية. المواعيد كما هي مكتوبة: مفتوح على مدار الساعة. تليفون: +20 10 02310534. المكان مدرج على خرائط جوجل في قنا، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AC%D9%86%D9%88%D8%A8+%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%88+%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D9%8A%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x1448d9004dad7219:0xa19b9fb91459b2b5!8m2!3d25.9072612!4d32.3312365!16s%2Fg%2F11yq8qcwgb!19sChIJGXKtTQDZSBQRtbJZFLmfm6E"
+ },
+ {
+  "name": "حوش قنا الجديدة",
+  "name_ar": "حوش قنا الجديدة",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 26.22328,
+  "lon": 32.7389081,
+  "materials": [
+   "metal"
+  ],
+  "governorate": "قنا",
+  "category": "ساحة خردة",
+  "note_en": "Google Maps category: ساحة خردة. Listed on Google Maps under قنا. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: ساحة خردة. المكان مدرج على خرائط جوجل في قنا، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AD%D9%88%D8%B4+%D9%82%D9%86%D8%A7+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x144eb9000ccd0225:0x93d6db12c5e96658!8m2!3d26.22328!4d32.7389081!16s%2Fg%2F11ylwkj_wb!19sChIJJQLNDAC5ThQRWGbpxRLb1pM"
+ },
+ {
+  "name": "مصنع إعادة تدوير البلاستيك",
+  "name_ar": "مصنع إعادة تدوير البلاستيك",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 26.2155376,
+  "lon": 32.5609389,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "قنا",
+  "category": "مصنع إعادة تدوير البلاستيك",
+  "note_en": "Google Maps category: مصنع إعادة تدوير البلاستيك. Listed on Google Maps under قنا. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع إعادة تدوير البلاستيك. المكان مدرج على خرائط جوجل في قنا، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x144ecf26cf0514a7:0x260b5fd971a77b7f!8m2!3d26.2155376!4d32.5609389!16s%2Fg%2F11q3kc4337!19sChIJpxQFzybPThQRf3uncdlfCyY"
+ },
+ {
+  "name": "ورشة ممدوح للالوميتال",
+  "name_ar": "ورشة ممدوح للالوميتال",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 26.155061,
+  "lon": 32.7160121,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "قنا",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 9:00 ص",
+  "phone": "+20 11 51714565",
+  "category": "مركز إعادة تدوير",
+  "note_en": "Google Maps category: مركز إعادة تدوير. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. Phone: +20 11 51714565. Listed on Google Maps under قنا. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز إعادة تدوير. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 9:00 ص. تليفون: +20 11 51714565. المكان مدرج على خرائط جوجل في قنا، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%88%D8%B1%D8%B4%D8%A9+%D9%85%D9%85%D8%AF%D9%88%D8%AD+%D9%84%D9%84%D8%A7%D9%84%D9%88%D9%85%D9%8A%D8%AA%D8%A7%D9%84%E2%80%AD/data=!4m7!3m6!1s0x144ec9c3d1875d09:0xa68d363300d2c31!8m2!3d26.155061!4d32.7160121!16s%2Fg%2F11rkf734rl!19sChIJCV2H0cPJThQRMSwNMGPTaAo"
+ },
+ {
+  "name": "جامع لاعاده تدوير البلاستيك",
+  "name_ar": "جامع لاعاده تدوير البلاستيك",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 30.9227253,
+  "lon": 30.9876851,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "كفر الشيخ",
+  "category": "جامع لاعاده تدوير البلاستيك",
+  "note_en": "Google Maps category: جامع لاعاده تدوير البلاستيك. Listed on Google Maps under كفر الشيخ. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: جامع لاعاده تدوير البلاستيك. المكان مدرج على خرائط جوجل في كفر الشيخ، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D8%AC%D8%A7%D9%85%D8%B9+%D9%84%D8%A7%D8%B9%D8%A7%D8%AF%D9%87+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f7b70025728b45:0xd1f5a3d5dce9b24a!8m2!3d30.9227253!4d30.9876851!16s%2Fg%2F11yrz0fshx!19sChIJRYtyJQC39xQRSrLp3NWj9dE"
+ },
+ {
+  "name": "محطة اعادة تدوير مياة الصرف الصحي بابو غلاب",
+  "name_ar": "محطة اعادة تدوير مياة الصرف الصحي بابو غلاب",
+  "address": "ليست هناك مراجعات",
+  "address_ar": "ليست هناك مراجعات",
+  "lat": 31.2066365,
+  "lon": 30.9392206,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "كفر الشيخ",
+  "category": "محطة اعادة تدوير مياة الصرف الصحي بابو غلاب",
+  "note_en": "Google Maps category: محطة اعادة تدوير مياة الصرف الصحي بابو غلاب. Listed on Google Maps under كفر الشيخ. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: محطة اعادة تدوير مياة الصرف الصحي بابو غلاب. المكان مدرج على خرائط جوجل في كفر الشيخ، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%AD%D8%B7%D8%A9+%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D9%85%D9%8A%D8%A7%D8%A9+%D8%A7%D9%84%D8%B5%D8%B1%D9%81+%D8%A7%D9%84%D8%B5%D8%AD%D9%8A+%D8%A8%D8%A7%D8%A8%D9%88+%D8%BA%D9%84%D8%A7%D8%A8%E2%80%AD/data=!4m7!3m6!1s0x14f70191df0ee621:0x431f99014e1c7399!8m2!3d31.2066365!4d30.9392206!16s%2Fg%2F11hdq96t1k!19sChIJIeYO35EB9xQRmXMcTgGZH0M"
+ },
+ {
+  "name": "مصنع اعادة تدوير القمامة",
+  "name_ar": "مصنع اعادة تدوير القمامة",
+  "address": "مقلب قمامة",
+  "address_ar": "مقلب قمامة",
+  "lat": 31.191366,
+  "lon": 31.2003927,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "كفر الشيخ",
+  "category": "مصنع اعادة تدوير القمامة",
+  "note_en": "Google Maps category: مصنع اعادة تدوير القمامة. Listed on Google Maps under كفر الشيخ. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع اعادة تدوير القمامة. المكان مدرج على خرائط جوجل في كفر الشيخ، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%A7%D8%B9%D8%A7%D8%AF%D8%A9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%82%D9%85%D8%A7%D9%85%D8%A9%E2%80%AD/data=!4m7!3m6!1s0x14f70b495f53502f:0x128dd6208263db1c!8m2!3d31.191366!4d31.2003927!16s%2Fg%2F11t5dc59tb!19sChIJL1BTX0kL9xQRHNtjgiDWjRI"
+ },
+ {
+  "name": "مصنع تدوير المخلفات سيدي سالم",
+  "name_ar": "مصنع تدوير المخلفات سيدي سالم",
+  "address": "مقلب قمامة",
+  "address_ar": "مقلب قمامة",
+  "lat": 31.3003728,
+  "lon": 30.8252035,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "كفر الشيخ",
+  "hours": "مغلق · يفتح يوم الأحد عند الساعة 12:00 ص",
+  "category": "مصنع تدوير المخلفات سيدي سالم",
+  "note_en": "Google Maps category: مصنع تدوير المخلفات سيدي سالم. Hours as listed: مغلق · يفتح يوم الأحد عند الساعة 12:00 ص. Listed on Google Maps under كفر الشيخ. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير المخلفات سيدي سالم. المواعيد كما هي مكتوبة: مغلق · يفتح يوم الأحد عند الساعة 12:00 ص. المكان مدرج على خرائط جوجل في كفر الشيخ، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D8%A7%D8%AA+%D8%B3%D9%8A%D8%AF%D9%8A+%D8%B3%D8%A7%D9%84%D9%85%E2%80%AD/data=!4m7!3m6!1s0x14f6fea04b1beb35:0xc067e171d3b4d831!8m2!3d31.3003728!4d30.8252035!16s%2Fg%2F11c5zlhdcq!19sChIJNesbS6D-9hQRMdi003HhZ8A"
+ },
+ {
+  "name": "مصنع تدوير بلاستيك",
+  "name_ar": "مصنع تدوير بلاستيك",
+  "address": "مصنع",
+  "address_ar": "مصنع",
+  "lat": 31.0127318,
+  "lon": 30.9407088,
+  "materials": [
+   "plastic"
+  ],
+  "governorate": "كفر الشيخ",
+  "hours": "مغلق · يفتح يوم السبت عند الساعة 12:00 ص",
+  "phone": "+20 10 17981757",
+  "category": "مصنع تدوير بلاستيك",
+  "note_en": "Google Maps category: مصنع تدوير بلاستيك. Hours as listed: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. Phone: +20 10 17981757. Listed on Google Maps under كفر الشيخ. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مصنع تدوير بلاستيك. المواعيد كما هي مكتوبة: مغلق · يفتح يوم السبت عند الساعة 12:00 ص. تليفون: +20 10 17981757. المكان مدرج على خرائط جوجل في كفر الشيخ، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%85%D8%B5%D9%86%D8%B9+%D8%AA%D8%AF%D9%88%D9%8A%D8%B1+%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83%E2%80%AD/data=!4m7!3m6!1s0x14f7b382de6f6ee7:0xb4325836cf7457f3!8m2!3d31.0127318!4d30.9407088!16s%2Fg%2F11k3v538m1!19sChIJ525v3oKz9xQR81d0zzZYMrQ"
+ },
+ {
+  "name": "ورشه محمد سعيد الأعمال الألوميتال",
+  "name_ar": "ورشه محمد سعيد الأعمال الألوميتال",
+  "address": "4RHP+MC4، قسم مرسى مطروح، محافظة مطروح 5058654، مصر",
+  "address_ar": "4RHP+MC4، قسم مرسى مطروح، محافظة مطروح 5058654، مصر",
+  "lat": 31.1285908,
+  "lon": 27.8361026,
+  "materials": [
+   "mixed"
+  ],
+  "governorate": "مطروح",
+  "category": "مركز تدوير الزجاجات والعُلَّب الفارغة",
+  "note_en": "Google Maps category: مركز تدوير الزجاجات والعُلَّب الفارغة. Listed on Google Maps under مطروح. Coordinate is the one Google Maps publishes for this place.",
+  "note_ar": "التصنيف على خرائط جوجل: مركز تدوير الزجاجات والعُلَّب الفارغة. المكان مدرج على خرائط جوجل في مطروح، والإحداثية هي اللي جوجل بينشرها للمكان ده.",
+  "source": "Google Maps place listing (name, category, address, hours, phone and coordinate read from the place page on 25 Dec 2026)",
+  "source_ar": "صفحة المكان على خرائط جوجل (الاسم والتصنيف والعنوان والمواعيد والتليفون والإحداثية اتقروا من صفحة المكان في 25 ديسمبر 2026)",
+  "source_url": "https://www.google.com/maps/place/%D9%88%D8%B1%D8%B4%D9%87+%D9%85%D8%AD%D9%85%D8%AF+%D8%B3%D8%B9%D9%8A%D8%AF+%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84+%D8%A7%D9%84%D8%A3%D9%84%D9%88%D9%85%D9%8A%D8%AA%D8%A7%D9%84%E2%80%AD/@31.1285908,27.8361026,17z/data=!3m1!4b1!4m6!3m5!1s0x1461cd002a933323:0xbee83efbb8ce23ea!8m2!3d31.1285908!4d27.8361026!16s%2Fg%2F11zcvn35w5"
+ }
 ]
