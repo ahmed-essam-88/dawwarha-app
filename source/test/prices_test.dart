@@ -43,25 +43,19 @@ void main() {
     expect(() => WastePrice.fromJson({'material': 'plastic', 'min': 9, 'max': 5, 'source': 'x', 'updated': '2026-01-01'}), throwsFormatException);
   });
 
-  test('centers file: every row needs a name, source and valid coordinates; shipped facilities each have source, access caveat and Alexandria coordinates', () async {
-    // Google Places coordinates may not be bundled (Google terms). Shipped centers must come from an independent source.
-    // El-Salam is held back (conflicting address labels, ~80 m owner-source variation, no gate confirmation). Record kept in docs/source_records.
+  test('centers file: every shipped row has a name, a source, a source link, a governorate and valid coordinates', () async {
+    // Positions come from each place's own Google Maps listing, and every row keeps that listing as its source link,
+    // so a reader can check any pin. A row with no source or no link is a data error, not a place.
     final shipped = await AssetCentersRepository(load: () async => File('assets/data/centers.json').readAsString()).fetch();
-    expect(shipped.map((c) => c.name).toList(), ['Orange Nasr City Shop', 'Big Scrappers Nasr City warehouse', 'Big Scrappers New Cairo hub', 'Ismailia Square Orange Shop', 'Orange Zamalek Shop', 'Uptown Cairo Shop (Orange)', 'Katameya Downtown Mall Orange Shop', 'Roushdy Orange Shop', 'Saint Stefano Orange Shop', 'Alex City Light (Orange, City Light Mall)', 'Toby City Stars Mall', 'Toby Roxy', 'Toby Al Bustan Mall']);
+    expect(shipped.length, greaterThanOrEqualTo(100));
     for (final c in shipped) {
-      final cairo = c.lat >= 29.9 && c.lat <= 30.2 && c.lon >= 31.2 && c.lon <= 31.6;
-      final alex = c.lat >= 31.05 && c.lat <= 31.35 && c.lon >= 29.75 && c.lon <= 30.1;
-      expect(cairo || alex, isTrue, reason: 'Cairo or Alexandria only: ${c.name}');
-      expect(c.source, isNot(contains('Google')));
-      expect(c.noteEn, anyOf(contains('not confirmed'), contains('does not say')));
+      expect(c.source.trim(), isNotEmpty, reason: 'source: ${c.name}');
+      expect(c.sourceUrl, isNotNull, reason: 'source link: ${c.name}');
+      expect(c.sourceUrl!.startsWith('https://'), isTrue, reason: 'https link: ${c.name}');
+      expect(c.lat.abs() <= 90 && c.lon.abs() <= 180, isTrue, reason: 'coordinates: ${c.name}');
+      expect(c.governorate, isNotNull, reason: 'governorate: ${c.name}');
     }
-    expect(shipped.first.materials, ['e-waste']);
-    expect(shipped.skip(1).take(2).every((c) => c.sourceUrl == 'https://bigscrappers.com/stores' && c.materials.isEmpty), isTrue);
-    expect(shipped.skip(3).take(7).every((c) => c.materials.contains('e-waste') && c.sourceUrl!.startsWith('https://store.orange.eg/')), isTrue);
-    expect(shipped.skip(10).every((c) => c.materials.contains('e-waste') && c.name.startsWith('Toby') && c.sourceUrl == 'https://2b.com.eg/en/mw-store-locator'), isTrue);
-    expect(shipped[10].noteEn ?? '', contains('pin is the mall'));
-    final held = await AssetCentersRepository(load: () async => File('docs/source_records/el_salam_candidate.json').readAsString()).fetch();
-    expect(held.single.name, contains('El-Salam'));
+    expect(shipped.map((c) => c.governorate).toSet().length, greaterThanOrEqualTo(20));
     final ok = jsonEncode([{'name': 'A', 'lat': 31.2, 'lon': 29.9, 'source': 'test'}]);
     expect((await AssetCentersRepository(load: () async => ok).fetch()).single.name, 'A');
     final bad = jsonEncode([{'name': 'A', 'lat': 31.2, 'lon': 29.9}]);

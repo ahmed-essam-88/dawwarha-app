@@ -80,6 +80,10 @@ void main() {
   });
 
   testWidgets('no centers: honest empty state; ', (t) async {
+    // Tall viewport: the empty state stacks the note, the directory and the facilities list in one lazy ListView,
+    // and the filter bar above it means the facilities are below the default test window.
+    t.view.physicalSize = const Size(1080, 4200);
+    t.view.devicePixelRatio = 1.0;
     final fac = (await t.runAsync(() => File('assets/data/facilities.json').readAsString()))!;
     await t.pumpWidget(wrap(MapScreen(repository: _Repo([]), location: _Loc(fail: LocationFailure.serviceOff), facilitiesLoad: () async => fac, showTiles: false)));
     await t.pumpAndSettle();
