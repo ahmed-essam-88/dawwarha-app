@@ -10,6 +10,8 @@ import '../../widgets/feature_card.dart';
 import '../education/education_screen.dart';
 import '../calculator/calculator_screen.dart';
 import '../progress/progress_screen.dart';
+import '../bag/bag_screen.dart';
+import '../guide/guide_screen.dart';
 import 'daily_tips.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -89,6 +91,8 @@ class HomeScreen extends StatelessWidget {
               FeatureCard(icon: Icons.payments, label: s.t('prices'), onTap: () => _open(context, const PricesScreen())),
               FeatureCard(icon: Icons.calculate, label: s.t('calculator'), onTap: () => _open(context, const CalculatorScreen())),
               FeatureCard(icon: Icons.emoji_events, label: s.t('myProgress'), onTap: () => _open(context, const ProgressScreen())),
+              FeatureCard(icon: Icons.shopping_bag, label: s.t('openBag'), onTap: () => _open(context, const BagScreen())),
+              FeatureCard(icon: Icons.help_outline, label: s.t('guideTitle'), onTap: () => _open(context, const GuideScreen())),
             ],
           ),
           const SizedBox(height: 20),

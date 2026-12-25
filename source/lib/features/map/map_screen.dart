@@ -8,6 +8,7 @@ import '../../core/theme/app_theme.dart';
 import '../../models/recycling_center.dart';
 import '../../repositories/centers_repository.dart';
 import '../../services/location_service.dart';
+import '../../services/favourites_store.dart';
 import '../../widgets/osm_map.dart';
 import '../../widgets/facilities_list.dart';
 import '../../widgets/collection_directory.dart';
@@ -24,7 +25,8 @@ class MapScreen extends StatefulWidget {
   final Future<String> Function()? facilitiesLoad;
   final Future<String> Function()? directoryLoad;
   final bool showTiles; // false in tests: no network
-  const MapScreen({super.key, this.repository, this.location, this.launcher, this.facilitiesLoad, this.directoryLoad, this.showTiles = true});
+  final FavouritesStore? favourites;
+  const MapScreen({super.key, this.repository, this.location, this.launcher, this.facilitiesLoad, this.directoryLoad, this.showTiles = true, this.favourites});
   @override
   State<MapScreen> createState() => _MapScreenState();
 }
@@ -40,11 +42,22 @@ class _MapScreenState extends State<MapScreen> {
   String? _material;
   bool _showMixed = false;
   bool _nearestFirst = true;
+  bool _savedOnly = false;
 
   /// The materials a place can be filtered by, in the order the chips appear.
   static const _materials = ['plastic', 'paper', 'glass', 'metal', 'ewaste', 'textile'];
 
   late final CentersRepository _repo = widget.repository ?? AssetCentersRepository();
+
+  /// Resolved per build: a test can open the map without the store.
+  FavouritesStore? _fav(BuildContext c) {
+    if (widget.favourites != null) return widget.favourites;
+    try {
+      return c.read<FavouritesStore>();
+    } catch (_) {
+      return null;
+    }
+  }
   LocationService get _loc => widget.location ?? DeviceLocationService();
 
   @override
@@ -142,10 +155,15 @@ class _MapScreenState extends State<MapScreen> {
     // listed as mixed (unspecified, so never shown as accepting anything), or the
     // data says nothing about it. The confirmed and mixed counts are never added
     // together, here or on the chips.
-    final confirmed = _material == null ? base : base.where((c) => _matches(c, _material!)).toList();
-    final mixed = _material == null
-        ? const <RecyclingCenter>[]
+    var confirmed = _material == null ? base : base.where((c) => _matches(c, _material!)).toList();
+    var mixed = _material == null
+        ? <RecyclingCenter>[]
         : base.where((c) => !_matches(c, _material!) && c.materials.contains('mixed')).toList();
+    final fav = _fav(context);
+    if (_savedOnly && fav != null) {
+      confirmed = confirmed.where(fav.contains).toList();
+      mixed = mixed.where(fav.contains).toList();
+    }
     if (_me != null && _nearestFirst) confirmed.sort((a, b) => _dist(a)!.compareTo(_dist(b)!));
     final centers = [...confirmed, if (_showMixed && _material != null) ...mixed];
     // Frame the user (when known) and every center in the same city (within 60 km of the user, or of the first center)
@@ -243,6 +261,10 @@ class _MapScreenState extends State<MapScreen> {
 
   /// A place drawn hollow: only when a material filter is on and the place is
   /// listed as mixed rather than stating that material.
+  bool _hasFav(BuildContext c) => _fav(c) != null;
+
+  bool _isSaved(BuildContext c, RecyclingCenter centre) => _fav(c)?.contains(centre) ?? false;
+
   bool _isMixed(RecyclingCenter c) => _material != null && !_matches(c, _material!) && c.materials.contains('mixed');
 
   Widget _list(S s, List<RecyclingCenter> confirmed, List<RecyclingCenter> mixed) {
@@ -302,7 +324,22 @@ class _MapScreenState extends State<MapScreen> {
         ].join('\n')),
         isThreeLine: true,
         onLongPress: c.sourceUrl == null ? null : () => launchUrl(Uri.parse(c.sourceUrl!), mode: LaunchMode.externalApplication),
-        trailing: IconButton(key: Key('nav_${c.id}'), icon: const Icon(Icons.directions, color: AppColors.primary), onPressed: () => _navigate(c)),
+        trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+          if (_hasFav(context))
+            IconButton(
+              key: Key('fav_${c.id}'),
+              icon: Icon(_isSaved(context, c) ? Icons.star : Icons.star_border, color: _isSaved(context, c) ? AppColors.primary : AppColors.textGray),
+              onPressed: () async {
+                final f = _fav(context);
+                if (f == null) return;
+                final added = await f.toggle(c);
+                if (!context.mounted) return;
+                ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(S(context.read<LocaleProvider>().isArabic).t(added ? 'savedAdded' : 'savedRemoved'))));
+                setState(() {});
+              },
+            ),
+          IconButton(key: Key('nav_${c.id}'), icon: const Icon(Icons.directions, color: AppColors.primary), onPressed: () => _navigate(c)),
+        ]),
       );
 
   /// Marker label: the place name without the trailing "(...)" qualifier.
@@ -317,6 +354,16 @@ class _MapScreenState extends State<MapScreen> {
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.symmetric(horizontal: 12),
         child: Row(children: [
+          if (_hasFav(context))
+            Padding(
+              padding: const EdgeInsetsDirectional.only(end: 6),
+              child: FilterChip(
+                key: const Key('fav_filter'),
+                label: Text(s.t('savedOnly'), style: const TextStyle(fontSize: 12)),
+                selected: _savedOnly,
+                onSelected: (v) => setState(() => _savedOnly = v),
+              ),
+            ),
           for (final m in [null, ..._materials])
             Padding(
               padding: const EdgeInsetsDirectional.only(end: 6),

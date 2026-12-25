@@ -9,6 +9,10 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../services/lost_photo.dart';
 
 import '../../core/l10n/app_strings.dart';
+import '../../services/pickup_history.dart';
+import '../../services/progress_store.dart';
+import '../../models/progress.dart';
+import 'history_screen.dart';
 import '../../services/reminders.dart';
 import '../../core/theme/app_theme.dart';
 import '../../models/pickup_request.dart';
@@ -20,11 +24,13 @@ const _mats = ['plastic', 'metal', 'glass', 'paper', 'organic'];
 class PickupScreen extends StatefulWidget {
   /// Injected in tests so nothing has to touch the notification plugin.
   final Reminders? reminders;
+  final PickupHistory? history;
+  final ProgressStore? progress;
   final LocationService? location;
   final Future<bool> Function(Uri)? launcher;
   final Future<String?> Function(ImageSource)? pickImage; // returns a file path; injected in tests
   final Future<void> Function(String text, String? imagePath)? shareSheet;
-  const PickupScreen({super.key, this.location, this.launcher, this.pickImage, this.shareSheet, this.reminders});
+  const PickupScreen({super.key, this.location, this.launcher, this.pickImage, this.shareSheet, this.reminders, this.history, this.progress});
   @override
   State<PickupScreen> createState() => _PickupScreenState();
 }
@@ -134,6 +140,23 @@ class _PickupScreenState extends State<PickupScreen> {
           if (mounted) setState(() => _error = 'navFailed');
         }
     }
+    // The request leaves the phone as a message, so the app records what was
+    // sent and lets the user set the status himself.
+    final req = _build();
+    final hist = widget.history ?? _read<PickupHistory>();
+    if (hist != null) {
+      await hist.add(material: _material, kg: req.kg ?? 0, items: req.items ?? 0);
+      await (widget.progress ?? _read<ProgressStore>())?.record(ProgressAction.pickupSent);
+    }
+  }
+
+  /// A provider the screen needs but a test may not have registered.
+  T? _read<T extends ChangeNotifier>() {
+    try {
+      return context.read<T>();
+    } catch (_) {
+      return null;
+    }
   }
 
   /// Sets the pickup-day reminder for the morning of the chosen day. The
@@ -209,6 +232,11 @@ class _PickupScreenState extends State<PickupScreen> {
             onPressed: _pickTime,
             icon: const Icon(Icons.schedule),
             label: Text(_when == null ? s.t('prefTime') : '${_when!.year}-${_when!.month.toString().padLeft(2, '0')}-${_when!.day.toString().padLeft(2, '0')} ${_when!.hour.toString().padLeft(2, '0')}:${_when!.minute.toString().padLeft(2, '0')}')),
+        OutlinedButton.icon(
+            key: const Key('openHistory'),
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => PickupHistoryScreen(history: widget.history, progress: widget.progress))),
+            icon: const Icon(Icons.history),
+            label: Text(s.t('openHistory'))),
         OutlinedButton.icon(key: const Key('setReminder'), onPressed: _setReminder, icon: const Icon(Icons.notifications_active), label: Text(_reminderAt == null ? s.t('remindPickupDay') : s.t('reminderSet').replaceFirst('{date}', '${_reminderAt!.year}-${_reminderAt!.month.toString().padLeft(2, '0')}-${_reminderAt!.day.toString().padLeft(2, '0')}'))),
         OutlinedButton.icon(key: const Key('useLoc'), onPressed: _useLocation, icon: const Icon(Icons.my_location), label: Text(_pos == null ? s.t('useLocation') : s.t('locationAdded'))),
         if (_pos != null)
