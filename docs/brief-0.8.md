@@ -1,0 +1,31 @@
+I need a technical consult on a finished student project. Read the whole brief, then answer the four questions at the end. Be concrete and technical; no motivational talk.
+
+THE PROJECT: "Dawwarha" (دوّرها, Egyptian Arabic: "find it a place") is a free Android app that helps an Egyptian household sort its waste, know what it is worth, and find where to hand it in. Built by a 20-year-old student in Egypt for a school project. Flutter/Dart, released as an APK on GitHub, no paid services anywhere, no server, no backend account system. It works offline except for map tiles.
+
+WHY IT EXISTS: in an Egyptian flat, recyclables get thrown in with the ordinary rubbish. Three things are missing: nobody is sure which bin an item goes in (plastics differ, glass has conditions, tins must be rinsed, wet paper is worthless); nobody knows what their bag is worth, because everyone quotes different numbers; and nobody knows who collects in their area.
+
+EVERY SCREEN AND WHAT IT DOES
+1. Onboarding: 4 short pages, then straight into the app. No account required.
+2. Home: today's tip, quick actions (scan, calculate value, map), current streak, points, badge count, and the reminder for the collection day.
+3. Scanner: take a photo or pick one from the gallery. The image is classified on the device by a bundled ONNX model (224x224 input, ImageNet mean/std normalisation, 6 classes: cardboard, glass, metal, paper, plastic, trash). It shows the winning class, its confidence, the probability of every other class, and the correct bin and preparation instructions. If the top softmax probability is below 0.60 it says "مش متأكد" (not sure) and offers a clearer photo, and there is always a "choose it yourself" button. It never prints a fake 100%.
+4. Value calculator: enter weight per material, get a range in EGP (a range, not a single number, because that is what actually happens on the scale). Prices come from a frozen list of 27 items, each with its source, date and link. Rows whose price is not per-kg are labelled and excluded from the calculation.
+5. Map: 130 recycling drop-off points across 26 governorates, each read from its own Google Maps page with category, address, phone, opening hours where published, and a link. OpenStreetMap tiles with attribution. Filter by material with three honest states: place states it takes the material / marked "mixed" so we do not claim it / nothing known. Sorted by distance, distance shown on each row. Tapping a pin opens the place page in Google Maps. Favourites (star) and call/WhatsApp buttons.
+6. "Where do I throw this?" (أرمي دي فين؟): an offline guide of 29 awkward items (vegetable peel, used oil, batteries, medicines, bulbs, clothes, etc.) saying where each goes and how to prepare it, and saying plainly when there is no confirmed destination.
+7. My bag: the user logs weights per material; the app keeps the total in kg per material and overall, each entry dated, delete one entry or clear the bag, and a badge when a material passes 10 kg. Stored on the device.
+8. Pickup request: the user picks material, count, quantity, phone number and a photo; a location button captures lat/long. The app then composes the request message (with a Google Maps link) for the user to send himself on WhatsApp or SMS. It does not send or store the request.
+9. Pickup history: the requests the user made, with a status he sets himself.
+10. Games: 8 short games (sorting line, bale press, quiz, drag-and-drop sorting, etc.). Points with daily and weekly caps, 10 badges, a streak with one grace day that is spent automatically if a day is missed.
+11. Lessons: one page per material: what it is, how to prepare it, what it becomes.
+12. Reminder: a local notification on the collection day the user chooses. Night mode. Arabic (primary) and English.
+
+DATA AND SOURCES: 130 centres in 26 governorates, each read from its Google Maps page on 25 Dec 2026 with the link kept; a governorate with no confirmed place stays empty and the screen says so (North Sinai is empty). 27 price rows, each with source, date and link. Collection-point data is read from Google Maps pages, and Google's terms restrict reusing place content; for wide publication the data should be re-read from the places' own sites or from open data.
+
+HONEST LIMITS, ALREADY WRITTEN INTO THE APP: the scanner does not know organic waste or batteries and its accuracy on real phone photos is limited, hence the "choose it yourself" button; points, badges and streak are on the device only; the reminder is a local notification that can be delayed if the phone kills background apps; the app does not send or store pickup requests; the map needs internet for street tiles; the app has not been tested on a real phone by the developer across many models.
+
+THE SCANNER TODAY (this matters most): the bundled model is RecycleNet-small, an MIT-licensed 6-class classifier trained on TrashNet (2,527 studio photos on white posterboard). Measured on real outdoor litter photos it answered correctly 228 of 1,706 times and said "not sure" 1,113 times; on staged photos 436 of 1,168 correct. So in practice it is weak, and that is the thing to fix.
+
+THE FOUR QUESTIONS
+1. Free image datasets with a licence usable in a public student project (commercial use not needed, but the licence must allow redistribution and the app is public): name them, with links and licence, and say which one you would train on for photos taken by a phone in an Egyptian flat, and why. Say how many images per class and how you would handle class imbalance.
+2. Pretrained waste-classification models we could use directly or fine-tune: name them with links, licence, input size and reported accuracy.
+3. Give me the full training plan to reach 90%+ real accuracy on held-out data: architecture and why, input resolution, augmentation, class weighting, epochs, learning rate schedule, validation protocol, how to avoid inflated numbers (duplicate/near-duplicate leakage, studio-vs-phone domain shift), how to set the "not sure" threshold honestly, and how to report per-class precision and recall.
+4. What would you add or change in the app itself? Be specific about which screen, what it replaces, and why it is worth the effort. Say what you would deliberately NOT add.
