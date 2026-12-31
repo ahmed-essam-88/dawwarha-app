@@ -1,4 +1,17 @@
-# دوّرها (Environmental Challenges): source bundle, version 0.6.0+13
+# دوّرها (Environmental Challenges): source bundle, version 0.9.0+15
+0.9.0+15 changes against 0.8.0+14: a rewards system on top of the existing points, levels, ten badges and daily streak. The owner
+defines the rewards in one file, `source/assets/data/rewards.json`, which is read on the phone and needs no internet; the rewards
+screen (`source/lib/features/rewards/rewards_screen.dart`, reachable from Home and from the progress screen) lists them cheapest
+first, refuses a reward the balance cannot pay for, takes the points on confirmation, and makes a code of the form
+`DW-XXX-XXXX-XXXX` from an alphabet without 0, 1, O or I so it can be read out loud. Codes are kept on the phone under the
+`rewards_v1` key with the reward, partner, cost and date, can be copied or shared, and can be marked used. Spending points no
+longer touches the level: the level now follows lifetime points (`points + spent`), so redeeming never demotes the user.
+`docs/rewards-0.9.md` explains the economy, the catalogue format and the limits (the code is a claim ticket, not a payment).
+The scanner is retrained on freely licensed data only (TrashNet MIT, RealWaste CC BY 4.0, viola77data Apache-2.0), with the
+0.8.0 model measured on the identical held-out split for comparison; the numbers and the per-class table are in
+`docs/classifier-0.9.0.md`. Training runs on GitHub Actions (`Train scanner` workflow, `ml_scripts/train_clean.py`), because it
+needs a few hours of CPU. 105 tests pass (7 of them new for the rewards rules, the code shape, the shipped catalogue and the screen).
+
 
 Android app (Flutter): waste scanner, education, games, prices, collection-centre map, pickup request, Arabic and English. Free-only project.
 Read `TECHNICAL_RESULTS.md` (what is tested and what is not), `BUILD.md`, `THIRD_PARTY_NOTICES.md`.
