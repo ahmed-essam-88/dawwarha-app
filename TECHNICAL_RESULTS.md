@@ -1,4 +1,23 @@
-# Technical results and limits (0.4.1+11, 26 Nov 2026)
+# Technical results and limits (0.9.0+15, 31 Dec 2026)
+
+## Scanner, 0.9.0
+Retrained on freely licensed data only (TrashNet MIT, RealWaste CC BY 4.0, viola77data Apache-2.0),
+8,217 images after deduplication. MobileNetV3-Large, 224x224, 16 epochs on a GitHub Actions runner.
+Measured on a held-out test split of 1,476 unseen images: **91.26% accuracy**, macro F1 0.9146, every
+class above 89% F1. The 0.8.0 model scores **75.88%** on the identical images. Temperature 0.6086 is
+folded into the exported graph, so the app's 0.60 "not sure" threshold answers 93.7% of photos at
+94.3% accuracy on those. Full detail, per-class tables and limits: `docs/classifier-0.9.0.md`.
+Known worst failure: a banana comes out as paper with 0.842 confidence, because the app has no
+organic class. Not tested on a phone.
+
+## Rewards, 0.9.0
+Points can now be spent. The owner defines rewards in `source/assets/data/rewards.json`, read on the
+phone; redeeming takes the points and makes a code `DW-XXX-XXXX-XXXX` kept in local storage with a
+history and a used mark. Spending never lowers the level (levels follow lifetime points). The code
+is a claim ticket, not a payment: the app cannot verify that a partner honours it.
+See `docs/rewards-0.9.md`.
+
+## Earlier: 0.4.1+11 (26 Nov 2026)
 
 ## What is verified, and how
 | Item | Status |
