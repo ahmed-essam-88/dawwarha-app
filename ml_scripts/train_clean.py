@@ -209,6 +209,7 @@ def main():
 
     import torch
     import torch.nn as nn
+    import onnxruntime as ort
     from torch.utils.data import DataLoader
     from torch.utils.data import Dataset
 
@@ -383,21 +384,9 @@ def main():
         table.append({'threshold': th, 'coverage': round(float(keep.mean()), 4),
                       'accuracy_on_answered': round(float(ok[keep].mean()), 4) if keep.any() else 0.0})
 
-    onnx_path = os.path.join(args.out, 'dawwarha-scanner-0.9.0.onnx')
-    torch.onnx.export(model, torch.randn(1, 3, args.size, args.size), onnx_path,
-                      input_names=['image'], output_names=['logits'],
-                      dynamic_axes={'image': {0: 'batch_size'}, 'logits': {0: 'batch_size'}},
-                      opset_version=17, do_constant_folding=True, dynamo=False)
-    import onnxruntime as ort
-    sess = ort.InferenceSession(onnx_path, providers=['CPUExecutionProvider'])
-    probe = np.random.rand(2, 3, args.size, args.size).astype(np.float32)
-    a = sess.run(None, {'image': probe})[0]
-    with torch.no_grad():
-        b = model(torch.from_numpy(probe)).numpy()
-    diff = float(np.abs(a - b).max())
-
     old = {}
-    if os.path.exists(args.old_model):
+    try:
+      if os.path.exists(args.old_model):
         old_sess = ort.InferenceSession(args.old_model, providers=['CPUExecutionProvider'])
         old_name = old_sess.get_inputs()[0].name
         preds, ys = [], []
@@ -414,6 +403,9 @@ def main():
                'test_per_class': rows_old, 'confusion_matrix': cm_old.tolist(),
                'model_sha256_prefix': '3bffb403', 'label': '0.8.0 shipped model'}
         print('OLD model on the same test split:', old['test_acc'], flush=True)
+    except Exception as exc:
+        old = {'error': f'{type(exc).__name__}: {exc}'}
+        print('old model comparison failed:', old['error'], flush=True)
 
     results = {
         'arch': args.arch,
@@ -431,13 +423,28 @@ def main():
         'temperature': round(temp, 4),
         'threshold_table_val': table,
         'old_model_same_split': old,
-        'onnx': {'path': os.path.basename(onnx_path), 'size_bytes': os.path.getsize(onnx_path),
-                 'max_abs_diff_vs_torch': diff},
         'wall_seconds': round(time.time() - t_start, 1),
     }
     json.dump(results, open(os.path.join(args.out, 'results.json'), 'w'), indent=1)
+
+    try:
+        onnx_path = os.path.join(args.out, 'dawwarha-scanner-0.9.0.onnx')
+        torch.onnx.export(model, torch.randn(1, 3, args.size, args.size), onnx_path,
+                          input_names=['image'], output_names=['logits'],
+                          dynamic_axes={'image': {0: 'batch_size'}, 'logits': {0: 'batch_size'}},
+                          opset_version=17, do_constant_folding=True, dynamo=False)
+        sess = ort.InferenceSession(onnx_path, providers=['CPUExecutionProvider'])
+        probe = np.random.rand(2, 3, args.size, args.size).astype(np.float32)
+        a = sess.run(None, {'image': probe})[0]
+        with torch.no_grad():
+            b = model(torch.from_numpy(probe)).numpy()
+        results['onnx'] = {'path': os.path.basename(onnx_path), 'size_bytes': os.path.getsize(onnx_path),
+                           'max_abs_diff_vs_torch': float(np.abs(a - b).max())}
+    except Exception as exc:
+        results['onnx'] = {'error': f'{type(exc).__name__}: {exc}'}
+    json.dump(results, open(os.path.join(args.out, 'results.json'), 'w'), indent=1)
     print('DONE', json.dumps({'test_acc': results['test_acc'], 'old': old.get('test_acc'),
-                              'onnx_bytes': results['onnx']['size_bytes']}), flush=True)
+                              'onnx': results.get('onnx')}), flush=True)
 
 
 if __name__ == '__main__':
