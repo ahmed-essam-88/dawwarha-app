@@ -17,3 +17,15 @@
 Map tiles and place geocoding: OpenStreetMap contributors (ODbL), attribution shown in the app. The `source/experimental/siglip/` folder holds the text-embedding table and notice for the optional experimental scanner; see its `NOTICE.txt`. The experimental model itself is not in this bundle.
 ## Test fixtures
 `source/test/fixtures` holds a few sample photos used by tests; their provenance is not recorded here.
+
+## 0.9.0 scanner training data
+
+The 0.9.0 model is trained only on datasets whose published licence allows redistribution, with attribution:
+
+- **TrashNet** — Gary Thung and Mindy Yang, MIT licence, https://huggingface.co/datasets/garythung/trashnet . 2,527 studio photos on white posterboard, six classes.
+- **RealWaste** — UCI Machine Learning Repository, CC BY 4.0, https://huggingface.co/datasets/shahzaibvohra/realwaste . Household waste photographed in a working waste-sorting facility; only the six classes the app has are used, and Food Organics, Vegetation and Textile Trash are dropped because the app has no class for them.
+- **Recycling dataset (viola77data)** — Apache-2.0, https://huggingface.co/datasets/viola77data/recycling-dataset . Batteries, disposable plates, takeaway cups and the ambiguous plate/cup classes are dropped; aluminium is used as metal, paper towel as paper, and hard plastic, soft plastics and polystyrene as plastic.
+
+The pretrained weights come from torchvision (`mobilenet_v3_large`, IMAGENET1K_V2, BSD-3-Clause code, weights trained on ImageNet-1k).
+
+Nothing from the web-scraped Kaggle mirrors used for the 0.8.0 model is used in 0.9.0. Attribution for each image is not bundled; the datasets keep their own attribution files at the URLs above.

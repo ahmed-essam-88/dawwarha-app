@@ -1,0 +1,62 @@
+name: Train scanner
+
+on:
+  workflow_dispatch:
+    inputs:
+      arch:
+        description: Backbone
+        default: mobilenet_v3_large
+        required: false
+      epochs:
+        description: Epochs
+        default: '12'
+        required: false
+      size:
+        description: Input size
+        default: '224'
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install huggingface_hub pillow numpy onnxruntime
+
+      - name: Train, evaluate and export
+        run: |
+          python ml_scripts/train_clean.py \
+            --arch "${{ inputs.arch }}" \
+            --epochs "${{ inputs.epochs }}" \
+            --size "${{ inputs.size }}" \
+            --out "$RUNNER_TEMP/run" \
+            --data "$RUNNER_TEMP/data" \
+            --threads 4 --workers 4
+
+      - name: Show results
+        if: always()
+        run: |
+          cat "$RUNNER_TEMP/run/results.json" || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dawwarha-scanner
+          path: |
+            ${{ runner.temp }}/run/*.onnx
+            ${{ runner.temp }}/run/*.json
+          if-no-files-found: warn

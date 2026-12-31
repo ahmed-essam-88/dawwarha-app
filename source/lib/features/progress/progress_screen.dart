@@ -6,6 +6,7 @@ import '../../core/theme/app_theme.dart';
 import '../../models/progress.dart';
 import '../../providers/locale_provider.dart';
 import '../../services/progress_store.dart';
+import '../rewards/rewards_screen.dart';
 
 /// Points, level, streak and badges. Everything here is local to the phone.
 class ProgressScreen extends StatelessWidget {
@@ -19,7 +20,7 @@ class ProgressScreen extends StatelessWidget {
     final progress = store ?? context.watch<ProgressStore>();
     final st = progress.state;
     final next = st.nextLevel;
-    final ratio = next == null ? 1.0 : ((st.points - st.level.at) / (next.at - st.level.at)).clamp(0.0, 1.0);
+    final ratio = next == null ? 1.0 : (st.pointsIntoLevel / (next.at - st.level.at)).clamp(0.0, 1.0);
     return Scaffold(
       appBar: AppBar(title: Text(s.t('progressTitle'))),
       body: ListView(padding: const EdgeInsets.all(16), children: [
@@ -52,6 +53,13 @@ class ProgressScreen extends StatelessWidget {
             subtitle: Text('${s.t('freezes')}: ${st.freezes}\n${s.t('freezeExplain')}'),
             isThreeLine: true,
           ),
+        ),
+        const SizedBox(height: 12),
+        FilledButton.icon(
+          key: const Key('progress_open_rewards'),
+          onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const RewardsScreen())),
+          icon: const Icon(Icons.card_giftcard),
+          label: Text('${s.t('rewardsOpen')} · ${st.points} ${s.t('points')}'),
         ),
         const SizedBox(height: 16),
         Text(s.t('badges'), style: Theme.of(context).textTheme.titleMedium),

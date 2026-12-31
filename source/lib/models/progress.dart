@@ -72,6 +72,7 @@ class ProgressState {
   final Set<String> flags; // bag10, contacted, ...
   final int moneyCalcUses;
   final int perfectGames;
+  final int spent;
 
   const ProgressState({
     this.points = 0,
@@ -89,6 +90,7 @@ class ProgressState {
     this.flags = const {},
     this.moneyCalcUses = 0,
     this.perfectGames = 0,
+    this.spent = 0,
   });
 
   factory ProgressState.empty() => const ProgressState();
@@ -102,23 +104,36 @@ class ProgressState {
   int counter(String name) => counters[name] ?? 0;
   bool hasFlag(String f) => flags.contains(f);
 
+  /// Points earned over the lifetime of the install, before any were spent on a reward.
+  /// The level is worked out from this, so redeeming a reward never takes a level away.
+  int get earned => points + spent;
+
   ProgressLevel get level {
     var current = progressLevels.first;
     for (final l in progressLevels) {
-      if (points >= l.at) current = l;
+      if (earned >= l.at) current = l;
     }
     return current;
   }
 
   ProgressLevel? get nextLevel {
     for (final l in progressLevels) {
-      if (points < l.at) return l;
+      if (earned < l.at) return l;
     }
     return null;
   }
 
   /// What the user has to do for the next level, 0 when the last level is reached.
-  int get pointsToNextLevel => nextLevel == null ? 0 : nextLevel!.at - points;
+  int get pointsToNextLevel => nextLevel == null ? 0 : nextLevel!.at - earned;
+
+  /// Points left over in the current level, for the level progress bar.
+  int get pointsIntoLevel => earned - level.at;
+
+  /// Takes [cost] points for a reward. Returns null when the balance cannot pay for it.
+  ProgressState? spend(int cost) {
+    if (cost <= 0 || points < cost) return null;
+    return _copy(points: points - cost, spent: spent + cost);
+  }
 
   Map<String, dynamic> toJson() => {
         'points': points,
@@ -136,6 +151,7 @@ class ProgressState {
         'flags': flags.toList(),
         'moneyCalcUses': moneyCalcUses,
         'perfectGames': perfectGames,
+        'spent': spent,
       };
 
   factory ProgressState.fromJson(Map<String, dynamic> j) {
@@ -157,6 +173,7 @@ class ProgressState {
       flags: strs(j['flags']),
       moneyCalcUses: (j['moneyCalcUses'] as num?)?.toInt() ?? 0,
       perfectGames: (j['perfectGames'] as num?)?.toInt() ?? 0,
+      spent: (j['spent'] as num?)?.toInt() ?? 0,
     );
   }
 
@@ -176,6 +193,7 @@ class ProgressState {
     Set<String>? flags,
     int? moneyCalcUses,
     int? perfectGames,
+    int? spent,
   }) =>
       ProgressState(
         points: points ?? this.points,
@@ -193,6 +211,7 @@ class ProgressState {
         flags: flags ?? this.flags,
         moneyCalcUses: moneyCalcUses ?? this.moneyCalcUses,
         perfectGames: perfectGames ?? this.perfectGames,
+        spent: spent ?? this.spent,
       );
 
   /// The state after one action at [now]. [awarded] is 0 when a cap refused it.
@@ -269,11 +288,11 @@ class ProgressState {
   }
 
   ProgressState _withEarnedBadges() {
-    final earned = Set<String>.from(badges);
+    final earnedIds = Set<String>.from(badges);
     for (final b in progressBadges) {
-      if (b.earned(this)) earned.add(b.id);
+      if (b.earned(this)) earnedIds.add(b.id);
     }
-    return earned.length == badges.length ? this : _copy(badges: earned);
+    return earnedIds.length == badges.length ? this : _copy(badges: earnedIds);
   }
 }
 

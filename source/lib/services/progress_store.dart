@@ -49,6 +49,17 @@ class ProgressStore extends ChangeNotifier {
     return awarded;
   }
 
+  /// Takes [cost] points for a reward. Returns the new state, or null when the
+  /// balance is too low and nothing was taken.
+  Future<ProgressState?> spend(int cost) async {
+    final next = _state.spend(cost);
+    if (next == null) return null;
+    _state = next;
+    notifyListeners();
+    await _save();
+    return next;
+  }
+
   Future<void> recordMoneyCalculatorUse() async {
     final (next, _) = _state.useMoneyCalculator(clock());
     _state = next;

@@ -1,0 +1,79 @@
+{
+  "updated": "2026-12-31",
+  "note_ar": "المكافآت دي بيعرّفها صاحب التطبيق في ملف assets/data/rewards.json، وبتتقرأ من الموبايل من غير إنترنت. النقاط ملهاش قيمة نقدية ومش بتتحول لكاش، والكود اللي بيطلعلك هو اللي بتوريه للشريك.",
+  "note_en": "These rewards are defined by the app owner in assets/data/rewards.json and are read on the phone without internet. Points have no cash value and cannot be exchanged for money; the code the app gives you is what you show the partner.",
+  "rewards": [
+    {
+      "id": "badge_green_sorter",
+      "partner_ar": "دوّرها",
+      "partner_en": "Dawwarha",
+      "title_ar": "شهادة فرز أخضر",
+      "title_en": "Green sorter certificate",
+      "detail_ar": "شهادة داخل التطبيق باسمك ومستواك، تتوريها في المدرسة أو النادي.",
+      "detail_en": "An in-app certificate with your name and level, to show at school or the club.",
+      "cost": 150,
+      "icon": "certificate",
+      "active": true
+    },
+    {
+      "id": "badge_recycling_hero",
+      "partner_ar": "دوّرها",
+      "partner_en": "Dawwarha",
+      "title_ar": "لقب بطل التدوير",
+      "title_en": "Recycling hero title",
+      "detail_ar": "لقب بيتظهر جنب اسمك في شاشة التقدم وفي شهادة الفرز.",
+      "detail_en": "A title shown next to your name on the progress screen and on the sorting certificate.",
+      "cost": 300,
+      "icon": "star",
+      "active": true
+    },
+    {
+      "id": "partner_shop_10",
+      "partner_ar": "شريك تجميع (اسم الشريك في ملف المكافآت)",
+      "partner_en": "Collection partner (partner name is set in the rewards file)",
+      "title_ar": "خصم ١٠٪ على أول كيلو",
+      "title_en": "10% off your first kilo",
+      "detail_ar": "كود بيتوريه الشريك ويخصم ١٠٪ من أول كيلو بتسلمه.",
+      "detail_en": "A code the partner accepts for 10% off the first kilo you hand in.",
+      "cost": 500,
+      "icon": "percent",
+      "active": true
+    },
+    {
+      "id": "partner_shop_25",
+      "partner_ar": "شريك تجميع (اسم الشريك في ملف المكافآت)",
+      "partner_en": "Collection partner (partner name is set in the rewards file)",
+      "title_ar": "خصم ٢٥٪ على كيس كامل",
+      "title_en": "25% off a full bag",
+      "detail_ar": "كود لخصم ٢٥٪ على تسليم كيس كامل عند الشريك.",
+      "detail_en": "A code for 25% off handing in a full bag at the partner.",
+      "cost": 1200,
+      "icon": "percent",
+      "active": true
+    },
+    {
+      "id": "partner_gift",
+      "partner_ar": "شريك تجميع (اسم الشريك في ملف المكافآت)",
+      "partner_en": "Collection partner (partner name is set in the rewards file)",
+      "title_ar": "هدية من الشريك",
+      "title_en": "A gift from the partner",
+      "detail_ar": "هدية صغيرة من الشريك لما توصل لكذا تسليم.",
+      "detail_en": "A small gift from the partner after a set number of drop-offs.",
+      "cost": 2500,
+      "icon": "gift",
+      "active": true
+    },
+    {
+      "id": "school_pickup",
+      "partner_ar": "دوّرها",
+      "partner_en": "Dawwarha",
+      "title_ar": "طلب استلام لمدرسة أو فريق",
+      "title_en": "A pickup request for a school or a team",
+      "detail_ar": "تطلب استلام كمية كبيرة باسم مدرسة أو فريق، والتطبيق يجهزلك الرسالة.",
+      "detail_en": "Ask for a large pickup in the name of a school or a team; the app prepares the message.",
+      "cost": 800,
+      "icon": "truck",
+      "active": true
+    }
+  ]
+}
